@@ -1,0 +1,7903 @@
+(DELAYFILE
+  (SDFVERSION  "OVI 3.0")
+  (DESIGN      "dut")
+  (DATE        "Thu Sep 18 12:50:45 CEST 2025")
+  (VENDOR      "Cadence, Inc.")
+  (PROGRAM     "Genus(TM) Synthesis Solution")
+  (VERSION     "21.11-s126_1")
+  (DIVIDER     .)
+  (VOLTAGE     ::0.9)
+  (PROCESS     "::1.0")
+  (TEMPERATURE ::125.0)
+  (TIMESCALE   1ps)
+  (CELL
+     (CELLTYPE "INVXL")
+     (INSTANCE g203)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::308) (::346))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXL")
+     (INSTANCE g176)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::177) (::188))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXL")
+     (INSTANCE g211)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::320) (::360))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX2")
+     (INSTANCE g160)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::363) (::290))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXL")
+     (INSTANCE g158)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::305) (::342))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE g183)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::332) (::288))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE g193)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::332) (::288))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "CLKBUFX2")
+     (INSTANCE g205)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::376) (::392))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXL")
+     (INSTANCE g184)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::267) (::278))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXL")
+     (INSTANCE g194)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::267) (::278))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXL")
+     (INSTANCE g177)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::248) (::258))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXL")
+     (INSTANCE g161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::308) (::323))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "CLKBUFX2")
+     (INSTANCE g192)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::376) (::392))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "CLKBUFX2")
+     (INSTANCE g180)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::376) (::392))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXL")
+     (INSTANCE g159)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::248) (::258))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXL")
+     (INSTANCE g163)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::352) (::372))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "CLKBUFX2")
+     (INSTANCE g188)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::383) (::398))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "CLKBUFX2")
+     (INSTANCE g197)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::376) (::392))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXL")
+     (INSTANCE g212)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::248) (::258))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXL")
+     (INSTANCE g179)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::324) (::342))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXL")
+     (INSTANCE g204)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::248) (::258))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "CLKBUFX2")
+     (INSTANCE g210)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::385) (::400))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "CLKBUFX2")
+     (INSTANCE g202)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::376) (::392))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "CLKBUFX2")
+     (INSTANCE g209)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::376) (::392))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "CLKBUFX2")
+     (INSTANCE g206)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::376) (::392))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "CLKBUFX2")
+     (INSTANCE g186)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::376) (::392))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "CLKBUFX2")
+     (INSTANCE g187)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::376) (::392))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g344__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g345__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g346__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g347__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g348__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g349__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g350__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g351__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g352__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g353__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g354__1705)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g355__5122)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g356__8246)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g357__7098)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g358__6131)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g359__1881)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::537) (::514))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g360__5115)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g361__7482)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g362__4733)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g363__6161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g364__9315)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g365__9945)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g366__2883)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::383) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g367__2346)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g368__1666)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g369__7410)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g370__6417)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::383) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g371__5477)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::409) (::331))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g372__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g373__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::374) (::283))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE g374__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::561) (::451))
+          (IOPATH B Y (::382) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd4__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::431) (::406))
+          (IOPATH A CO (::468) (::448))
+          (IOPATH B CO (::334) (::390))
+          (IOPATH CI S (::543) (::594))
+          (IOPATH A S (::571) (::634))
+          (IOPATH B S (::530) (::508))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd5__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::323) (::381))
+          (IOPATH A CO (::348) (::384))
+          (IOPATH B CO (::432) (::492))
+          (IOPATH CI S (::518) (::488))
+          (IOPATH A S (::507) (::514))
+          (IOPATH B S (::631) (::606))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd6__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::490) (::439))
+          (IOPATH B CO (::340) (::408))
+          (IOPATH CI S (::518) (::488))
+          (IOPATH A S (::562) (::656))
+          (IOPATH B S (::548) (::514))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd7__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::323) (::381))
+          (IOPATH A CO (::351) (::407))
+          (IOPATH B CO (::340) (::408))
+          (IOPATH CI S (::518) (::488))
+          (IOPATH A S (::530) (::517))
+          (IOPATH B S (::548) (::514))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd8__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::351) (::407))
+          (IOPATH B CO (::340) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::517))
+          (IOPATH B S (::548) (::514))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd9__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::351) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::517))
+          (IOPATH B S (::548) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd10__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::351) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::517))
+          (IOPATH B S (::547) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd11__1705)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::516))
+          (IOPATH B S (::547) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd12__5122)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::516))
+          (IOPATH B S (::547) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd13__8246)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::516))
+          (IOPATH B S (::547) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd14__7098)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::516))
+          (IOPATH B S (::547) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd15__6131)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::516))
+          (IOPATH B S (::547) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd16__1881)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::516))
+          (IOPATH B S (::547) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd17__5115)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::516))
+          (IOPATH B S (::547) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd18__7482)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::516))
+          (IOPATH B S (::547) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd19__4733)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::516))
+          (IOPATH B S (::547) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd20__6161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::516))
+          (IOPATH B S (::547) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd21__9315)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::516))
+          (IOPATH B S (::547) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd22__9945)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::516))
+          (IOPATH B S (::547) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd23__2883)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::516))
+          (IOPATH B S (::547) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd24__2346)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::516))
+          (IOPATH B S (::547) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd25__1666)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::516))
+          (IOPATH B S (::547) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd26__7410)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::516))
+          (IOPATH B S (::547) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd27__6417)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::516))
+          (IOPATH B S (::547) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd28__5477)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::516))
+          (IOPATH B S (::547) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd29__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::516))
+          (IOPATH B S (::547) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd30__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::516))
+          (IOPATH B S (::547) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd31__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::274) (::316))
+          (IOPATH A CO (::302) (::350))
+          (IOPATH B CO (::291) (::347))
+          (IOPATH CI S (::518) (::487))
+          (IOPATH A S (::530) (::516))
+          (IOPATH B S (::547) (::513))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_006_0__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::417) (::435))
+          (IOPATH A CO (::482) (::463))
+          (IOPATH B CO (::458) (::466))
+          (IOPATH CI S (::590) (::608))
+          (IOPATH A S (::608) (::674))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_007_0__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::448) (::448))
+          (IOPATH A CO (::482) (::462))
+          (IOPATH B CO (::445) (::508))
+          (IOPATH CI S (::603) (::638))
+          (IOPATH A S (::607) (::674))
+          (IOPATH B S (::666) (::646))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_008_0__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::423) (::433))
+          (IOPATH A CO (::481) (::462))
+          (IOPATH B CO (::458) (::465))
+          (IOPATH CI S (::578) (::602))
+          (IOPATH A S (::596) (::662))
+          (IOPATH B S (::614) (::647))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_008_1__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::396))
+          (IOPATH A CO (::476) (::463))
+          (IOPATH B CO (::478) (::456))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::608) (::668))
+          (IOPATH B S (::615) (::679))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_009_0__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::446) (::448))
+          (IOPATH A CO (::482) (::462))
+          (IOPATH B CO (::458) (::465))
+          (IOPATH CI S (::594) (::625))
+          (IOPATH A S (::596) (::662))
+          (IOPATH B S (::613) (::646))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_009_1__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::396))
+          (IOPATH A CO (::468) (::505))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::553) (::533))
+          (IOPATH A S (::649) (::660))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_010_0__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::412) (::418))
+          (IOPATH A CO (::468) (::447))
+          (IOPATH B CO (::445) (::449))
+          (IOPATH CI S (::590) (::615))
+          (IOPATH A S (::607) (::673))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_010_1__1705)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::440) (::422))
+          (IOPATH A CO (::482) (::462))
+          (IOPATH B CO (::452) (::466))
+          (IOPATH CI S (::567) (::619))
+          (IOPATH A S (::596) (::662))
+          (IOPATH B S (::614) (::641))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_010_2__5122)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::396))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_011_0__8246)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::423) (::432))
+          (IOPATH A CO (::481) (::462))
+          (IOPATH B CO (::458) (::465))
+          (IOPATH CI S (::588) (::614))
+          (IOPATH A S (::607) (::674))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_011_1__7098)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::335) (::397))
+          (IOPATH A CO (::468) (::504))
+          (IOPATH B CO (::482) (::479))
+          (IOPATH CI S (::543) (::516))
+          (IOPATH A S (::637) (::649))
+          (IOPATH B S (::627) (::671))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_011_2__6131)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::396))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::553) (::534))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_012_0__1881)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::423) (::432))
+          (IOPATH A CO (::483) (::464))
+          (IOPATH B CO (::458) (::465))
+          (IOPATH CI S (::578) (::602))
+          (IOPATH A S (::598) (::663))
+          (IOPATH B S (::613) (::646))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_012_1__5115)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::427) (::401))
+          (IOPATH A CO (::468) (::447))
+          (IOPATH B CO (::445) (::449))
+          (IOPATH CI S (::573) (::631))
+          (IOPATH A S (::607) (::674))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_012_2__7482)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::396))
+          (IOPATH A CO (::475) (::461))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::542) (::522))
+          (IOPATH A S (::595) (::656))
+          (IOPATH B S (::573) (::536))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_012_3__4733)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::396))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::347) (::424))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::549))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_013_0__6161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::412) (::418))
+          (IOPATH A CO (::468) (::447))
+          (IOPATH B CO (::445) (::449))
+          (IOPATH CI S (::590) (::615))
+          (IOPATH A S (::607) (::673))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_013_1__9315)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::432) (::430))
+          (IOPATH A CO (::469) (::447))
+          (IOPATH B CO (::432) (::491))
+          (IOPATH CI S (::602) (::636))
+          (IOPATH A S (::607) (::674))
+          (IOPATH B S (::665) (::646))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_013_2__9945)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::323) (::381))
+          (IOPATH A CO (::351) (::407))
+          (IOPATH B CO (::340) (::408))
+          (IOPATH CI S (::543) (::516))
+          (IOPATH A S (::556) (::545))
+          (IOPATH B S (::572) (::542))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_013_3__2883)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::340) (::396))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_014_0__2346)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::424) (::434))
+          (IOPATH A CO (::481) (::462))
+          (IOPATH B CO (::458) (::465))
+          (IOPATH CI S (::590) (::615))
+          (IOPATH A S (::607) (::674))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_014_1__1666)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::410) (::416))
+          (IOPATH A CO (::465) (::448))
+          (IOPATH B CO (::444) (::449))
+          (IOPATH CI S (::588) (::614))
+          (IOPATH A S (::608) (::670))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_014_2__7410)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::323) (::381))
+          (IOPATH A CO (::490) (::435))
+          (IOPATH B CO (::438) (::446))
+          (IOPATH CI S (::553) (::528))
+          (IOPATH A S (::595) (::695))
+          (IOPATH B S (::621) (::652))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_014_3__6417)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::335) (::397))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::553) (::528))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_014_4__5477)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::334) (::397))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::553) (::527))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_015_0__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::423) (::432))
+          (IOPATH A CO (::483) (::464))
+          (IOPATH B CO (::458) (::465))
+          (IOPATH CI S (::588) (::614))
+          (IOPATH A S (::609) (::675))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_015_1__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::410) (::460))
+          (IOPATH A CO (::481) (::462))
+          (IOPATH B CO (::458) (::465))
+          (IOPATH CI S (::616) (::601))
+          (IOPATH A S (::607) (::674))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_015_2__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::323) (::381))
+          (IOPATH A CO (::493) (::459))
+          (IOPATH B CO (::334) (::408))
+          (IOPATH CI S (::553) (::528))
+          (IOPATH A S (::618) (::697))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_015_3__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::335) (::397))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::543) (::516))
+          (IOPATH A S (::555) (::552))
+          (IOPATH B S (::572) (::542))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_015_4__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::340) (::396))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_016_0__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::410) (::416))
+          (IOPATH A CO (::469) (::447))
+          (IOPATH B CO (::445) (::449))
+          (IOPATH CI S (::578) (::603))
+          (IOPATH A S (::596) (::662))
+          (IOPATH B S (::613) (::646))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_016_1__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::424) (::434))
+          (IOPATH A CO (::481) (::462))
+          (IOPATH B CO (::456) (::463))
+          (IOPATH CI S (::590) (::615))
+          (IOPATH A S (::607) (::674))
+          (IOPATH B S (::622) (::657))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_016_2__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::440) (::417))
+          (IOPATH A CO (::481) (::462))
+          (IOPATH B CO (::450) (::460))
+          (IOPATH CI S (::573) (::631))
+          (IOPATH A S (::607) (::673))
+          (IOPATH B S (::619) (::651))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_016_3__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::328) (::380))
+          (IOPATH A CO (::351) (::407))
+          (IOPATH B CO (::340) (::408))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::567) (::557))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_016_4__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::335) (::397))
+          (IOPATH A CO (::364) (::422))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::543) (::516))
+          (IOPATH A S (::556) (::545))
+          (IOPATH B S (::572) (::542))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_016_5__1705)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::340) (::396))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_017_0__5122)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::412) (::418))
+          (IOPATH A CO (::469) (::447))
+          (IOPATH B CO (::445) (::449))
+          (IOPATH CI S (::580) (::604))
+          (IOPATH A S (::596) (::662))
+          (IOPATH B S (::614) (::647))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_017_1__8246)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::423) (::432))
+          (IOPATH A CO (::481) (::462))
+          (IOPATH B CO (::458) (::465))
+          (IOPATH CI S (::588) (::614))
+          (IOPATH A S (::607) (::674))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_017_2__7098)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::335) (::397))
+          (IOPATH A CO (::504) (::472))
+          (IOPATH B CO (::445) (::506))
+          (IOPATH CI S (::553) (::528))
+          (IOPATH A S (::616) (::696))
+          (IOPATH B S (::665) (::646))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_017_3__6131)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::328) (::380))
+          (IOPATH A CO (::351) (::407))
+          (IOPATH B CO (::340) (::408))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::567) (::557))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_017_4__1881)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::334) (::397))
+          (IOPATH A CO (::364) (::422))
+          (IOPATH B CO (::352) (::424))
+          (IOPATH CI S (::543) (::516))
+          (IOPATH A S (::556) (::545))
+          (IOPATH B S (::572) (::543))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_017_5__5115)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::340) (::396))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_018_0__7482)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::423) (::432))
+          (IOPATH A CO (::480) (::460))
+          (IOPATH B CO (::458) (::465))
+          (IOPATH CI S (::588) (::614))
+          (IOPATH A S (::605) (::672))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_018_1__4733)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::420) (::428))
+          (IOPATH A CO (::481) (::462))
+          (IOPATH B CO (::458) (::465))
+          (IOPATH CI S (::584) (::612))
+          (IOPATH A S (::607) (::674))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_018_2__6161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::414) (::424))
+          (IOPATH A CO (::481) (::462))
+          (IOPATH B CO (::459) (::467))
+          (IOPATH CI S (::570) (::593))
+          (IOPATH A S (::596) (::662))
+          (IOPATH B S (::616) (::648))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_018_3__9315)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::323) (::381))
+          (IOPATH A CO (::490) (::435))
+          (IOPATH B CO (::334) (::408))
+          (IOPATH CI S (::553) (::528))
+          (IOPATH A S (::595) (::695))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_018_4__9945)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::328) (::380))
+          (IOPATH A CO (::357) (::406))
+          (IOPATH B CO (::340) (::408))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_018_5__2883)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::334) (::397))
+          (IOPATH A CO (::364) (::422))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::543) (::516))
+          (IOPATH A S (::556) (::546))
+          (IOPATH B S (::572) (::542))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_018_6__2346)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::340) (::396))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_019_0__1666)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::423) (::432))
+          (IOPATH A CO (::481) (::462))
+          (IOPATH B CO (::458) (::465))
+          (IOPATH CI S (::588) (::614))
+          (IOPATH A S (::607) (::674))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_019_1__7410)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::412) (::418))
+          (IOPATH A CO (::469) (::447))
+          (IOPATH B CO (::444) (::447))
+          (IOPATH CI S (::580) (::604))
+          (IOPATH A S (::596) (::662))
+          (IOPATH B S (::612) (::645))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_019_2__6417)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::443) (::439))
+          (IOPATH A CO (::481) (::462))
+          (IOPATH B CO (::445) (::506))
+          (IOPATH CI S (::595) (::634))
+          (IOPATH A S (::607) (::673))
+          (IOPATH B S (::665) (::646))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_019_3__5477)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::396))
+          (IOPATH A CO (::364) (::422))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::567) (::557))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_019_4__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::335) (::397))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::553) (::528))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_019_5__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::334) (::397))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::543) (::516))
+          (IOPATH A S (::556) (::552))
+          (IOPATH B S (::572) (::542))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_019_6__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::340) (::396))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_020_0__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::423) (::432))
+          (IOPATH A CO (::479) (::458))
+          (IOPATH B CO (::459) (::467))
+          (IOPATH CI S (::588) (::614))
+          (IOPATH A S (::603) (::671))
+          (IOPATH B S (::626) (::659))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_020_1__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::410) (::416))
+          (IOPATH A CO (::467) (::445))
+          (IOPATH B CO (::445) (::449))
+          (IOPATH CI S (::588) (::614))
+          (IOPATH A S (::605) (::672))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_020_2__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::423) (::432))
+          (IOPATH A CO (::478) (::456))
+          (IOPATH B CO (::458) (::465))
+          (IOPATH CI S (::578) (::602))
+          (IOPATH A S (::590) (::658))
+          (IOPATH B S (::614) (::646))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_020_3__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::335) (::397))
+          (IOPATH A CO (::472) (::457))
+          (IOPATH B CO (::478) (::453))
+          (IOPATH CI S (::543) (::516))
+          (IOPATH A S (::591) (::653))
+          (IOPATH B S (::601) (::666))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_020_4__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::328) (::380))
+          (IOPATH A CO (::351) (::407))
+          (IOPATH B CO (::340) (::408))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::567) (::557))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_020_5__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::328) (::380))
+          (IOPATH A CO (::357) (::406))
+          (IOPATH B CO (::334) (::408))
+          (IOPATH CI S (::542) (::522))
+          (IOPATH A S (::555) (::552))
+          (IOPATH B S (::573) (::537))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_020_6__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::328) (::380))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::542) (::521))
+          (IOPATH A S (::556) (::545))
+          (IOPATH B S (::572) (::542))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_020_7__1705)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::340) (::396))
+          (IOPATH A CO (::363) (::422))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::567) (::556))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_021_0__5122)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::423) (::432))
+          (IOPATH A CO (::480) (::460))
+          (IOPATH B CO (::458) (::465))
+          (IOPATH CI S (::588) (::614))
+          (IOPATH A S (::605) (::672))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_021_1__8246)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::420) (::428))
+          (IOPATH A CO (::481) (::462))
+          (IOPATH B CO (::458) (::465))
+          (IOPATH CI S (::574) (::600))
+          (IOPATH A S (::596) (::662))
+          (IOPATH B S (::614) (::647))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_021_2__7098)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::397) (::444))
+          (IOPATH A CO (::469) (::447))
+          (IOPATH B CO (::446) (::451))
+          (IOPATH CI S (::616) (::601))
+          (IOPATH A S (::607) (::674))
+          (IOPATH B S (::626) (::659))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_021_3__6131)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::335) (::397))
+          (IOPATH A CO (::502) (::468))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::553) (::528))
+          (IOPATH A S (::613) (::694))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_021_4__1881)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::396))
+          (IOPATH A CO (::364) (::422))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::567) (::557))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_021_5__5115)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::334) (::397))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::347) (::424))
+          (IOPATH CI S (::553) (::527))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_021_6__7482)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::334) (::397))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::553) (::527))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_021_7__4733)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::334) (::397))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::553) (::527))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_022_0__6161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::424) (::434))
+          (IOPATH A CO (::478) (::456))
+          (IOPATH B CO (::458) (::465))
+          (IOPATH CI S (::590) (::615))
+          (IOPATH A S (::601) (::670))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_022_1__9315)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::423) (::432))
+          (IOPATH A CO (::479) (::458))
+          (IOPATH B CO (::458) (::465))
+          (IOPATH CI S (::588) (::614))
+          (IOPATH A S (::603) (::671))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_022_2__9945)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::410) (::416))
+          (IOPATH A CO (::460) (::440))
+          (IOPATH B CO (::444) (::447))
+          (IOPATH CI S (::578) (::603))
+          (IOPATH A S (::589) (::654))
+          (IOPATH B S (::612) (::645))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_022_3__2883)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::427) (::401))
+          (IOPATH A CO (::469) (::447))
+          (IOPATH B CO (::435) (::444))
+          (IOPATH CI S (::573) (::631))
+          (IOPATH A S (::607) (::674))
+          (IOPATH B S (::618) (::649))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_022_4__2346)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::396))
+          (IOPATH A CO (::364) (::422))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::542) (::522))
+          (IOPATH A S (::556) (::545))
+          (IOPATH B S (::573) (::536))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_022_5__1666)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::335) (::397))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::553) (::528))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_022_6__7410)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::328) (::380))
+          (IOPATH A CO (::351) (::407))
+          (IOPATH B CO (::340) (::408))
+          (IOPATH CI S (::542) (::521))
+          (IOPATH A S (::556) (::546))
+          (IOPATH B S (::572) (::542))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_022_7__6417)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::328) (::380))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::542) (::521))
+          (IOPATH A S (::556) (::545))
+          (IOPATH B S (::572) (::542))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_022_8__5477)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::340) (::396))
+          (IOPATH A CO (::363) (::422))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::567) (::556))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_023_0__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::423) (::432))
+          (IOPATH A CO (::479) (::458))
+          (IOPATH B CO (::459) (::467))
+          (IOPATH CI S (::578) (::602))
+          (IOPATH A S (::592) (::660))
+          (IOPATH B S (::616) (::648))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_023_1__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::423) (::432))
+          (IOPATH A CO (::480) (::460))
+          (IOPATH B CO (::458) (::465))
+          (IOPATH CI S (::588) (::614))
+          (IOPATH A S (::605) (::672))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_023_2__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::410) (::416))
+          (IOPATH A CO (::465) (::441))
+          (IOPATH B CO (::445) (::449))
+          (IOPATH CI S (::588) (::614))
+          (IOPATH A S (::601) (::670))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_023_3__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::323) (::381))
+          (IOPATH A CO (::455) (::489))
+          (IOPATH B CO (::463) (::453))
+          (IOPATH CI S (::553) (::528))
+          (IOPATH A S (::648) (::660))
+          (IOPATH B S (::628) (::677))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_023_4__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::396))
+          (IOPATH A CO (::364) (::422))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::542) (::522))
+          (IOPATH A S (::556) (::545))
+          (IOPATH B S (::573) (::536))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_023_5__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::323) (::381))
+          (IOPATH A CO (::357) (::406))
+          (IOPATH B CO (::340) (::408))
+          (IOPATH CI S (::553) (::528))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_023_6__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::328) (::380))
+          (IOPATH A CO (::357) (::406))
+          (IOPATH B CO (::333) (::408))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_023_7__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::357) (::406))
+          (IOPATH B CO (::333) (::408))
+          (IOPATH CI S (::553) (::527))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_023_8__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::334) (::397))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::553) (::527))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_024_0__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::410) (::416))
+          (IOPATH A CO (::464) (::440))
+          (IOPATH B CO (::445) (::449))
+          (IOPATH CI S (::588) (::614))
+          (IOPATH A S (::599) (::669))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_024_1__1705)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::423) (::432))
+          (IOPATH A CO (::478) (::456))
+          (IOPATH B CO (::459) (::467))
+          (IOPATH CI S (::578) (::602))
+          (IOPATH A S (::590) (::658))
+          (IOPATH B S (::616) (::648))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_024_2__5122)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::423) (::432))
+          (IOPATH A CO (::475) (::452))
+          (IOPATH B CO (::455) (::461))
+          (IOPATH CI S (::588) (::614))
+          (IOPATH A S (::597) (::668))
+          (IOPATH B S (::620) (::656))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_024_3__8246)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::411) (::419))
+          (IOPATH A CO (::482) (::462))
+          (IOPATH B CO (::456) (::463))
+          (IOPATH CI S (::575) (::602))
+          (IOPATH A S (::607) (::674))
+          (IOPATH B S (::622) (::657))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_024_4__7098)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::335) (::397))
+          (IOPATH A CO (::503) (::450))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::553) (::528))
+          (IOPATH A S (::595) (::695))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_024_5__6131)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::396))
+          (IOPATH A CO (::364) (::422))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::567) (::557))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_024_6__1881)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::336) (::397))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::553) (::528))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_024_7__5115)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::357) (::406))
+          (IOPATH B CO (::333) (::408))
+          (IOPATH CI S (::553) (::527))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_024_8__7482)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::334) (::397))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::553) (::527))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_024_9__4733)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::334) (::397))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::553) (::527))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_025_0__6161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::412) (::418))
+          (IOPATH A CO (::465) (::441))
+          (IOPATH B CO (::445) (::449))
+          (IOPATH CI S (::580) (::604))
+          (IOPATH A S (::590) (::658))
+          (IOPATH B S (::614) (::646))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_025_1__9315)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::423) (::432))
+          (IOPATH A CO (::479) (::458))
+          (IOPATH B CO (::458) (::465))
+          (IOPATH CI S (::588) (::614))
+          (IOPATH A S (::603) (::671))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_025_2__9945)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::334) (::374))
+          (IOPATH A CO (::476) (::454))
+          (IOPATH B CO (::456) (::463))
+          (IOPATH CI S (::530) (::527))
+          (IOPATH A S (::599) (::669))
+          (IOPATH B S (::622) (::657))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_025_3__2883)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::438) (::434))
+          (IOPATH A CO (::481) (::462))
+          (IOPATH B CO (::445) (::508))
+          (IOPATH CI S (::580) (::618))
+          (IOPATH A S (::596) (::662))
+          (IOPATH B S (::656) (::634))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_025_4__2346)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::335) (::397))
+          (IOPATH A CO (::364) (::422))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::553) (::528))
+          (IOPATH A S (::567) (::557))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_025_5__1666)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::396))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::542) (::522))
+          (IOPATH A S (::555) (::552))
+          (IOPATH B S (::572) (::542))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_025_6__7410)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::397))
+          (IOPATH A CO (::364) (::422))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::553) (::533))
+          (IOPATH A S (::567) (::557))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_025_7__6417)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::328) (::380))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::567) (::556))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_025_8__5477)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::543) (::516))
+          (IOPATH A S (::556) (::545))
+          (IOPATH B S (::572) (::542))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_025_9__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::340) (::396))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_026_0__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::423) (::432))
+          (IOPATH A CO (::475) (::453))
+          (IOPATH B CO (::456) (::463))
+          (IOPATH CI S (::588) (::614))
+          (IOPATH A S (::598) (::668))
+          (IOPATH B S (::622) (::657))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_026_1__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::424) (::434))
+          (IOPATH A CO (::476) (::454))
+          (IOPATH B CO (::458) (::465))
+          (IOPATH CI S (::590) (::615))
+          (IOPATH A S (::599) (::669))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_026_2__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::410) (::416))
+          (IOPATH A CO (::461) (::440))
+          (IOPATH B CO (::441) (::443))
+          (IOPATH CI S (::578) (::602))
+          (IOPATH A S (::589) (::655))
+          (IOPATH B S (::608) (::643))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_026_3__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::334) (::374))
+          (IOPATH A CO (::363) (::398))
+          (IOPATH B CO (::455) (::461))
+          (IOPATH CI S (::519) (::515))
+          (IOPATH A S (::533) (::545))
+          (IOPATH B S (::610) (::644))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_026_4__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::335) (::397))
+          (IOPATH A CO (::470) (::457))
+          (IOPATH B CO (::478) (::457))
+          (IOPATH CI S (::543) (::516))
+          (IOPATH A S (::591) (::651))
+          (IOPATH B S (::605) (::667))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_026_5__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::328) (::380))
+          (IOPATH A CO (::351) (::407))
+          (IOPATH B CO (::334) (::408))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::567) (::557))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_026_6__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::396))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::542) (::522))
+          (IOPATH A S (::555) (::552))
+          (IOPATH B S (::572) (::542))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_026_7__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::396))
+          (IOPATH A CO (::364) (::422))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::567) (::557))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_026_8__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::328) (::380))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::567) (::556))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_026_9__1705)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::334) (::397))
+          (IOPATH A CO (::363) (::422))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::553) (::527))
+          (IOPATH A S (::567) (::556))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_026_10__5122)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::334) (::397))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::553) (::527))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_027_0__8246)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::423) (::432))
+          (IOPATH A CO (::476) (::454))
+          (IOPATH B CO (::458) (::465))
+          (IOPATH CI S (::578) (::602))
+          (IOPATH A S (::588) (::657))
+          (IOPATH B S (::614) (::646))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_027_1__7098)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::334) (::373))
+          (IOPATH A CO (::478) (::456))
+          (IOPATH B CO (::459) (::467))
+          (IOPATH CI S (::529) (::527))
+          (IOPATH A S (::601) (::670))
+          (IOPATH B S (::626) (::659))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_027_2__6131)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::357))
+          (IOPATH A CO (::462) (::438))
+          (IOPATH B CO (::442) (::445))
+          (IOPATH CI S (::529) (::527))
+          (IOPATH A S (::598) (::668))
+          (IOPATH B S (::620) (::656))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_027_3__1881)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::411) (::462))
+          (IOPATH A CO (::362) (::399))
+          (IOPATH B CO (::456) (::463))
+          (IOPATH CI S (::608) (::590))
+          (IOPATH A S (::533) (::544))
+          (IOPATH B S (::612) (::645))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_027_4__5115)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::335) (::397))
+          (IOPATH A CO (::500) (::461))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::553) (::528))
+          (IOPATH A S (::606) (::692))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_027_5__7482)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::396))
+          (IOPATH A CO (::364) (::422))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::567) (::557))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_027_6__4733)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::396))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::542) (::522))
+          (IOPATH A S (::555) (::552))
+          (IOPATH B S (::572) (::542))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_027_7__6161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::334) (::397))
+          (IOPATH A CO (::364) (::422))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::553) (::527))
+          (IOPATH A S (::567) (::557))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_027_8__9315)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::340) (::396))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_027_9__9945)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::334) (::397))
+          (IOPATH A CO (::363) (::422))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::543) (::516))
+          (IOPATH A S (::556) (::545))
+          (IOPATH B S (::572) (::542))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_027_10__2883)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::340) (::396))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_028_0__2346)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::409) (::414))
+          (IOPATH A CO (::461) (::438))
+          (IOPATH B CO (::442) (::445))
+          (IOPATH CI S (::586) (::613))
+          (IOPATH A S (::598) (::666))
+          (IOPATH B S (::620) (::656))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_028_1__1666)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::423) (::432))
+          (IOPATH A CO (::475) (::452))
+          (IOPATH B CO (::458) (::465))
+          (IOPATH CI S (::588) (::614))
+          (IOPATH A S (::597) (::668))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_028_2__7410)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::424) (::434))
+          (IOPATH A CO (::473) (::453))
+          (IOPATH B CO (::453) (::457))
+          (IOPATH CI S (::580) (::604))
+          (IOPATH A S (::587) (::654))
+          (IOPATH B S (::606) (::642))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_028_3__6417)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::320) (::357))
+          (IOPATH A CO (::350) (::383))
+          (IOPATH B CO (::441) (::443))
+          (IOPATH CI S (::529) (::526))
+          (IOPATH A S (::543) (::556))
+          (IOPATH B S (::618) (::655))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_028_4__5477)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::442) (::422))
+          (IOPATH A CO (::363) (::399))
+          (IOPATH B CO (::450) (::460))
+          (IOPATH CI S (::568) (::621))
+          (IOPATH A S (::533) (::545))
+          (IOPATH B S (::609) (::639))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_028_5__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::335) (::397))
+          (IOPATH A CO (::364) (::422))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::543) (::516))
+          (IOPATH A S (::556) (::545))
+          (IOPATH B S (::573) (::536))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_028_6__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::396))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_028_7__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::396))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::542) (::522))
+          (IOPATH A S (::555) (::552))
+          (IOPATH B S (::573) (::536))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_028_8__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::340) (::396))
+          (IOPATH A CO (::364) (::422))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::542) (::521))
+          (IOPATH A S (::556) (::546))
+          (IOPATH B S (::573) (::536))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_028_9__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::328) (::380))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::567) (::556))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_028_10__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::340) (::396))
+          (IOPATH A CO (::363) (::422))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::542) (::521))
+          (IOPATH A S (::556) (::545))
+          (IOPATH B S (::573) (::536))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_028_11__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::340) (::396))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_029_0__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::410) (::416))
+          (IOPATH A CO (::462) (::437))
+          (IOPATH B CO (::444) (::447))
+          (IOPATH CI S (::588) (::614))
+          (IOPATH A S (::597) (::668))
+          (IOPATH B S (::622) (::657))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_029_1__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::424) (::434))
+          (IOPATH A CO (::476) (::454))
+          (IOPATH B CO (::458) (::465))
+          (IOPATH CI S (::580) (::604))
+          (IOPATH A S (::588) (::657))
+          (IOPATH B S (::614) (::646))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_029_2__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::333) (::373))
+          (IOPATH A CO (::474) (::451))
+          (IOPATH B CO (::454) (::459))
+          (IOPATH CI S (::529) (::525))
+          (IOPATH A S (::596) (::666))
+          (IOPATH B S (::618) (::655))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_029_3__1705)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::334) (::374))
+          (IOPATH A CO (::363) (::398))
+          (IOPATH B CO (::455) (::461))
+          (IOPATH CI S (::530) (::527))
+          (IOPATH A S (::543) (::556))
+          (IOPATH B S (::620) (::656))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_029_4__5122)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::323) (::381))
+          (IOPATH A CO (::456) (::490))
+          (IOPATH B CO (::466) (::453))
+          (IOPATH CI S (::543) (::516))
+          (IOPATH A S (::639) (::650))
+          (IOPATH B S (::618) (::668))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_029_5__8246)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::335) (::397))
+          (IOPATH A CO (::364) (::422))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::543) (::516))
+          (IOPATH A S (::556) (::545))
+          (IOPATH B S (::573) (::536))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_029_6__7098)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::396))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_029_7__6131)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::396))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::542) (::522))
+          (IOPATH A S (::555) (::552))
+          (IOPATH B S (::573) (::537))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_029_8__1881)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::328) (::380))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::333) (::408))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::567) (::556))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_029_9__5115)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::328) (::380))
+          (IOPATH A CO (::357) (::406))
+          (IOPATH B CO (::333) (::408))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_029_10__7482)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::350) (::407))
+          (IOPATH B CO (::339) (::408))
+          (IOPATH CI S (::543) (::516))
+          (IOPATH A S (::556) (::545))
+          (IOPATH B S (::572) (::542))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_029_11__4733)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::340) (::396))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_030_0__6161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::334) (::374))
+          (IOPATH A CO (::473) (::451))
+          (IOPATH B CO (::454) (::459))
+          (IOPATH CI S (::519) (::515))
+          (IOPATH A S (::585) (::654))
+          (IOPATH B S (::608) (::643))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_030_1__9315)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::409) (::414))
+          (IOPATH A CO (::466) (::443))
+          (IOPATH B CO (::438) (::438))
+          (IOPATH CI S (::586) (::613))
+          (IOPATH A S (::603) (::671))
+          (IOPATH B S (::613) (::651))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_030_2__9945)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::417) (::422))
+          (IOPATH A CO (::481) (::462))
+          (IOPATH B CO (::453) (::454))
+          (IOPATH CI S (::567) (::596))
+          (IOPATH A S (::596) (::662))
+          (IOPATH B S (::603) (::642))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_030_3__2883)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::418) (::424))
+          (IOPATH A CO (::481) (::462))
+          (IOPATH B CO (::343) (::398))
+          (IOPATH CI S (::580) (::609))
+          (IOPATH A S (::607) (::674))
+          (IOPATH B S (::557) (::545))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_030_4__2346)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::429) (::406))
+          (IOPATH A CO (::350) (::383))
+          (IOPATH B CO (::333) (::384))
+          (IOPATH CI S (::578) (::632))
+          (IOPATH A S (::543) (::556))
+          (IOPATH B S (::560) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_030_5__1666)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::335) (::397))
+          (IOPATH A CO (::473) (::453))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::553) (::528))
+          (IOPATH A S (::598) (::665))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_030_6__7410)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::396))
+          (IOPATH A CO (::364) (::422))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::542) (::522))
+          (IOPATH A S (::556) (::545))
+          (IOPATH B S (::573) (::536))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_030_7__6417)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::341) (::396))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_030_8__5477)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::336) (::397))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::346) (::424))
+          (IOPATH CI S (::553) (::528))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_030_9__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::328) (::380))
+          (IOPATH A CO (::357) (::406))
+          (IOPATH B CO (::333) (::408))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_030_10__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::322) (::381))
+          (IOPATH A CO (::357) (::406))
+          (IOPATH B CO (::333) (::408))
+          (IOPATH CI S (::553) (::527))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_030_11__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::334) (::397))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::553) (::527))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_030_12__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::334) (::397))
+          (IOPATH A CO (::370) (::421))
+          (IOPATH B CO (::352) (::423))
+          (IOPATH CI S (::553) (::527))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_031_0__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::361) (::349))
+          (IOPATH A CO (::413) (::378))
+          (IOPATH B CO (::393) (::385))
+          (IOPATH CI S (::576) (::601))
+          (IOPATH A S (::584) (::655))
+          (IOPATH B S (::610) (::644))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_031_1__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::271) (::289))
+          (IOPATH A CO (::414) (::380))
+          (IOPATH B CO (::395) (::389))
+          (IOPATH CI S (::527) (::524))
+          (IOPATH A S (::597) (::668))
+          (IOPATH B S (::624) (::658))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_031_2__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::274) (::292))
+          (IOPATH A CO (::412) (::379))
+          (IOPATH B CO (::391) (::381))
+          (IOPATH CI S (::529) (::527))
+          (IOPATH A S (::596) (::665))
+          (IOPATH B S (::616) (::654))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_031_3__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::274) (::292))
+          (IOPATH A CO (::303) (::326))
+          (IOPATH B CO (::392) (::383))
+          (IOPATH CI S (::529) (::527))
+          (IOPATH A S (::543) (::556))
+          (IOPATH B S (::618) (::655))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_031_4__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::380) (::356))
+          (IOPATH A CO (::303) (::326))
+          (IOPATH B CO (::282) (::334))
+          (IOPATH CI S (::593) (::632))
+          (IOPATH A S (::544) (::556))
+          (IOPATH B S (::570) (::546))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_031_5__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::275) (::316))
+          (IOPATH A CO (::303) (::350))
+          (IOPATH B CO (::285) (::348))
+          (IOPATH CI S (::543) (::516))
+          (IOPATH A S (::556) (::545))
+          (IOPATH B S (::573) (::536))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_031_6__1705)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::280) (::315))
+          (IOPATH A CO (::303) (::350))
+          (IOPATH B CO (::291) (::347))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::567) (::557))
+          (IOPATH B S (::583) (::554))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_031_7__5122)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::275) (::316))
+          (IOPATH A CO (::309) (::349))
+          (IOPATH B CO (::291) (::347))
+          (IOPATH CI S (::543) (::516))
+          (IOPATH A S (::555) (::552))
+          (IOPATH B S (::572) (::542))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_031_8__8246)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::280) (::315))
+          (IOPATH A CO (::310) (::349))
+          (IOPATH B CO (::285) (::348))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_031_9__7098)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::280) (::315))
+          (IOPATH A CO (::302) (::350))
+          (IOPATH B CO (::284) (::348))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::567) (::556))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_031_10__6131)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::274) (::316))
+          (IOPATH A CO (::309) (::349))
+          (IOPATH B CO (::284) (::348))
+          (IOPATH CI S (::553) (::527))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_031_11__1881)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::274) (::316))
+          (IOPATH A CO (::309) (::349))
+          (IOPATH B CO (::291) (::347))
+          (IOPATH CI S (::543) (::516))
+          (IOPATH A S (::555) (::551))
+          (IOPATH B S (::572) (::542))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1")
+     (INSTANCE square_mul_27_19_cdnfadd_031_12__5115)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::280) (::315))
+          (IOPATH A CO (::309) (::349))
+          (IOPATH B CO (::284) (::348))
+          (IOPATH CI S (::552) (::533))
+          (IOPATH A S (::566) (::563))
+          (IOPATH B S (::584) (::548))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDHX1")
+     (INSTANCE square_mul_27_19_g1378__7482)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A CO (::397) (::379))
+          (IOPATH B CO (::310) (::216))
+          (IOPATH A S (::510) (::472))
+          (IOPATH B S (::317) (::397))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AOI21XL")
+     (INSTANCE square_mul_27_19_g1379__4733)
+     (DELAY
+        (ABSOLUTE
+          (PORT A0 (::0.0))
+          (PORT A1 (::0.0))
+          (PORT B0 (::0.0))
+          (IOPATH A0 Y (::282) (::219))
+          (IOPATH B0 Y (::247) (::241))
+          (IOPATH A1 Y (::286) (::215))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AOI21XL")
+     (INSTANCE square_mul_27_19_g1380__6161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A0 (::0.0))
+          (PORT A1 (::0.0))
+          (PORT B0 (::0.0))
+          (IOPATH A0 Y (::336) (::296))
+          (IOPATH B0 Y (::309) (::297))
+          (IOPATH A1 Y (::341) (::289))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AOI21XL")
+     (INSTANCE square_mul_27_19_g1381__9315)
+     (DELAY
+        (ABSOLUTE
+          (PORT A0 (::0.0))
+          (PORT A1 (::0.0))
+          (PORT B0 (::0.0))
+          (IOPATH A0 Y (::321) (::257))
+          (IOPATH B0 Y (::310) (::297))
+          (IOPATH A1 Y (::361) (::292))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AOI21XL")
+     (INSTANCE square_mul_27_19_g1382__9945)
+     (DELAY
+        (ABSOLUTE
+          (PORT A0 (::0.0))
+          (PORT A1 (::0.0))
+          (PORT B0 (::0.0))
+          (IOPATH A0 Y (::321) (::257))
+          (IOPATH B0 Y (::306) (::297))
+          (IOPATH A1 Y (::326) (::252))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AOI21XL")
+     (INSTANCE square_mul_27_19_g1383__2883)
+     (DELAY
+        (ABSOLUTE
+          (PORT A0 (::0.0))
+          (PORT A1 (::0.0))
+          (PORT B0 (::0.0))
+          (IOPATH A0 Y (::318) (::262))
+          (IOPATH B0 Y (::252) (::243))
+          (IOPATH A1 Y (::321) (::254))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AOI21XL")
+     (INSTANCE square_mul_27_19_g1384__2346)
+     (DELAY
+        (ABSOLUTE
+          (PORT A0 (::0.0))
+          (PORT A1 (::0.0))
+          (PORT B0 (::0.0))
+          (IOPATH A0 Y (::321) (::257))
+          (IOPATH B0 Y (::306) (::297))
+          (IOPATH A1 Y (::326) (::252))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AOI21XL")
+     (INSTANCE square_mul_27_19_g1385__1666)
+     (DELAY
+        (ABSOLUTE
+          (PORT A0 (::0.0))
+          (PORT A1 (::0.0))
+          (PORT B0 (::0.0))
+          (IOPATH A0 Y (::321) (::257))
+          (IOPATH B0 Y (::287) (::264))
+          (IOPATH A1 Y (::326) (::253))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AOI21XL")
+     (INSTANCE square_mul_27_19_g1386__7410)
+     (DELAY
+        (ABSOLUTE
+          (PORT A0 (::0.0))
+          (PORT A1 (::0.0))
+          (PORT B0 (::0.0))
+          (IOPATH A0 Y (::321) (::257))
+          (IOPATH B0 Y (::306) (::297))
+          (IOPATH A1 Y (::326) (::252))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AOI21XL")
+     (INSTANCE square_mul_27_19_g1387__6417)
+     (DELAY
+        (ABSOLUTE
+          (PORT A0 (::0.0))
+          (PORT A1 (::0.0))
+          (PORT B0 (::0.0))
+          (IOPATH A0 Y (::321) (::258))
+          (IOPATH B0 Y (::292) (::264))
+          (IOPATH A1 Y (::341) (::288))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AOI21XL")
+     (INSTANCE square_mul_27_19_g1388__5477)
+     (DELAY
+        (ABSOLUTE
+          (PORT A0 (::0.0))
+          (PORT A1 (::0.0))
+          (PORT B0 (::0.0))
+          (IOPATH A0 Y (::282) (::219))
+          (IOPATH B0 Y (::247) (::241))
+          (IOPATH A1 Y (::286) (::215))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AOI21XL")
+     (INSTANCE square_mul_27_19_g1389__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A0 (::0.0))
+          (PORT A1 (::0.0))
+          (PORT B0 (::0.0))
+          (IOPATH A0 Y (::321) (::257))
+          (IOPATH B0 Y (::306) (::297))
+          (IOPATH A1 Y (::326) (::253))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AOI21XL")
+     (INSTANCE square_mul_27_19_g1390__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A0 (::0.0))
+          (PORT A1 (::0.0))
+          (PORT B0 (::0.0))
+          (IOPATH A0 Y (::358) (::300))
+          (IOPATH B0 Y (::292) (::266))
+          (IOPATH A1 Y (::361) (::292))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AOI21XL")
+     (INSTANCE square_mul_27_19_g1391__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A0 (::0.0))
+          (PORT A1 (::0.0))
+          (PORT B0 (::0.0))
+          (IOPATH A0 Y (::337) (::297))
+          (IOPATH B0 Y (::310) (::297))
+          (IOPATH A1 Y (::342) (::292))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AOI21XL")
+     (INSTANCE square_mul_27_19_g1392__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A0 (::0.0))
+          (PORT A1 (::0.0))
+          (PORT B0 (::0.0))
+          (IOPATH A0 Y (::250) (::196))
+          (IOPATH B0 Y (::168) (::189))
+          (IOPATH A1 Y (::225) (::176))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "XNOR2X1")
+     (INSTANCE square_mul_27_19_g1393__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::372) (::411))
+          (IOPATH B Y (::425) (::356))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1394__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::314) (::251))
+          (IOPATH B Y (::266) (::250))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1395__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::365) (::285))
+          (IOPATH B Y (::328) (::309))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1396__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::389) (::300))
+          (IOPATH B Y (::328) (::312))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1397__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::348) (::202))
+          (IOPATH B Y (::335) (::194))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1398__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::390) (::222))
+          (IOPATH B Y (::340) (::167))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1399__1705)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::348) (::202))
+          (IOPATH B Y (::335) (::194))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1400__5122)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::355) (::175))
+          (IOPATH B Y (::340) (::167))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1401__8246)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::355) (::174))
+          (IOPATH B Y (::340) (::167))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1402__7098)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::371) (::221))
+          (IOPATH B Y (::356) (::211))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1403__6131)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::370) (::218))
+          (IOPATH B Y (::355) (::210))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1404__1881)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::328) (::198))
+          (IOPATH B Y (::298) (::148))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1405__5115)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::313) (::154))
+          (IOPATH B Y (::298) (::147))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1406__7482)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::313) (::154))
+          (IOPATH B Y (::298) (::147))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1407__4733)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::313) (::155))
+          (IOPATH B Y (::298) (::148))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE square_mul_27_19_g1408__6161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::366) (::351))
+          (IOPATH B Y (::260) (::248))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1409__9315)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::292))
+          (IOPATH B Y (::312) (::279))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1410__9945)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::348) (::266))
+          (IOPATH B Y (::322) (::308))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1411__2883)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::380) (::323))
+          (IOPATH B Y (::280) (::260))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1412__2346)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::374) (::294))
+          (IOPATH B Y (::330) (::310))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1413__1666)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::416) (::342))
+          (IOPATH B Y (::324) (::284))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1414__7410)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::339) (::278))
+          (IOPATH B Y (::272) (::255))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1415__6417)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::391) (::313))
+          (IOPATH B Y (::334) (::313))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1416__5477)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::399) (::323))
+          (IOPATH B Y (::336) (::314))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1417__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::408) (::332))
+          (IOPATH B Y (::322) (::283))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1418__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::416) (::342))
+          (IOPATH B Y (::338) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1419__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::335) (::201))
+          (IOPATH B Y (::350) (::208))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1420__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::355) (::174))
+          (IOPATH B Y (::340) (::167))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1421__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::355) (::174))
+          (IOPATH B Y (::340) (::167))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1422__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::310) (::236))
+          (IOPATH B Y (::364) (::305))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1423__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::322) (::208))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE square_mul_27_19_g1424__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::404) (::388))
+          (IOPATH B Y (::432) (::378))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE square_mul_27_19_g1425__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::416) (::399))
+          (IOPATH B Y (::445) (::388))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE square_mul_27_19_g1426__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::405) (::383))
+          (IOPATH B Y (::445) (::388))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1427__1705)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::322) (::208))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1428__5122)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::338) (::221))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE square_mul_27_19_g1429__8246)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::392) (::372))
+          (IOPATH B Y (::432) (::378))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE square_mul_27_19_g1430__7098)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::416) (::399))
+          (IOPATH B Y (::445) (::388))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE square_mul_27_19_g1431__6131)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::407) (::386))
+          (IOPATH B Y (::445) (::388))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE square_mul_27_19_g1432__1881)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::395) (::376))
+          (IOPATH B Y (::274) (::227))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1433__5115)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::296) (::220))
+          (IOPATH B Y (::356) (::298))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE square_mul_27_19_g1434__7482)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::253) (::171))
+          (IOPATH B Y (::274) (::227))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE square_mul_27_19_g1435__4733)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::266) (::183))
+          (IOPATH B Y (::286) (::237))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE square_mul_27_19_g1436__6161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::405) (::383))
+          (IOPATH B Y (::445) (::388))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1437__9315)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::338) (::221))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1438__9945)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::338) (::243))
+          (IOPATH B Y (::393) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE square_mul_27_19_g1439__2883)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::407) (::386))
+          (IOPATH B Y (::445) (::388))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1440__2346)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::296) (::220))
+          (IOPATH B Y (::365) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE square_mul_27_19_g1441__1666)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::254) (::173))
+          (IOPATH B Y (::432) (::378))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1442__7410)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::280) (::186))
+          (IOPATH B Y (::373) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE square_mul_27_19_g1443__6417)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::404) (::388))
+          (IOPATH B Y (::432) (::378))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE square_mul_27_19_g1444__5477)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::404) (::388))
+          (IOPATH B Y (::432) (::378))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1445__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::295) (::199))
+          (IOPATH B Y (::356) (::298))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE square_mul_27_19_g1446__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::405) (::383))
+          (IOPATH B Y (::445) (::388))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE square_mul_27_19_g1447__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::407) (::386))
+          (IOPATH B Y (::445) (::388))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE square_mul_27_19_g1448__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::392) (::372))
+          (IOPATH B Y (::274) (::227))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE square_mul_27_19_g1449__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::395) (::376))
+          (IOPATH B Y (::432) (::378))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE square_mul_27_19_g1450__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::416) (::399))
+          (IOPATH B Y (::286) (::237))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE square_mul_27_19_g1451__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::404) (::388))
+          (IOPATH B Y (::432) (::378))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1452__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::295) (::199))
+          (IOPATH B Y (::373) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1453__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::296) (::220))
+          (IOPATH B Y (::365) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1454__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::338) (::243))
+          (IOPATH B Y (::420) (::344))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1455__1705)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::346) (::252))
+          (IOPATH B Y (::384) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1456__5122)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::338) (::243))
+          (IOPATH B Y (::412) (::336))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1457__8246)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::296) (::220))
+          (IOPATH B Y (::364) (::305))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1458__7098)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::296) (::220))
+          (IOPATH B Y (::364) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1459__6131)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::346) (::252))
+          (IOPATH B Y (::393) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1460__1881)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::346) (::252))
+          (IOPATH B Y (::402) (::326))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1461__5115)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::346) (::252))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1462__7482)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::353) (::260))
+          (IOPATH B Y (::376) (::298))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1463__4733)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::304) (::228))
+          (IOPATH B Y (::365) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1464__6161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::304) (::228))
+          (IOPATH B Y (::373) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1465__9315)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::353) (::260))
+          (IOPATH B Y (::384) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1466__9945)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::353) (::260))
+          (IOPATH B Y (::393) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1467__2883)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::304) (::228))
+          (IOPATH B Y (::364) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1468__2346)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::346) (::252))
+          (IOPATH B Y (::409) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1469__1666)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::304) (::228))
+          (IOPATH B Y (::366) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1470__7410)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::360) (::268))
+          (IOPATH B Y (::367) (::288))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1471__6417)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::310) (::236))
+          (IOPATH B Y (::356) (::298))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1472__5477)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::317) (::244))
+          (IOPATH B Y (::331) (::271))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1473__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::353) (::260))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1474__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::353) (::260))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1475__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::367) (::276))
+          (IOPATH B Y (::358) (::279))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1476__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::360) (::268))
+          (IOPATH B Y (::384) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1477__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::310) (::236))
+          (IOPATH B Y (::373) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1478__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::360) (::268))
+          (IOPATH B Y (::393) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1479__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::324) (::252))
+          (IOPATH B Y (::323) (::262))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1480__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::284))
+          (IOPATH B Y (::349) (::269))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1481__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::310) (::236))
+          (IOPATH B Y (::366) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1")
+     (INSTANCE square_mul_27_19_g1482__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::395) (::376))
+          (IOPATH B Y (::432) (::378))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1483__1705)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::353) (::260))
+          (IOPATH B Y (::410) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1484__5122)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::360) (::268))
+          (IOPATH B Y (::402) (::326))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1485__8246)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::367) (::276))
+          (IOPATH B Y (::376) (::298))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1486__7098)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::284))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1487__6131)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::284))
+          (IOPATH B Y (::358) (::279))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1488__1881)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::317) (::244))
+          (IOPATH B Y (::365) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1489__5115)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::292))
+          (IOPATH B Y (::393) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1490__7482)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::367) (::276))
+          (IOPATH B Y (::384) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1491__4733)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::360) (::268))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1492__6161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::284))
+          (IOPATH B Y (::349) (::269))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1493__9315)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::284))
+          (IOPATH B Y (::367) (::288))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1494__9945)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::367) (::276))
+          (IOPATH B Y (::393) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1495__2883)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::360) (::268))
+          (IOPATH B Y (::420) (::344))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1496__2346)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::348) (::266))
+          (IOPATH B Y (::375) (::286))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1497__1666)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::292))
+          (IOPATH B Y (::376) (::298))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1498__7410)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::284))
+          (IOPATH B Y (::376) (::298))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1499__6417)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::367) (::276))
+          (IOPATH B Y (::402) (::326))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1500__5477)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::284))
+          (IOPATH B Y (::358) (::279))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1501__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::317) (::244))
+          (IOPATH B Y (::364) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1502__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::317) (::244))
+          (IOPATH B Y (::364) (::305))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1503__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::360) (::268))
+          (IOPATH B Y (::412) (::336))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1504__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::367) (::276))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1505__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::284))
+          (IOPATH B Y (::410) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1506__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::284))
+          (IOPATH B Y (::384) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1507__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::284))
+          (IOPATH B Y (::367) (::288))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1508__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::284))
+          (IOPATH B Y (::409) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1509__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::324) (::252))
+          (IOPATH B Y (::365) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1510__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::284))
+          (IOPATH B Y (::393) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1511__1705)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::292))
+          (IOPATH B Y (::358) (::279))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1512__5122)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::367) (::276))
+          (IOPATH B Y (::420) (::344))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1513__8246)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::284))
+          (IOPATH B Y (::376) (::298))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1514__7098)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::284))
+          (IOPATH B Y (::402) (::326))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1515__6131)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::292))
+          (IOPATH B Y (::349) (::269))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1516__1881)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::331) (::259))
+          (IOPATH B Y (::366) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1517__5115)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::284))
+          (IOPATH B Y (::384) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1518__7482)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::292))
+          (IOPATH B Y (::367) (::288))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1519__4733)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::284))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1520__6161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::367) (::276))
+          (IOPATH B Y (::409) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1521__9315)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::324) (::252))
+          (IOPATH B Y (::364) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1522__9945)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::324) (::252))
+          (IOPATH B Y (::366) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1523__2883)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::284))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1524__2346)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::284))
+          (IOPATH B Y (::393) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1525__1666)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::331) (::259))
+          (IOPATH B Y (::365) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1526__7410)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::292))
+          (IOPATH B Y (::376) (::298))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1527__6417)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::389) (::300))
+          (IOPATH B Y (::358) (::279))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1528__5477)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::331) (::259))
+          (IOPATH B Y (::373) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1529__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::284))
+          (IOPATH B Y (::402) (::326))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1530__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::292))
+          (IOPATH B Y (::367) (::288))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1531__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::292))
+          (IOPATH B Y (::384) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1532__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::94) (::164))
+          (IOPATH B Y (::307) (::354))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1533__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::383) (::284))
+          (IOPATH B Y (::384) (::288))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1534__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::98) (::172))
+          (IOPATH B Y (::312) (::363))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1535__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::383) (::284))
+          (IOPATH B Y (::418) (::314))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1536__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::94) (::164))
+          (IOPATH B Y (::307) (::354))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1537__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::98) (::172))
+          (IOPATH B Y (::312) (::363))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1538__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::296))
+          (IOPATH B Y (::368) (::282))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1539__1705)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::261) (::220))
+          (IOPATH B Y (::242) (::204))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1540__5122)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::98) (::172))
+          (IOPATH B Y (::312) (::363))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1541__8246)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::98) (::172))
+          (IOPATH B Y (::312) (::363))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1542__7098)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::314) (::251))
+          (IOPATH B Y (::373) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1543__6131)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::416) (::341))
+          (IOPATH B Y (::409) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1544__1881)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::292))
+          (IOPATH B Y (::384) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1545__5115)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::284))
+          (IOPATH B Y (::420) (::344))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1546__7482)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::292))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1547__4733)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::389) (::300))
+          (IOPATH B Y (::376) (::298))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1548__6161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::292))
+          (IOPATH B Y (::393) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1549__9315)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::348) (::266))
+          (IOPATH B Y (::367) (::288))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1550__9945)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::284))
+          (IOPATH B Y (::410) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1551__2883)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::284))
+          (IOPATH B Y (::412) (::336))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1552__2346)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::331) (::259))
+          (IOPATH B Y (::364) (::305))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1553__1666)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::416) (::341))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1554__7410)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::292))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1555__6417)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::389) (::300))
+          (IOPATH B Y (::384) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1556__5477)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::292))
+          (IOPATH B Y (::402) (::326))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1557__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::292))
+          (IOPATH B Y (::420) (::344))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1558__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::416) (::342))
+          (IOPATH B Y (::412) (::336))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1559__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::372) (::314))
+          (IOPATH B Y (::364) (::305))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1560__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::292))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1561__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::389) (::300))
+          (IOPATH B Y (::393) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1562__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::348) (::266))
+          (IOPATH B Y (::384) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1563__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::338) (::267))
+          (IOPATH B Y (::365) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1564__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::338) (::267))
+          (IOPATH B Y (::364) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1565__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::292))
+          (IOPATH B Y (::409) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1566__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::292))
+          (IOPATH B Y (::412) (::336))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1567__1705)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::389) (::300))
+          (IOPATH B Y (::402) (::326))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1568__5122)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::304))
+          (IOPATH B Y (::349) (::269))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1569__8246)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::408) (::332))
+          (IOPATH B Y (::412) (::336))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1570__7098)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::338) (::267))
+          (IOPATH B Y (::373) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1571__6131)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::306) (::242))
+          (IOPATH B Y (::348) (::289))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1572__1881)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::389) (::300))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1573__5115)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::408) (::332))
+          (IOPATH B Y (::410) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1574__7482)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::399) (::323))
+          (IOPATH B Y (::409) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1575__4733)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::389) (::300))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1576__6161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::348) (::266))
+          (IOPATH B Y (::402) (::326))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1577__9315)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::338) (::267))
+          (IOPATH B Y (::366) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1578__9945)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::338) (::267))
+          (IOPATH B Y (::364) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1579__2883)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::292))
+          (IOPATH B Y (::409) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1580__2346)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::357) (::275))
+          (IOPATH B Y (::393) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1581__1666)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::389) (::300))
+          (IOPATH B Y (::420) (::344))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1582__7410)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::348) (::266))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1583__6417)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::365) (::285))
+          (IOPATH B Y (::384) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1584__5477)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::399) (::323))
+          (IOPATH B Y (::412) (::336))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1585__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::357) (::275))
+          (IOPATH B Y (::402) (::326))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1586__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::348) (::266))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1587__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::399) (::323))
+          (IOPATH B Y (::410) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1588__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::389) (::300))
+          (IOPATH B Y (::410) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1589__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::389) (::300))
+          (IOPATH B Y (::409) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1590__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::389) (::300))
+          (IOPATH B Y (::412) (::336))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1591__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::364) (::305))
+          (IOPATH B Y (::373) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1592__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::357) (::275))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1593__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::306) (::242))
+          (IOPATH B Y (::373) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1594__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::365) (::285))
+          (IOPATH B Y (::402) (::326))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1595__1705)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::357) (::275))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1596__5122)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::331) (::269))
+          (IOPATH B Y (::348) (::289))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1597__8246)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::391) (::313))
+          (IOPATH B Y (::410) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1598__7098)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::365) (::285))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1599__6131)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::348) (::266))
+          (IOPATH B Y (::409) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1600__1881)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::348) (::266))
+          (IOPATH B Y (::410) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1601__5115)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::348) (::266))
+          (IOPATH B Y (::412) (::336))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1602__7482)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::292))
+          (IOPATH B Y (::402) (::326))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1603__4733)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::391) (::313))
+          (IOPATH B Y (::412) (::336))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1604__6161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::347) (::287))
+          (IOPATH B Y (::364) (::305))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1605__9315)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::365) (::285))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1606__9945)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::374) (::294))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1607__2883)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::314) (::251))
+          (IOPATH B Y (::364) (::306))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1608__2346)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::357) (::275))
+          (IOPATH B Y (::412) (::336))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1609__1666)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::357) (::275))
+          (IOPATH B Y (::409) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1610__7410)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::365) (::285))
+          (IOPATH B Y (::420) (::344))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1611__6417)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::304))
+          (IOPATH B Y (::402) (::326))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1612__5477)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::304))
+          (IOPATH B Y (::410) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1613__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::331) (::269))
+          (IOPATH B Y (::365) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1614__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::304))
+          (IOPATH B Y (::412) (::336))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1615__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::304))
+          (IOPATH B Y (::409) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1616__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::331) (::269))
+          (IOPATH B Y (::373) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1617__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::365) (::285))
+          (IOPATH B Y (::409) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1618__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::365) (::285))
+          (IOPATH B Y (::412) (::336))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1619__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::365) (::285))
+          (IOPATH B Y (::410) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1620__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::382) (::304))
+          (IOPATH B Y (::411) (::335))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1621__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::416) (::342))
+          (IOPATH B Y (::384) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1622__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::356) (::296))
+          (IOPATH B Y (::365) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1623__1705)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::339) (::278))
+          (IOPATH B Y (::373) (::316))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1624__5122)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::374) (::294))
+          (IOPATH B Y (::410) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1625__8246)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::374) (::294))
+          (IOPATH B Y (::412) (::336))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1626__7098)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::374) (::294))
+          (IOPATH B Y (::409) (::334))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1627__6131)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::391) (::313))
+          (IOPATH B Y (::420) (::344))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1628__1881)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::94) (::164))
+          (IOPATH B Y (::93) (::159))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1629__5115)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::103) (::177))
+          (IOPATH B Y (::96) (::166))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1630__7482)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::444) (::353))
+          (IOPATH B Y (::429) (::337))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1631__4733)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::94) (::164))
+          (IOPATH B Y (::93) (::159))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1632__6161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::98) (::172))
+          (IOPATH B Y (::96) (::166))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1633__9315)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::409) (::338))
+          (IOPATH B Y (::395) (::322))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1634__9945)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::104) (::178))
+          (IOPATH B Y (::96) (::166))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1635__2883)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::100) (::169))
+          (IOPATH B Y (::93) (::159))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1636__2346)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::435) (::343))
+          (IOPATH B Y (::420) (::327))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1637__1666)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::94) (::164))
+          (IOPATH B Y (::93) (::159))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1638__7410)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::98) (::172))
+          (IOPATH B Y (::96) (::166))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1639__6417)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::375) (::300))
+          (IOPATH B Y (::377) (::303))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1640__5477)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::452) (::362))
+          (IOPATH B Y (::447) (::356))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1641__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::94) (::164))
+          (IOPATH B Y (::93) (::159))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1642__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::98) (::172))
+          (IOPATH B Y (::96) (::166))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1643__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::418) (::323))
+          (IOPATH B Y (::402) (::308))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1644__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::101) (::171))
+          (IOPATH B Y (::93) (::159))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1645__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::94) (::164))
+          (IOPATH B Y (::93) (::159))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1646__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::98) (::172))
+          (IOPATH B Y (::96) (::166))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1647__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::299) (::322))
+          (IOPATH B Y (::96) (::166))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1648__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::418) (::347))
+          (IOPATH B Y (::403) (::331))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1649__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::409) (::313))
+          (IOPATH B Y (::393) (::298))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1650__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::94) (::164))
+          (IOPATH B Y (::93) (::159))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1651__1705)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::302) (::325))
+          (IOPATH B Y (::96) (::166))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1652__5122)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::315) (::335))
+          (IOPATH B Y (::101) (::171))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1653__8246)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::294) (::314))
+          (IOPATH B Y (::98) (::164))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1654__7098)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::98) (::172))
+          (IOPATH B Y (::96) (::166))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1655__6131)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::408) (::336))
+          (IOPATH B Y (::412) (::340))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1656__1881)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::350) (::302))
+          (IOPATH B Y (::334) (::286))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1657__5115)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::297) (::317))
+          (IOPATH B Y (::100) (::165))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1658__7482)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::315) (::335))
+          (IOPATH B Y (::295) (::307))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1659__4733)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::94) (::164))
+          (IOPATH B Y (::93) (::159))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XL")
+     (INSTANCE square_mul_27_19_g1660__6161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::358) (::281))
+          (IOPATH B Y (::342) (::266))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XL")
+     (INSTANCE square_mul_27_19_g1661__9315)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::336) (::367))
+          (IOPATH B Y (::319) (::342))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1663)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::419) (::377))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1664)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::472) (::427))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1665)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::486) (::439))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1666)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::486) (::439))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1667)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::499) (::452))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1668)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::223) (::203))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1669)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::234) (::212))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1670)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::255) (::231))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1671)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::266) (::241))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1672)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::298) (::269))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1673)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::316) (::286))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1675)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::406) (::364))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1676)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::432) (::389))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1677)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::446) (::402))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1678)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::459) (::414))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1679)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::472) (::427))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::212) (::193))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1681)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::244) (::222))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1682)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::277) (::250))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1683)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::288) (::260))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1684)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::304) (::275))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1685)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::534) (::431))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1686)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::538) (::434))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVX1")
+     (INSTANCE square_mul_27_19_g1687)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::554) (::446))
+        )
+     )
+  )
+)

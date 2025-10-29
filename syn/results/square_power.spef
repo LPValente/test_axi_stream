@@ -1,0 +1,5980 @@
+*SPEF "IEEE 1481-1998"
+*DESIGN "square"
+*DATE "Fri Sep 12 10:33:50 am 2025"
+*VENDOR "Cadence Design Systems"
+*PROGRAM "Genus(TM) Synthesis Solution"
+*VERSION "21.11-s126_1"
+*DESIGN_FLOW "PIN_CAP NONE" "NAME_SCOPE LOCAL"
+*DIVIDER /
+*DELIMITER :
+*BUS_DELIMITER []
+*T_UNIT 1 NS
+*C_UNIT 1 FF
+*R_UNIT 1 OHM
+*L_UNIT 1 HENRY
+// Wireload mode: enclosed
+
+*NAME_MAP
+
+*1 clk
+*2 en
+*3 in[31]
+*4 in[30]
+*5 in[29]
+*6 in[28]
+*7 in[27]
+*8 in[26]
+*9 in[25]
+*10 in[24]
+*11 in[23]
+*12 in[22]
+*13 in[21]
+*14 in[20]
+*15 in[19]
+*16 in[18]
+*17 in[17]
+*18 in[16]
+*19 in[15]
+*20 in[14]
+*21 in[13]
+*22 in[12]
+*23 in[11]
+*24 in[10]
+*25 in[9]
+*26 in[8]
+*27 in[7]
+*28 in[6]
+*29 in[5]
+*30 in[4]
+*31 in[3]
+*32 in[2]
+*33 in[1]
+*34 in[0]
+*35 out[31]
+*36 out[30]
+*37 out[29]
+*38 out[28]
+*39 out[27]
+*40 out[26]
+*41 out[25]
+*42 out[24]
+*43 out[23]
+*44 out[22]
+*45 out[21]
+*46 out[20]
+*47 out[19]
+*48 out[18]
+*49 out[17]
+*50 out[16]
+*51 out[15]
+*52 out[14]
+*53 out[13]
+*54 out[12]
+*55 out[11]
+*56 out[10]
+*57 out[9]
+*58 out[8]
+*59 out[7]
+*60 out[6]
+*61 out[5]
+*62 out[4]
+*63 out[3]
+*64 out[2]
+*65 out[1]
+*66 out[0]
+*67 out[0]
+*68 out[2]
+*69 out[3]
+*70 out[4]
+*71 out[5]
+*72 out[6]
+*73 out[7]
+*74 out[8]
+*75 out[9]
+*76 out[10]
+*77 out[11]
+*78 out[12]
+*79 out[13]
+*80 out[14]
+*81 out[15]
+*82 out[16]
+*83 out[17]
+*84 out[18]
+*85 out[19]
+*86 out[20]
+*87 out[21]
+*88 out[22]
+*89 out[23]
+*90 out[24]
+*91 out[25]
+*92 out[26]
+*93 out[27]
+*94 out[28]
+*95 out[29]
+*96 out[30]
+*97 out[31]
+*98 n_0
+*99 n_1
+*100 in[15]
+*101 in[14]
+*102 in[13]
+*103 in[12]
+*104 in[11]
+*105 in[10]
+*106 in[9]
+*107 in[8]
+*108 in[7]
+*109 in[6]
+*110 in[5]
+*111 in[4]
+*112 in[3]
+*113 in[2]
+*114 in[1]
+*115 n_19
+*116 n_20
+*117 n_21
+*118 n_22
+*119 n_23
+*120 n_24
+*121 n_25
+*122 n_26
+*123 n_27
+*124 n_28
+*125 n_29
+*126 n_30
+*127 n_31
+*128 n_32
+*129 n_33
+*130 n_34
+*131 n_35
+*132 n_36
+*133 n_37
+*134 n_38
+*135 n_39
+*136 n_40
+*137 n_41
+*138 n_42
+*139 n_43
+*140 n_44
+*141 n_45
+*142 n_46
+*143 n_47
+*144 in[0]
+*145 clk
+*146 en
+*147 square_mul_14_29_n_1
+*148 square_mul_14_29_n_2
+*149 square_mul_14_29_n_3
+*150 square_mul_14_29_n_4
+*151 square_mul_14_29_n_5
+*152 square_mul_14_29_n_6
+*153 square_mul_14_29_n_7
+*154 square_mul_14_29_n_8
+*155 square_mul_14_29_n_9
+*156 square_mul_14_29_n_10
+*157 square_mul_14_29_n_11
+*158 square_mul_14_29_n_12
+*159 square_mul_14_29_n_13
+*160 square_mul_14_29_n_14
+*161 square_mul_14_29_n_15
+*162 square_mul_14_29_n_16
+*163 square_mul_14_29_n_17
+*164 square_mul_14_29_n_18
+*165 square_mul_14_29_n_19
+*166 square_mul_14_29_n_20
+*167 square_mul_14_29_n_21
+*168 square_mul_14_29_n_22
+*169 square_mul_14_29_n_23
+*170 square_mul_14_29_n_24
+*171 square_mul_14_29_n_25
+*172 square_mul_14_29_n_26
+*173 square_mul_14_29_n_27
+*174 square_mul_14_29_n_28
+*175 square_mul_14_29_n_29
+*176 square_mul_14_29_n_30
+*177 square_mul_14_29_n_31
+*178 square_mul_14_29_n_32
+*179 square_mul_14_29_n_33
+*180 square_mul_14_29_n_34
+*181 square_mul_14_29_n_35
+*182 square_mul_14_29_n_36
+*183 square_mul_14_29_n_37
+*184 square_mul_14_29_n_38
+*185 square_mul_14_29_n_39
+*186 square_mul_14_29_n_40
+*187 square_mul_14_29_n_41
+*188 square_mul_14_29_n_42
+*189 square_mul_14_29_n_43
+*190 square_mul_14_29_n_44
+*191 square_mul_14_29_n_45
+*192 square_mul_14_29_n_46
+*193 square_mul_14_29_n_47
+*194 square_mul_14_29_n_48
+*195 square_mul_14_29_n_49
+*196 square_mul_14_29_n_50
+*197 square_mul_14_29_n_51
+*198 square_mul_14_29_n_52
+*199 square_mul_14_29_n_53
+*200 square_mul_14_29_n_54
+*201 square_mul_14_29_n_55
+*202 square_mul_14_29_n_56
+*203 square_mul_14_29_n_57
+*204 square_mul_14_29_n_58
+*205 square_mul_14_29_n_59
+*206 square_mul_14_29_n_60
+*207 square_mul_14_29_n_61
+*208 square_mul_14_29_n_62
+*209 square_mul_14_29_n_63
+*210 square_mul_14_29_n_64
+*211 square_mul_14_29_n_65
+*212 square_mul_14_29_n_66
+*213 square_mul_14_29_n_67
+*214 square_mul_14_29_n_68
+*215 square_mul_14_29_n_69
+*216 square_mul_14_29_n_70
+*217 square_mul_14_29_n_71
+*218 square_mul_14_29_n_72
+*219 square_mul_14_29_n_73
+*220 square_mul_14_29_n_74
+*221 square_mul_14_29_n_75
+*222 square_mul_14_29_n_76
+*223 square_mul_14_29_n_77
+*224 square_mul_14_29_n_78
+*225 square_mul_14_29_n_79
+*226 square_mul_14_29_n_80
+*227 square_mul_14_29_n_81
+*228 square_mul_14_29_n_82
+*229 square_mul_14_29_n_83
+*230 square_mul_14_29_n_84
+*231 square_mul_14_29_n_85
+*232 square_mul_14_29_n_86
+*233 square_mul_14_29_n_87
+*234 square_mul_14_29_n_88
+*235 square_mul_14_29_n_89
+*236 square_mul_14_29_n_90
+*237 square_mul_14_29_n_91
+*238 square_mul_14_29_n_92
+*239 square_mul_14_29_n_93
+*240 square_mul_14_29_n_94
+*241 square_mul_14_29_n_95
+*242 square_mul_14_29_n_96
+*243 square_mul_14_29_n_97
+*244 square_mul_14_29_n_98
+*245 square_mul_14_29_n_99
+*246 square_mul_14_29_n_100
+*247 square_mul_14_29_n_101
+*248 square_mul_14_29_n_102
+*249 square_mul_14_29_n_103
+*250 square_mul_14_29_n_104
+*251 square_mul_14_29_n_105
+*252 square_mul_14_29_n_106
+*253 square_mul_14_29_n_107
+*254 square_mul_14_29_n_108
+*255 square_mul_14_29_n_109
+*256 square_mul_14_29_n_110
+*257 square_mul_14_29_n_111
+*258 square_mul_14_29_n_112
+*259 square_mul_14_29_n_113
+*260 square_mul_14_29_n_114
+*261 square_mul_14_29_n_115
+*262 square_mul_14_29_n_116
+*263 square_mul_14_29_n_117
+*264 square_mul_14_29_n_118
+*265 square_mul_14_29_n_119
+*266 square_mul_14_29_n_120
+*267 square_mul_14_29_n_121
+*268 square_mul_14_29_n_122
+*269 square_mul_14_29_n_123
+*270 square_mul_14_29_n_124
+*271 square_mul_14_29_n_125
+*272 square_mul_14_29_n_126
+*273 square_mul_14_29_n_127
+*274 square_mul_14_29_n_128
+*275 square_mul_14_29_n_129
+*276 square_mul_14_29_n_130
+*277 square_mul_14_29_n_131
+*278 square_mul_14_29_n_132
+*279 square_mul_14_29_n_133
+*280 square_mul_14_29_n_134
+*281 square_mul_14_29_n_135
+*282 square_mul_14_29_n_136
+*283 square_mul_14_29_n_137
+*284 square_mul_14_29_n_138
+*285 square_mul_14_29_n_139
+*286 square_mul_14_29_n_140
+*287 square_mul_14_29_n_141
+*288 square_mul_14_29_n_142
+*289 square_mul_14_29_n_143
+*290 square_mul_14_29_n_145
+*291 square_mul_14_29_n_146
+*292 square_mul_14_29_n_147
+*293 square_mul_14_29_n_148
+*294 square_mul_14_29_n_149
+*295 square_mul_14_29_n_150
+*296 square_mul_14_29_n_151
+*297 square_mul_14_29_n_152
+*298 square_mul_14_29_n_153
+*299 square_mul_14_29_n_154
+*300 square_mul_14_29_n_155
+*301 square_mul_14_29_n_156
+*302 square_mul_14_29_n_157
+*303 square_mul_14_29_n_158
+*304 square_mul_14_29_n_159
+*305 square_mul_14_29_n_160
+*306 square_mul_14_29_n_161
+*307 square_mul_14_29_n_162
+*308 square_mul_14_29_n_163
+*309 square_mul_14_29_n_164
+*310 square_mul_14_29_n_165
+*311 square_mul_14_29_n_167
+*312 square_mul_14_29_n_168
+*313 square_mul_14_29_n_169
+*314 square_mul_14_29_n_170
+*315 square_mul_14_29_n_171
+*316 square_mul_14_29_n_172
+*317 square_mul_14_29_n_173
+*318 square_mul_14_29_n_174
+*319 square_mul_14_29_n_175
+*320 square_mul_14_29_n_176
+*321 square_mul_14_29_n_177
+*322 square_mul_14_29_n_178
+*323 square_mul_14_29_n_179
+*324 square_mul_14_29_n_180
+*325 square_mul_14_29_n_181
+*326 square_mul_14_29_n_182
+*327 square_mul_14_29_n_183
+*328 square_mul_14_29_n_184
+*329 square_mul_14_29_n_185
+*330 square_mul_14_29_n_186
+*331 square_mul_14_29_n_187
+*332 square_mul_14_29_n_188
+*333 square_mul_14_29_n_189
+*334 square_mul_14_29_n_190
+*335 square_mul_14_29_n_191
+*336 square_mul_14_29_n_192
+*337 square_mul_14_29_n_193
+*338 square_mul_14_29_n_194
+*339 square_mul_14_29_n_195
+*340 square_mul_14_29_n_196
+*341 square_mul_14_29_n_197
+*342 square_mul_14_29_n_198
+*343 square_mul_14_29_n_199
+*344 square_mul_14_29_n_200
+*345 square_mul_14_29_n_201
+*346 square_mul_14_29_n_202
+*347 square_mul_14_29_n_203
+*348 square_mul_14_29_n_204
+*349 square_mul_14_29_n_205
+*350 square_mul_14_29_n_206
+*351 square_mul_14_29_n_207
+*352 square_mul_14_29_n_208
+*353 square_mul_14_29_n_209
+*354 square_mul_14_29_n_210
+*355 square_mul_14_29_n_211
+*356 square_mul_14_29_n_212
+*357 square_mul_14_29_n_213
+*358 square_mul_14_29_n_214
+*359 square_mul_14_29_n_215
+*360 square_mul_14_29_n_216
+*361 square_mul_14_29_n_217
+*362 square_mul_14_29_n_218
+*363 square_mul_14_29_n_219
+*364 square_mul_14_29_n_220
+*365 square_mul_14_29_n_221
+*366 square_mul_14_29_n_222
+*367 square_mul_14_29_n_223
+*368 square_mul_14_29_n_224
+*369 square_mul_14_29_n_225
+*370 square_mul_14_29_n_226
+*371 square_mul_14_29_n_227
+*372 square_mul_14_29_n_228
+*373 square_mul_14_29_n_229
+*374 square_mul_14_29_n_230
+*375 square_mul_14_29_n_231
+*376 square_mul_14_29_n_232
+*377 square_mul_14_29_n_233
+*378 square_mul_14_29_n_234
+*379 square_mul_14_29_n_235
+*380 square_mul_14_29_n_236
+*381 square_mul_14_29_n_237
+*382 square_mul_14_29_n_238
+*383 square_mul_14_29_n_239
+*384 square_mul_14_29_n_240
+*385 square_mul_14_29_n_241
+*386 square_mul_14_29_n_242
+*387 square_mul_14_29_n_243
+*388 square_mul_14_29_n_244
+*389 square_mul_14_29_n_245
+*390 square_mul_14_29_n_246
+*391 square_mul_14_29_n_247
+*392 square_mul_14_29_n_248
+*393 square_mul_14_29_n_249
+*394 square_mul_14_29_n_250
+*395 square_mul_14_29_n_251
+*396 square_mul_14_29_n_252
+*397 square_mul_14_29_n_253
+*398 square_mul_14_29_n_254
+*399 square_mul_14_29_n_255
+*400 square_mul_14_29_n_256
+*401 square_mul_14_29_n_257
+*402 square_mul_14_29_n_258
+*403 square_mul_14_29_n_259
+*404 square_mul_14_29_n_260
+*405 square_mul_14_29_n_261
+*406 square_mul_14_29_n_262
+*407 square_mul_14_29_n_263
+*408 square_mul_14_29_n_264
+*409 square_mul_14_29_n_265
+*410 square_mul_14_29_n_266
+*411 square_mul_14_29_n_267
+*412 square_mul_14_29_n_268
+*413 square_mul_14_29_n_269
+*414 square_mul_14_29_n_270
+*415 square_mul_14_29_n_271
+*416 square_mul_14_29_n_272
+*417 square_mul_14_29_n_273
+*418 square_mul_14_29_n_274
+*419 square_mul_14_29_n_275
+*420 square_mul_14_29_n_276
+*421 square_mul_14_29_n_277
+*422 square_mul_14_29_n_278
+*423 square_mul_14_29_n_279
+*424 square_mul_14_29_n_280
+*425 square_mul_14_29_n_281
+*426 square_mul_14_29_n_282
+*427 square_mul_14_29_n_283
+*428 square_mul_14_29_n_284
+*429 square_mul_14_29_n_285
+*430 square_mul_14_29_n_286
+*431 square_mul_14_29_n_287
+*432 square_mul_14_29_n_288
+*433 square_mul_14_29_n_289
+*434 square_mul_14_29_n_290
+*435 square_mul_14_29_n_291
+*436 square_mul_14_29_n_292
+*437 square_mul_14_29_n_293
+*438 square_mul_14_29_n_294
+*439 square_mul_14_29_n_295
+*440 square_mul_14_29_n_296
+*441 square_mul_14_29_n_297
+*442 square_mul_14_29_n_298
+*443 square_mul_14_29_n_299
+*444 square_mul_14_29_n_300
+*445 square_mul_14_29_n_301
+*446 square_mul_14_29_n_302
+*447 square_mul_14_29_n_303
+*448 square_mul_14_29_n_304
+*449 square_mul_14_29_n_305
+*450 square_mul_14_29_n_306
+*451 square_mul_14_29_n_307
+*452 square_mul_14_29_n_308
+*453 square_mul_14_29_n_309
+*454 square_mul_14_29_n_310
+*455 square_mul_14_29_n_311
+*456 square_mul_14_29_n_312
+*457 square_mul_14_29_n_313
+*458 square_mul_14_29_n_314
+*459 square_mul_14_29_n_315
+*460 square_mul_14_29_n_316
+*461 square_mul_14_29_n_317
+*462 square_mul_14_29_n_318
+*463 square_mul_14_29_n_319
+*464 square_mul_14_29_n_320
+*465 square_mul_14_29_n_321
+*466 square_mul_14_29_n_350
+*467 square_mul_14_29_n_351
+*468 square_mul_14_29_n_352
+*469 square_mul_14_29_n_353
+*470 square_mul_14_29_n_354
+*471 square_mul_14_29_n_355
+*472 square_mul_14_29_n_356
+*473 square_mul_14_29_n_357
+*474 square_mul_14_29_n_358
+*475 square_mul_14_29_n_359
+*476 square_mul_14_29_n_360
+*477 square_mul_14_29_n_361
+*478 square_mul_14_29_n_362
+*479 square_mul_14_29_n_363
+*480 square_mul_14_29_n_364
+*481 square_mul_14_29_n_365
+*482 square_mul_14_29_n_366
+*483 square_mul_14_29_n_367
+*484 square_mul_14_29_n_368
+*485 square_mul_14_29_n_369
+*486 square_mul_14_29_n_370
+*487 square_mul_14_29_n_371
+*488 square_mul_14_29_n_372
+*489 square_mul_14_29_n_373
+*490 square_mul_14_29_n_374
+*491 square_mul_14_29_n_375
+*492 square_mul_14_29_n_376
+*493 n_393
+*494 n_405
+*495 n_407
+*496 n_411
+*497 n_422
+*498 n_433
+*499 n_444
+*500 n_455
+*501 n_466
+*502 n_477
+*503 n_488
+*504 n_499
+*505 n_510
+*506 n_521
+*507 n_532
+*508 n_543
+*509 n_554
+*510 out_regoB20Bo
+*511 out_regoB2Bo
+*512 out_regoB3Bo
+*513 out_regoB16Bo
+*514 out_regoB17Bo
+*515 out_regoB18Bo
+*516 out_regoB19Bo
+*517 out_regoB0Bo
+*518 out_regoB21Bo
+*519 out_regoB22Bo
+*520 out_regoB23Bo
+*521 out_regoB4Bo
+*522 out_regoB5Bo
+*523 out_regoB24Bo
+*524 out_regoB25Bo
+*525 out_regoB15Bo
+*526 out_regoB27Bo
+*527 out_regoB6Bo
+*528 out_regoB28Bo
+*529 out_regoB29Bo
+*530 out_regoB7Bo
+*531 out_regoB30Bo
+*532 out_regoB31Bo
+*533 out_regoB8Bo
+*534 out_regoB9Bo
+*535 out_regoB10Bo
+*536 out_regoB11Bo
+*537 out_regoB12Bo
+*538 out_regoB13Bo
+*539 out_regoB14Bo
+*540 out_regoB26Bo
+*541 g69__2398
+*542 g70__5107
+*543 square_mul_14_29_cdnfadd4__6260
+*544 square_mul_14_29_cdnfadd5__4319
+*545 square_mul_14_29_cdnfadd6__8428
+*546 square_mul_14_29_cdnfadd7__5526
+*547 square_mul_14_29_cdnfadd8__6783
+*548 square_mul_14_29_cdnfadd9__3680
+*549 square_mul_14_29_cdnfadd10__1617
+*550 square_mul_14_29_cdnfadd11__2802
+*551 square_mul_14_29_cdnfadd12__1705
+*552 square_mul_14_29_cdnfadd13__5122
+*553 square_mul_14_29_cdnfadd14__8246
+*554 square_mul_14_29_cdnfadd15__7098
+*555 square_mul_14_29_cdnfadd16__6131
+*556 square_mul_14_29_cdnfadd17__1881
+*557 square_mul_14_29_cdnfadd18__5115
+*558 square_mul_14_29_cdnfadd19__7482
+*559 square_mul_14_29_cdnfadd20__4733
+*560 square_mul_14_29_cdnfadd21__6161
+*561 square_mul_14_29_cdnfadd22__9315
+*562 square_mul_14_29_cdnfadd23__9945
+*563 square_mul_14_29_cdnfadd24__2883
+*564 square_mul_14_29_cdnfadd25__2346
+*565 square_mul_14_29_cdnfadd26__1666
+*566 square_mul_14_29_cdnfadd27__7410
+*567 square_mul_14_29_cdnfadd28__6417
+*568 square_mul_14_29_cdnfadd29__5477
+*569 square_mul_14_29_cdnfadd30__2398
+*570 square_mul_14_29_cdnfadd_006_0__5107
+*571 square_mul_14_29_cdnfadd_007_0__6260
+*572 square_mul_14_29_cdnfadd_008_0__4319
+*573 square_mul_14_29_cdnfadd_008_1__8428
+*574 square_mul_14_29_cdnfadd_009_0__5526
+*575 square_mul_14_29_cdnfadd_009_1__6783
+*576 square_mul_14_29_cdnfadd_010_0__3680
+*577 square_mul_14_29_cdnfadd_010_1__1617
+*578 square_mul_14_29_cdnfadd_010_2__2802
+*579 square_mul_14_29_cdnfadd_011_0__1705
+*580 square_mul_14_29_cdnfadd_011_1__5122
+*581 square_mul_14_29_cdnfadd_011_2__8246
+*582 square_mul_14_29_cdnfadd_012_0__7098
+*583 square_mul_14_29_cdnfadd_012_1__6131
+*584 square_mul_14_29_cdnfadd_012_2__1881
+*585 square_mul_14_29_cdnfadd_012_3__5115
+*586 square_mul_14_29_cdnfadd_013_0__7482
+*587 square_mul_14_29_cdnfadd_013_1__4733
+*588 square_mul_14_29_cdnfadd_013_2__6161
+*589 square_mul_14_29_cdnfadd_013_3__9315
+*590 square_mul_14_29_cdnfadd_014_0__9945
+*591 square_mul_14_29_cdnfadd_014_1__2883
+*592 square_mul_14_29_cdnfadd_014_2__2346
+*593 square_mul_14_29_cdnfadd_014_3__1666
+*594 square_mul_14_29_cdnfadd_014_4__7410
+*595 square_mul_14_29_cdnfadd_015_0__6417
+*596 square_mul_14_29_cdnfadd_015_1__5477
+*597 square_mul_14_29_cdnfadd_015_2__2398
+*598 square_mul_14_29_cdnfadd_015_3__5107
+*599 square_mul_14_29_cdnfadd_015_4__6260
+*600 square_mul_14_29_cdnfadd_016_0__4319
+*601 square_mul_14_29_cdnfadd_016_1__8428
+*602 square_mul_14_29_cdnfadd_016_2__5526
+*603 square_mul_14_29_cdnfadd_016_3__6783
+*604 square_mul_14_29_cdnfadd_016_4__3680
+*605 square_mul_14_29_cdnfadd_016_5__1617
+*606 square_mul_14_29_cdnfadd_017_0__2802
+*607 square_mul_14_29_cdnfadd_017_1__1705
+*608 square_mul_14_29_cdnfadd_017_2__5122
+*609 square_mul_14_29_cdnfadd_017_3__8246
+*610 square_mul_14_29_cdnfadd_017_4__7098
+*611 square_mul_14_29_cdnfadd_017_5__6131
+*612 square_mul_14_29_cdnfadd_018_0__1881
+*613 square_mul_14_29_cdnfadd_018_1__5115
+*614 square_mul_14_29_cdnfadd_018_2__7482
+*615 square_mul_14_29_cdnfadd_018_3__4733
+*616 square_mul_14_29_cdnfadd_018_4__6161
+*617 square_mul_14_29_cdnfadd_018_5__9315
+*618 square_mul_14_29_cdnfadd_019_0__9945
+*619 square_mul_14_29_cdnfadd_019_1__2883
+*620 square_mul_14_29_cdnfadd_019_2__2346
+*621 square_mul_14_29_cdnfadd_019_3__1666
+*622 square_mul_14_29_cdnfadd_019_4__7410
+*623 square_mul_14_29_cdnfadd_020_0__6417
+*624 square_mul_14_29_cdnfadd_020_1__5477
+*625 square_mul_14_29_cdnfadd_020_2__2398
+*626 square_mul_14_29_cdnfadd_020_3__5107
+*627 square_mul_14_29_cdnfadd_020_4__6260
+*628 square_mul_14_29_cdnfadd_021_0__4319
+*629 square_mul_14_29_cdnfadd_021_1__8428
+*630 square_mul_14_29_cdnfadd_021_2__5526
+*631 square_mul_14_29_cdnfadd_021_3__6783
+*632 square_mul_14_29_cdnfadd_022_0__3680
+*633 square_mul_14_29_cdnfadd_022_1__1617
+*634 square_mul_14_29_cdnfadd_022_2__2802
+*635 square_mul_14_29_cdnfadd_022_3__1705
+*636 square_mul_14_29_cdnfadd_023_0__5122
+*637 square_mul_14_29_cdnfadd_023_1__8246
+*638 square_mul_14_29_cdnfadd_023_2__7098
+*639 square_mul_14_29_cdnfadd_024_0__6131
+*640 square_mul_14_29_cdnfadd_024_1__1881
+*641 square_mul_14_29_cdnfadd_024_2__5115
+*642 square_mul_14_29_cdnfadd_025_0__7482
+*643 square_mul_14_29_cdnfadd_025_1__4733
+*644 square_mul_14_29_cdnfadd_026_0__6161
+*645 square_mul_14_29_cdnfadd_026_1__9315
+*646 square_mul_14_29_cdnfadd_027_0__9945
+*647 square_mul_14_29_cdnfadd_028_0__2883
+*648 square_mul_14_29_g774__2346
+*649 square_mul_14_29_g775__1666
+*650 square_mul_14_29_g776__7410
+*651 square_mul_14_29_g777__6417
+*652 square_mul_14_29_g778__5477
+*653 square_mul_14_29_g779__2398
+*654 square_mul_14_29_g780__5107
+*655 square_mul_14_29_g781__6260
+*656 square_mul_14_29_g782__4319
+*657 square_mul_14_29_g783__8428
+*658 square_mul_14_29_g784__5526
+*659 square_mul_14_29_g785__6783
+*660 square_mul_14_29_g786__3680
+*661 square_mul_14_29_g787__1617
+*662 square_mul_14_29_g789__1705
+*663 square_mul_14_29_g790__5122
+*664 square_mul_14_29_g791__8246
+*665 square_mul_14_29_g792__7098
+*666 square_mul_14_29_g793__6131
+*667 square_mul_14_29_g794__1881
+*668 square_mul_14_29_g796__5115
+*669 square_mul_14_29_g797__7482
+*670 square_mul_14_29_g798__4733
+*671 square_mul_14_29_g799__6161
+*672 square_mul_14_29_g800__9315
+*673 square_mul_14_29_g801__9945
+*674 square_mul_14_29_g802__2883
+*675 square_mul_14_29_g803__2346
+*676 square_mul_14_29_g804__1666
+*677 square_mul_14_29_g805__7410
+*678 square_mul_14_29_g806__6417
+*679 square_mul_14_29_g807__5477
+*680 square_mul_14_29_g808__2398
+*681 square_mul_14_29_g809__5107
+*682 square_mul_14_29_g810__6260
+*683 square_mul_14_29_g811__4319
+*684 square_mul_14_29_g812__8428
+*685 square_mul_14_29_g813__5526
+*686 square_mul_14_29_g814__6783
+*687 square_mul_14_29_g815__3680
+*688 square_mul_14_29_g816__1617
+*689 square_mul_14_29_g817__2802
+*690 square_mul_14_29_g818__1705
+*691 square_mul_14_29_g819__5122
+*692 square_mul_14_29_g820__8246
+*693 square_mul_14_29_g821__7098
+*694 square_mul_14_29_g822__6131
+*695 square_mul_14_29_g823__1881
+*696 square_mul_14_29_g824__5115
+*697 square_mul_14_29_g825__7482
+*698 square_mul_14_29_g826__4733
+*699 square_mul_14_29_g827__6161
+*700 square_mul_14_29_g828__9315
+*701 square_mul_14_29_g829__9945
+*702 square_mul_14_29_g830__2883
+*703 square_mul_14_29_g831__2346
+*704 square_mul_14_29_g832__1666
+*705 square_mul_14_29_g833__7410
+*706 square_mul_14_29_g834__6417
+*707 square_mul_14_29_g835__5477
+*708 square_mul_14_29_g836__2398
+*709 square_mul_14_29_g837__5107
+*710 square_mul_14_29_g838__6260
+*711 square_mul_14_29_g839__4319
+*712 square_mul_14_29_g840__8428
+*713 square_mul_14_29_g841__5526
+*714 square_mul_14_29_g842__6783
+*715 square_mul_14_29_g843__3680
+*716 square_mul_14_29_g844__1617
+*717 square_mul_14_29_g845__2802
+*718 square_mul_14_29_g846__1705
+*719 square_mul_14_29_g847__5122
+*720 square_mul_14_29_g848__8246
+*721 square_mul_14_29_g849__7098
+*722 square_mul_14_29_g850__6131
+*723 square_mul_14_29_g851__1881
+*724 square_mul_14_29_g852__5115
+*725 square_mul_14_29_g853__7482
+*726 square_mul_14_29_g854__4733
+*727 square_mul_14_29_g855__6161
+*728 square_mul_14_29_g856__9315
+*729 square_mul_14_29_g857__9945
+*730 square_mul_14_29_g858__2883
+*731 square_mul_14_29_g859__2346
+*732 square_mul_14_29_g860__1666
+*733 square_mul_14_29_g861__7410
+*734 square_mul_14_29_g862__6417
+*735 square_mul_14_29_g863__5477
+*736 square_mul_14_29_g864__2398
+*737 square_mul_14_29_g865__5107
+*738 square_mul_14_29_g866__6260
+*739 square_mul_14_29_g867__4319
+*740 square_mul_14_29_g868__8428
+*741 square_mul_14_29_g869__5526
+*742 square_mul_14_29_g870__6783
+*743 square_mul_14_29_g871__3680
+*744 square_mul_14_29_g872__1617
+*745 square_mul_14_29_g873__2802
+*746 square_mul_14_29_g874__1705
+*747 square_mul_14_29_g875__5122
+*748 square_mul_14_29_g876__8246
+*749 square_mul_14_29_g877__7098
+*750 square_mul_14_29_g878__6131
+*751 square_mul_14_29_g879__1881
+*752 square_mul_14_29_g880__5115
+*753 square_mul_14_29_g881__7482
+*754 square_mul_14_29_g882__4733
+*755 square_mul_14_29_g883__6161
+*756 square_mul_14_29_g884__9315
+*757 square_mul_14_29_g885__9945
+*758 square_mul_14_29_g886__2883
+*759 square_mul_14_29_g887__2346
+*760 square_mul_14_29_g888__1666
+*761 square_mul_14_29_g889__7410
+*762 square_mul_14_29_g890__6417
+*763 square_mul_14_29_g891__5477
+*764 square_mul_14_29_g892__2398
+*765 square_mul_14_29_g893__5107
+*766 square_mul_14_29_g894__6260
+*767 square_mul_14_29_g895__4319
+*768 square_mul_14_29_g896__8428
+*769 square_mul_14_29_g897__5526
+*770 square_mul_14_29_g898__6783
+*771 square_mul_14_29_g899__3680
+*772 square_mul_14_29_g900__1617
+*773 square_mul_14_29_g901__2802
+*774 square_mul_14_29_g902__1705
+*775 square_mul_14_29_g903__5122
+*776 square_mul_14_29_g904__8246
+*777 square_mul_14_29_g905__7098
+*778 square_mul_14_29_g906__6131
+*779 square_mul_14_29_g907__1881
+*780 square_mul_14_29_g908__5115
+*781 square_mul_14_29_g909__7482
+*782 square_mul_14_29_g910__4733
+*783 square_mul_14_29_g911__6161
+*784 square_mul_14_29_g912__9315
+*785 square_mul_14_29_g913__9945
+*786 square_mul_14_29_g914__2883
+*787 square_mul_14_29_g915__2346
+*788 square_mul_14_29_g924
+*789 square_mul_14_29_g928
+*790 g932
+*791 g2
+*792 drc_bufs943
+*793 drc_bufs944
+*794 drc_bufs
+*795 drc_bufs948
+*796 drc_bufs954
+*797 drc_bufs956
+*798 drc_bufs962
+*799 drc_bufs964
+*800 drc_bufs970
+*801 drc_bufs972
+*802 drc_bufs978
+*803 drc_bufs980
+*804 drc_bufs986
+*805 drc_bufs988
+*806 drc_bufs994
+*807 drc_bufs996
+*808 drc_bufs1002
+*809 drc_bufs1004
+*810 drc_bufs1010
+*811 drc_bufs1012
+*812 drc_bufs1018
+*813 drc_bufs1020
+*814 drc_bufs1026
+*815 drc_bufs1028
+*816 drc_bufs1034
+*817 drc_bufs1036
+*818 drc_bufs1042
+*819 drc_bufs1044
+*820 drc_bufs1050
+*821 drc_bufs1052
+
+*PORTS
+
+*1 I
+*2 I
+*3 I
+*4 I
+*5 I
+*6 I
+*7 I
+*8 I
+*9 I
+*10 I
+*11 I
+*12 I
+*13 I
+*14 I
+*15 I
+*16 I
+*17 I
+*18 I
+*19 I
+*20 I
+*21 I
+*22 I
+*23 I
+*24 I
+*25 I
+*26 I
+*27 I
+*28 I
+*29 I
+*30 I
+*31 I
+*32 I
+*33 I
+*34 I
+*35 O
+*36 O
+*37 O
+*38 O
+*39 O
+*40 O
+*41 O
+*42 O
+*43 O
+*44 O
+*45 O
+*46 O
+*47 O
+*48 O
+*49 O
+*50 O
+*51 O
+*52 O
+*53 O
+*54 O
+*55 O
+*56 O
+*57 O
+*58 O
+*59 O
+*60 O
+*61 O
+*62 O
+*63 O
+*64 O
+*65 O
+*66 O
+
+*D_NET *67 0.000000
+
+*CONN
+*I *542:A I *L 0.5000 *D MX2XL
+*P *66 O
+*I *517:Q O *L 0.0000 *D DFFHQX1
+
+*CAP
+1 *542:A 0
+2 *66 0
+*END
+
+*D_NET *68 0.000000
+
+*CONN
+*P *64 O
+*I *511:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *64 0
+*END
+
+*D_NET *69 0.000000
+
+*CONN
+*I *541:A I *L 0.5000 *D MX2XL
+*P *63 O
+*I *512:Q O *L 0.0000 *D DFFHQX1
+
+*CAP
+1 *541:A 0
+2 *63 0
+*END
+
+*D_NET *70 0.000000
+
+*CONN
+*P *62 O
+*I *521:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *62 0
+*END
+
+*D_NET *71 0.000000
+
+*CONN
+*P *61 O
+*I *522:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *61 0
+*END
+
+*D_NET *72 0.000000
+
+*CONN
+*P *60 O
+*I *527:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *60 0
+*END
+
+*D_NET *73 0.000000
+
+*CONN
+*P *59 O
+*I *530:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *59 0
+*END
+
+*D_NET *74 0.000000
+
+*CONN
+*P *58 O
+*I *533:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *58 0
+*END
+
+*D_NET *75 0.000000
+
+*CONN
+*P *57 O
+*I *534:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *57 0
+*END
+
+*D_NET *76 0.000000
+
+*CONN
+*P *56 O
+*I *535:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *56 0
+*END
+
+*D_NET *77 0.000000
+
+*CONN
+*P *55 O
+*I *536:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *55 0
+*END
+
+*D_NET *78 0.000000
+
+*CONN
+*P *54 O
+*I *537:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *54 0
+*END
+
+*D_NET *79 0.000000
+
+*CONN
+*P *53 O
+*I *538:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *53 0
+*END
+
+*D_NET *80 0.000000
+
+*CONN
+*P *52 O
+*I *539:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *52 0
+*END
+
+*D_NET *81 0.000000
+
+*CONN
+*P *51 O
+*I *525:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *51 0
+*END
+
+*D_NET *82 0.000000
+
+*CONN
+*P *50 O
+*I *513:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *50 0
+*END
+
+*D_NET *83 0.000000
+
+*CONN
+*P *49 O
+*I *514:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *49 0
+*END
+
+*D_NET *84 0.000000
+
+*CONN
+*P *48 O
+*I *515:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *48 0
+*END
+
+*D_NET *85 0.000000
+
+*CONN
+*P *47 O
+*I *516:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *47 0
+*END
+
+*D_NET *86 0.000000
+
+*CONN
+*P *46 O
+*I *510:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *46 0
+*END
+
+*D_NET *87 0.000000
+
+*CONN
+*P *45 O
+*I *518:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *45 0
+*END
+
+*D_NET *88 0.000000
+
+*CONN
+*P *44 O
+*I *519:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *44 0
+*END
+
+*D_NET *89 0.000000
+
+*CONN
+*P *43 O
+*I *520:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *43 0
+*END
+
+*D_NET *90 0.000000
+
+*CONN
+*P *42 O
+*I *523:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *42 0
+*END
+
+*D_NET *91 0.000000
+
+*CONN
+*P *41 O
+*I *524:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *41 0
+*END
+
+*D_NET *92 0.000000
+
+*CONN
+*P *40 O
+*I *540:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *40 0
+*END
+
+*D_NET *93 0.000000
+
+*CONN
+*P *39 O
+*I *526:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *39 0
+*END
+
+*D_NET *94 0.000000
+
+*CONN
+*P *38 O
+*I *528:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *38 0
+*END
+
+*D_NET *95 0.000000
+
+*CONN
+*P *37 O
+*I *529:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *37 0
+*END
+
+*D_NET *96 0.000000
+
+*CONN
+*P *36 O
+*I *531:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *36 0
+*END
+
+*D_NET *97 0.000000
+
+*CONN
+*P *35 O
+*I *532:Q O *L 0.0000 *D EDFFHQX1
+
+*CAP
+1 *35 0
+*END
+
+*D_NET *98 0.000000
+
+*CONN
+*I *517:D I *L 0.6000 *D DFFHQX1
+*I *542:Y O *L 0.0000 *D MX2XL
+
+*CAP
+1 *517:D 0
+*END
+
+*D_NET *99 0.000000
+
+*CONN
+*I *512:D I *L 0.6000 *D DFFHQX1
+*I *541:Y O *L 0.0000 *D MX2XL
+
+*CAP
+1 *512:D 0
+*END
+
+*D_NET *100 0.000000
+
+*CONN
+*I *815:A I *L 0.6000 *D INVX1
+*P *19 I
+
+*CAP
+1 *815:A 0
+*END
+
+*D_NET *101 0.000000
+
+*CONN
+*I *819:A I *L 0.6000 *D INVX1
+*P *20 I
+
+*CAP
+1 *819:A 0
+*END
+
+*D_NET *102 0.000000
+
+*CONN
+*I *811:A I *L 0.6000 *D INVX1
+*P *21 I
+
+*CAP
+1 *811:A 0
+*END
+
+*D_NET *103 0.000000
+
+*CONN
+*I *809:A I *L 0.6000 *D INVX1
+*P *22 I
+
+*CAP
+1 *809:A 0
+*END
+
+*D_NET *104 0.000000
+
+*CONN
+*I *805:A I *L 0.6000 *D INVX1
+*P *23 I
+
+*CAP
+1 *805:A 0
+*END
+
+*D_NET *105 0.000000
+
+*CONN
+*I *813:A I *L 0.6000 *D INVX1
+*P *24 I
+
+*CAP
+1 *813:A 0
+*END
+
+*D_NET *106 0.000000
+
+*CONN
+*I *723:B I *L 0.5000 *D NAND2XL
+*I *799:A I *L 0.6000 *D INVX1
+*P *25 I
+
+*CAP
+1 *723:B 0
+2 *799:A 0
+*END
+
+*D_NET *107 0.000000
+
+*CONN
+*I *772:B I *L 0.5000 *D NAND2XL
+*I *817:A I *L 0.6000 *D INVX1
+*P *26 I
+
+*CAP
+1 *772:B 0
+2 *817:A 0
+*END
+
+*D_NET *108 0.000000
+
+*CONN
+*I *780:B I *L 0.5000 *D NAND2XL
+*I *807:A I *L 0.6000 *D INVX1
+*P *27 I
+
+*CAP
+1 *780:B 0
+2 *807:A 0
+*END
+
+*D_NET *109 0.000000
+
+*CONN
+*I *772:A I *L 0.4000 *D NAND2XL
+*I *778:B I *L 0.5000 *D NAND2XL
+*I *801:A I *L 0.6000 *D INVX1
+*P *28 I
+
+*CAP
+1 *772:A 0
+2 *778:B 0
+3 *801:A 0
+*END
+
+*D_NET *110 0.000000
+
+*CONN
+*I *723:A I *L 0.4000 *D NAND2XL
+*I *782:B I *L 0.5000 *D NAND2XL
+*I *795:A I *L 0.6000 *D INVX1
+*P *29 I
+
+*CAP
+1 *723:A 0
+2 *782:B 0
+3 *795:A 0
+*END
+
+*D_NET *111 0.000000
+
+*CONN
+*I *779:A I *L 0.4000 *D NAND2XL
+*I *783:B I *L 0.5000 *D NAND2XL
+*I *797:A I *L 0.6000 *D INVX1
+*P *30 I
+
+*CAP
+1 *779:A 0
+2 *783:B 0
+3 *797:A 0
+*END
+
+*D_NET *112 0.000000
+
+*CONN
+*I *782:A I *L 0.4000 *D NAND2XL
+*I *787:B I *L 0.5000 *D NAND2XL
+*I *803:A I *L 0.6000 *D INVX1
+*P *31 I
+
+*CAP
+1 *782:A 0
+2 *787:B 0
+3 *803:A 0
+*END
+
+*D_NET *113 0.000000
+
+*CONN
+*I *783:A I *L 0.4000 *D NAND2XL
+*I *821:A I *L 0.6000 *D INVX1
+*P *32 I
+
+*CAP
+1 *783:A 0
+2 *821:A 0
+*END
+
+*D_NET *114 0.000000
+
+*CONN
+*I *789:A I *L 0.6000 *D INVX1
+*I *774:A I *L 0.4000 *D NAND2XL
+*I *726:B I *L 0.5000 *D NAND2XL
+*I *787:A I *L 0.4000 *D NAND2XL
+*P *33 I
+
+*CAP
+1 *789:A 0
+2 *774:A 0
+3 *726:B 0
+4 *787:A 0
+*END
+
+*D_NET *115 0.000000
+
+*CONN
+*I *532:D I *L 0.7000 *D EDFFHQX1
+*I *569:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *532:D 0
+*END
+
+*D_NET *116 0.000000
+
+*CONN
+*I *531:D I *L 0.7000 *D EDFFHQX1
+*I *569:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *531:D 0
+*END
+
+*D_NET *117 0.000000
+
+*CONN
+*I *529:D I *L 0.7000 *D EDFFHQX1
+*I *568:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *529:D 0
+*END
+
+*D_NET *118 0.000000
+
+*CONN
+*I *528:D I *L 0.7000 *D EDFFHQX1
+*I *567:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *528:D 0
+*END
+
+*D_NET *119 0.000000
+
+*CONN
+*I *526:D I *L 0.7000 *D EDFFHQX1
+*I *566:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *526:D 0
+*END
+
+*D_NET *120 0.000000
+
+*CONN
+*I *540:D I *L 0.7000 *D EDFFHQX1
+*I *565:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *540:D 0
+*END
+
+*D_NET *121 0.000000
+
+*CONN
+*I *524:D I *L 0.7000 *D EDFFHQX1
+*I *564:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *524:D 0
+*END
+
+*D_NET *122 0.000000
+
+*CONN
+*I *523:D I *L 0.7000 *D EDFFHQX1
+*I *563:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *523:D 0
+*END
+
+*D_NET *123 0.000000
+
+*CONN
+*I *520:D I *L 0.7000 *D EDFFHQX1
+*I *562:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *520:D 0
+*END
+
+*D_NET *124 0.000000
+
+*CONN
+*I *519:D I *L 0.7000 *D EDFFHQX1
+*I *561:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *519:D 0
+*END
+
+*D_NET *125 0.000000
+
+*CONN
+*I *518:D I *L 0.7000 *D EDFFHQX1
+*I *560:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *518:D 0
+*END
+
+*D_NET *126 0.000000
+
+*CONN
+*I *510:D I *L 0.7000 *D EDFFHQX1
+*I *559:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *510:D 0
+*END
+
+*D_NET *127 0.000000
+
+*CONN
+*I *516:D I *L 0.7000 *D EDFFHQX1
+*I *558:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *516:D 0
+*END
+
+*D_NET *128 0.000000
+
+*CONN
+*I *515:D I *L 0.7000 *D EDFFHQX1
+*I *557:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *515:D 0
+*END
+
+*D_NET *129 0.000000
+
+*CONN
+*I *514:D I *L 0.7000 *D EDFFHQX1
+*I *556:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *514:D 0
+*END
+
+*D_NET *130 0.000000
+
+*CONN
+*I *513:D I *L 0.7000 *D EDFFHQX1
+*I *555:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *513:D 0
+*END
+
+*D_NET *131 0.000000
+
+*CONN
+*I *525:D I *L 0.7000 *D EDFFHQX1
+*I *554:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *525:D 0
+*END
+
+*D_NET *132 0.000000
+
+*CONN
+*I *539:D I *L 0.7000 *D EDFFHQX1
+*I *553:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *539:D 0
+*END
+
+*D_NET *133 0.000000
+
+*CONN
+*I *538:D I *L 0.7000 *D EDFFHQX1
+*I *552:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *538:D 0
+*END
+
+*D_NET *134 0.000000
+
+*CONN
+*I *537:D I *L 0.7000 *D EDFFHQX1
+*I *551:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *537:D 0
+*END
+
+*D_NET *135 0.000000
+
+*CONN
+*I *536:D I *L 0.7000 *D EDFFHQX1
+*I *550:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *536:D 0
+*END
+
+*D_NET *136 0.000000
+
+*CONN
+*I *535:D I *L 0.7000 *D EDFFHQX1
+*I *549:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *535:D 0
+*END
+
+*D_NET *137 0.000000
+
+*CONN
+*I *534:D I *L 0.7000 *D EDFFHQX1
+*I *548:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *534:D 0
+*END
+
+*D_NET *138 0.000000
+
+*CONN
+*I *533:D I *L 0.7000 *D EDFFHQX1
+*I *547:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *533:D 0
+*END
+
+*D_NET *139 0.000000
+
+*CONN
+*I *530:D I *L 0.7000 *D EDFFHQX1
+*I *546:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *530:D 0
+*END
+
+*D_NET *140 0.000000
+
+*CONN
+*I *527:D I *L 0.7000 *D EDFFHQX1
+*I *545:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *527:D 0
+*END
+
+*D_NET *141 0.000000
+
+*CONN
+*I *522:D I *L 0.7000 *D EDFFHQX1
+*I *544:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *522:D 0
+*END
+
+*D_NET *142 0.000000
+
+*CONN
+*I *521:D I *L 0.7000 *D EDFFHQX1
+*I *543:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *521:D 0
+*END
+
+*D_NET *143 0.000000
+
+*CONN
+*I *541:B I *L 0.6000 *D MX2XL
+*I *648:S O *L 0.0000 *D ADDHX1
+
+*CAP
+1 *541:B 0
+*END
+
+*D_NET *144 0.000000
+
+*CONN
+*I *788:A I *L 0.6000 *D INVX1
+*I *727:A I *L 0.4000 *D NAND2XL
+*I *726:A I *L 0.4000 *D NAND2XL
+*I *542:B I *L 0.6000 *D MX2XL
+*P *34 I
+
+*CAP
+1 *788:A 0
+2 *727:A 0
+3 *726:A 0
+4 *542:B 0
+*END
+
+*D_NET *145 0.000000
+
+*CONN
+*I *511:CK I *L 0.6000 *D EDFFHQX1
+*I *510:CK I *L 0.6000 *D EDFFHQX1
+*I *512:CK I *L 0.6000 *D DFFHQX1
+*I *513:CK I *L 0.6000 *D EDFFHQX1
+*I *514:CK I *L 0.6000 *D EDFFHQX1
+*I *515:CK I *L 0.6000 *D EDFFHQX1
+*I *516:CK I *L 0.6000 *D EDFFHQX1
+*I *517:CK I *L 0.6000 *D DFFHQX1
+*I *518:CK I *L 0.6000 *D EDFFHQX1
+*I *519:CK I *L 0.6000 *D EDFFHQX1
+*I *520:CK I *L 0.6000 *D EDFFHQX1
+*I *521:CK I *L 0.6000 *D EDFFHQX1
+*I *522:CK I *L 0.6000 *D EDFFHQX1
+*I *523:CK I *L 0.6000 *D EDFFHQX1
+*I *524:CK I *L 0.6000 *D EDFFHQX1
+*I *525:CK I *L 0.6000 *D EDFFHQX1
+*I *526:CK I *L 0.6000 *D EDFFHQX1
+*I *527:CK I *L 0.6000 *D EDFFHQX1
+*I *528:CK I *L 0.6000 *D EDFFHQX1
+*I *529:CK I *L 0.6000 *D EDFFHQX1
+*I *530:CK I *L 0.6000 *D EDFFHQX1
+*I *531:CK I *L 0.6000 *D EDFFHQX1
+*I *532:CK I *L 0.6000 *D EDFFHQX1
+*I *533:CK I *L 0.6000 *D EDFFHQX1
+*I *534:CK I *L 0.6000 *D EDFFHQX1
+*I *535:CK I *L 0.6000 *D EDFFHQX1
+*I *536:CK I *L 0.6000 *D EDFFHQX1
+*I *537:CK I *L 0.6000 *D EDFFHQX1
+*I *538:CK I *L 0.6000 *D EDFFHQX1
+*I *539:CK I *L 0.6000 *D EDFFHQX1
+*I *540:CK I *L 0.6000 *D EDFFHQX1
+*P *1 I
+
+*CAP
+1 *511:CK 0
+2 *510:CK 0
+3 *512:CK 0
+4 *513:CK 0
+5 *514:CK 0
+6 *515:CK 0
+7 *516:CK 0
+8 *517:CK 0
+9 *518:CK 0
+10 *519:CK 0
+11 *520:CK 0
+12 *521:CK 0
+13 *522:CK 0
+14 *523:CK 0
+15 *524:CK 0
+16 *525:CK 0
+17 *526:CK 0
+18 *527:CK 0
+19 *528:CK 0
+20 *529:CK 0
+21 *530:CK 0
+22 *531:CK 0
+23 *532:CK 0
+24 *533:CK 0
+25 *534:CK 0
+26 *535:CK 0
+27 *536:CK 0
+28 *537:CK 0
+29 *538:CK 0
+30 *539:CK 0
+31 *540:CK 0
+*END
+
+*D_NET *146 0.000000
+
+*CONN
+*I *793:A I *L 0.6000 *D INVX1
+*P *2 I
+
+*CAP
+1 *793:A 0
+*END
+
+*D_NET *147 0.000000
+
+*CONN
+*I *820:A I *L 0.6000 *D INVX1
+*I *707:A I *L 0.5000 *D NOR2XL
+*I *676:A I *L 0.5000 *D NOR2XL
+*I *721:A I *L 0.5000 *D NOR2XL
+*I *725:A I *L 0.5000 *D NOR2XL
+*I *735:A I *L 0.5000 *D NOR2XL
+*I *754:A I *L 0.5000 *D NOR2XL
+*I *758:A I *L 0.5000 *D NOR2XL
+*I *759:A I *L 0.5000 *D NOR2XL
+*I *764:B I *L 0.5000 *D NOR2XL
+*I *765:A I *L 0.5000 *D NOR2XL
+*I *767:A I *L 0.5000 *D NOR2XL
+*I *768:A I *L 0.5000 *D NOR2XL
+*I *777:A I *L 0.5000 *D NOR2XL
+*I *821:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *820:A 0
+2 *707:A 0
+3 *676:A 0
+4 *721:A 0
+5 *725:A 0
+6 *735:A 0
+7 *754:A 0
+8 *758:A 0
+9 *759:A 0
+10 *764:B 0
+11 *765:A 0
+12 *767:A 0
+13 *768:A 0
+14 *777:A 0
+*END
+
+*D_NET *148 0.000000
+
+*CONN
+*I *802:A I *L 0.6000 *D INVX1
+*I *714:A I *L 0.5000 *D NOR2XL
+*I *712:A I *L 0.5000 *D NOR2XL
+*I *715:A I *L 0.5000 *D NOR2XL
+*I *724:A I *L 0.5000 *D NOR2XL
+*I *736:A I *L 0.5000 *D NOR2XL
+*I *738:A I *L 0.5000 *D NOR2XL
+*I *742:A I *L 0.5000 *D NOR2XL
+*I *743:A I *L 0.5000 *D NOR2XL
+*I *770:A I *L 0.5000 *D NOR2XL
+*I *771:A I *L 0.5000 *D NOR2XL
+*I *776:A I *L 0.5000 *D NOR2XL
+*I *777:B I *L 0.5000 *D NOR2XL
+*I *803:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *802:A 0
+2 *714:A 0
+3 *712:A 0
+4 *715:A 0
+5 *724:A 0
+6 *736:A 0
+7 *738:A 0
+8 *742:A 0
+9 *743:A 0
+10 *770:A 0
+11 *771:A 0
+12 *776:A 0
+13 *777:B 0
+*END
+
+*D_NET *149 0.000000
+
+*CONN
+*I *794:A I *L 0.6000 *D INVX1
+*I *704:A I *L 0.5000 *D NOR2XL
+*I *678:A I *L 0.5000 *D NOR2XL
+*I *709:A I *L 0.5000 *D NOR2XL
+*I *716:A I *L 0.5000 *D NOR2XL
+*I *718:A I *L 0.5000 *D NOR2XL
+*I *732:A I *L 0.5000 *D NOR2XL
+*I *733:A I *L 0.5000 *D NOR2XL
+*I *767:B I *L 0.5000 *D NOR2XL
+*I *769:A I *L 0.5000 *D NOR2XL
+*I *781:A I *L 0.5000 *D NOR2XL
+*I *786:B I *L 0.5000 *D NOR2XL
+*I *795:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *794:A 0
+2 *704:A 0
+3 *678:A 0
+4 *709:A 0
+5 *716:A 0
+6 *718:A 0
+7 *732:A 0
+8 *733:A 0
+9 *767:B 0
+10 *769:A 0
+11 *781:A 0
+12 *786:B 0
+*END
+
+*D_NET *150 0.000000
+
+*CONN
+*I *791:A I *L 0.6000 *D NOR2X1
+*I *681:A I *L 0.5000 *D NOR2XL
+*I *711:A I *L 0.5000 *D NOR2XL
+*I *719:A I *L 0.5000 *D NOR2XL
+*I *722:A I *L 0.5000 *D NOR2XL
+*I *728:A I *L 0.5000 *D NOR2XL
+*I *737:A I *L 0.5000 *D NOR2XL
+*I *756:A I *L 0.5000 *D NOR2XL
+*I *760:A I *L 0.5000 *D NOR2XL
+*I *761:A I *L 0.5000 *D NOR2XL
+*I *763:A I *L 0.5000 *D NOR2XL
+*I *764:A I *L 0.5000 *D NOR2XL
+*I *766:A I *L 0.5000 *D NOR2XL
+*I *789:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *791:A 0
+2 *681:A 0
+3 *711:A 0
+4 *719:A 0
+5 *722:A 0
+6 *728:A 0
+7 *737:A 0
+8 *756:A 0
+9 *760:A 0
+10 *761:A 0
+11 *763:A 0
+12 *764:A 0
+13 *766:A 0
+*END
+
+*D_NET *151 0.000000
+
+*CONN
+*I *812:A I *L 0.6000 *D INVX1
+*I *683:A I *L 0.5000 *D NOR2XL
+*I *674:A I *L 0.5000 *D NOR2XL
+*I *684:B I *L 0.5000 *D NOR2XL
+*I *687:A I *L 0.5000 *D NOR2XL
+*I *689:A I *L 0.5000 *D NOR2XL
+*I *693:A I *L 0.5000 *D NOR2XL
+*I *695:A I *L 0.5000 *D NOR2XL
+*I *721:B I *L 0.5000 *D NOR2XL
+*I *733:B I *L 0.5000 *D NOR2XL
+*I *734:B I *L 0.5000 *D NOR2XL
+*I *736:B I *L 0.5000 *D NOR2XL
+*I *737:B I *L 0.5000 *D NOR2XL
+*I *740:B I *L 0.5000 *D NOR2XL
+*I *745:B I *L 0.5000 *D NOR2XL
+*I *752:B I *L 0.5000 *D NOR2XL
+*I *813:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *812:A 0
+2 *683:A 0
+3 *674:A 0
+4 *684:B 0
+5 *687:A 0
+6 *689:A 0
+7 *693:A 0
+8 *695:A 0
+9 *721:B 0
+10 *733:B 0
+11 *734:B 0
+12 *736:B 0
+13 *737:B 0
+14 *740:B 0
+15 *745:B 0
+16 *752:B 0
+*END
+
+*D_NET *152 0.000000
+
+*CONN
+*I *804:A I *L 0.6000 *D INVX1
+*I *690:A I *L 0.5000 *D NOR2XL
+*I *668:A I *L 0.5000 *D NOR2XL
+*I *695:B I *L 0.5000 *D NOR2XL
+*I *698:A I *L 0.5000 *D NOR2XL
+*I *699:B I *L 0.5000 *D NOR2XL
+*I *701:A I *L 0.5000 *D NOR2XL
+*I *703:A I *L 0.5000 *D NOR2XL
+*I *704:B I *L 0.5000 *D NOR2XL
+*I *714:B I *L 0.5000 *D NOR2XL
+*I *717:B I *L 0.5000 *D NOR2XL
+*I *729:B I *L 0.5000 *D NOR2XL
+*I *730:B I *L 0.5000 *D NOR2XL
+*I *754:B I *L 0.5000 *D NOR2XL
+*I *755:B I *L 0.5000 *D NOR2XL
+*I *756:B I *L 0.5000 *D NOR2XL
+*I *805:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *804:A 0
+2 *690:A 0
+3 *668:A 0
+4 *695:B 0
+5 *698:A 0
+6 *699:B 0
+7 *701:A 0
+8 *703:A 0
+9 *704:B 0
+10 *714:B 0
+11 *717:B 0
+12 *729:B 0
+13 *730:B 0
+14 *754:B 0
+15 *755:B 0
+16 *756:B 0
+*END
+
+*D_NET *153 0.000000
+
+*CONN
+*I *818:A I *L 0.6000 *D INVX1
+*I *681:B I *L 0.5000 *D NOR2XL
+*I *670:A I *L 0.5000 *D NOR2XL
+*I *685:B I *L 0.5000 *D NOR2XL
+*I *686:B I *L 0.5000 *D NOR2XL
+*I *688:B I *L 0.5000 *D NOR2XL
+*I *689:B I *L 0.5000 *D NOR2XL
+*I *697:A I *L 0.5000 *D NOR2XL
+*I *703:B I *L 0.5000 *D NOR2XL
+*I *710:B I *L 0.5000 *D NOR2XL
+*I *720:B I *L 0.5000 *D NOR2XL
+*I *731:B I *L 0.5000 *D NOR2XL
+*I *732:B I *L 0.5000 *D NOR2XL
+*I *738:B I *L 0.5000 *D NOR2XL
+*I *741:B I *L 0.5000 *D NOR2XL
+*I *758:B I *L 0.5000 *D NOR2XL
+*I *819:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *818:A 0
+2 *681:B 0
+3 *670:A 0
+4 *685:B 0
+5 *686:B 0
+6 *688:B 0
+7 *689:B 0
+8 *697:A 0
+9 *703:B 0
+10 *710:B 0
+11 *720:B 0
+12 *731:B 0
+13 *732:B 0
+14 *738:B 0
+15 *741:B 0
+16 *758:B 0
+*END
+
+*D_NET *154 0.000000
+
+*CONN
+*I *670:B I *L 0.5000 *D NOR2XL
+*I *669:B I *L 0.5000 *D NOR2XL
+*I *671:B I *L 0.5000 *D NOR2XL
+*I *672:B I *L 0.5000 *D NOR2XL
+*I *673:B I *L 0.5000 *D NOR2XL
+*I *674:B I *L 0.5000 *D NOR2XL
+*I *675:B I *L 0.5000 *D NOR2XL
+*I *677:B I *L 0.5000 *D NOR2XL
+*I *678:B I *L 0.5000 *D NOR2XL
+*I *680:B I *L 0.5000 *D NOR2XL
+*I *698:B I *L 0.5000 *D NOR2XL
+*I *724:B I *L 0.5000 *D NOR2XL
+*I *725:B I *L 0.5000 *D NOR2XL
+*I *788:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *670:B 0
+2 *669:B 0
+3 *671:B 0
+4 *672:B 0
+5 *673:B 0
+6 *674:B 0
+7 *675:B 0
+8 *677:B 0
+9 *678:B 0
+10 *680:B 0
+11 *698:B 0
+12 *724:B 0
+13 *725:B 0
+*END
+
+*D_NET *155 0.000000
+
+*CONN
+*I *800:A I *L 0.6000 *D INVX1
+*I *682:A I *L 0.5000 *D NOR2XL
+*I *680:A I *L 0.5000 *D NOR2XL
+*I *708:A I *L 0.5000 *D NOR2XL
+*I *720:A I *L 0.5000 *D NOR2XL
+*I *730:A I *L 0.5000 *D NOR2XL
+*I *747:A I *L 0.5000 *D NOR2XL
+*I *749:A I *L 0.5000 *D NOR2XL
+*I *752:A I *L 0.5000 *D NOR2XL
+*I *760:B I *L 0.5000 *D NOR2XL
+*I *771:B I *L 0.5000 *D NOR2XL
+*I *773:A I *L 0.5000 *D NOR2XL
+*I *781:B I *L 0.5000 *D NOR2XL
+*I *801:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *800:A 0
+2 *682:A 0
+3 *680:A 0
+4 *708:A 0
+5 *720:A 0
+6 *730:A 0
+7 *747:A 0
+8 *749:A 0
+9 *752:A 0
+10 *760:B 0
+11 *771:B 0
+12 *773:A 0
+13 *781:B 0
+*END
+
+*D_NET *156 0.000000
+
+*CONN
+*I *816:A I *L 0.6000 *D INVX1
+*I *710:A I *L 0.5000 *D NOR2XL
+*I *677:A I *L 0.5000 *D NOR2XL
+*I *713:A I *L 0.5000 *D NOR2XL
+*I *729:A I *L 0.5000 *D NOR2XL
+*I *740:A I *L 0.5000 *D NOR2XL
+*I *744:A I *L 0.5000 *D NOR2XL
+*I *746:A I *L 0.5000 *D NOR2XL
+*I *748:A I *L 0.5000 *D NOR2XL
+*I *761:B I *L 0.5000 *D NOR2XL
+*I *765:B I *L 0.5000 *D NOR2XL
+*I *769:B I *L 0.5000 *D NOR2XL
+*I *770:B I *L 0.5000 *D NOR2XL
+*I *775:B I *L 0.5000 *D NOR2XL
+*I *817:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *816:A 0
+2 *710:A 0
+3 *677:A 0
+4 *713:A 0
+5 *729:A 0
+6 *740:A 0
+7 *744:A 0
+8 *746:A 0
+9 *748:A 0
+10 *761:B 0
+11 *765:B 0
+12 *769:B 0
+13 *770:B 0
+14 *775:B 0
+*END
+
+*D_NET *157 0.000000
+
+*CONN
+*I *806:A I *L 0.6000 *D INVX1
+*I *705:A I *L 0.5000 *D NOR2XL
+*I *675:A I *L 0.5000 *D NOR2XL
+*I *706:A I *L 0.5000 *D NOR2XL
+*I *717:A I *L 0.5000 *D NOR2XL
+*I *734:A I *L 0.5000 *D NOR2XL
+*I *739:A I *L 0.5000 *D NOR2XL
+*I *741:A I *L 0.5000 *D NOR2XL
+*I *753:A I *L 0.5000 *D NOR2XL
+*I *762:B I *L 0.5000 *D NOR2XL
+*I *763:B I *L 0.5000 *D NOR2XL
+*I *768:B I *L 0.5000 *D NOR2XL
+*I *773:B I *L 0.5000 *D NOR2XL
+*I *775:A I *L 0.5000 *D NOR2XL
+*I *807:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *806:A 0
+2 *705:A 0
+3 *675:A 0
+4 *706:A 0
+5 *717:A 0
+6 *734:A 0
+7 *739:A 0
+8 *741:A 0
+9 *753:A 0
+10 *762:B 0
+11 *763:B 0
+12 *768:B 0
+13 *773:B 0
+14 *775:A 0
+*END
+
+*D_NET *158 0.000000
+
+*CONN
+*I *796:A I *L 0.6000 *D INVX1
+*I *731:A I *L 0.5000 *D NOR2XL
+*I *679:A I *L 0.5000 *D NOR2XL
+*I *745:A I *L 0.5000 *D NOR2XL
+*I *750:A I *L 0.5000 *D NOR2XL
+*I *751:A I *L 0.5000 *D NOR2XL
+*I *755:A I *L 0.5000 *D NOR2XL
+*I *757:A I *L 0.5000 *D NOR2XL
+*I *762:A I *L 0.5000 *D NOR2XL
+*I *766:B I *L 0.5000 *D NOR2XL
+*I *776:B I *L 0.5000 *D NOR2XL
+*I *786:A I *L 0.5000 *D NOR2XL
+*I *797:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *796:A 0
+2 *731:A 0
+3 *679:A 0
+4 *745:A 0
+5 *750:A 0
+6 *751:A 0
+7 *755:A 0
+8 *757:A 0
+9 *762:A 0
+10 *766:B 0
+11 *776:B 0
+12 *786:A 0
+*END
+
+*D_NET *159 0.000000
+
+*CONN
+*I *814:A I *L 0.6000 *D INVX1
+*I *671:A I *L 0.5000 *D NOR2XL
+*I *668:B I *L 0.5000 *D NOR2XL
+*I *676:B I *L 0.5000 *D NOR2XL
+*I *691:B I *L 0.5000 *D NOR2XL
+*I *693:B I *L 0.5000 *D NOR2XL
+*I *697:B I *L 0.5000 *D NOR2XL
+*I *700:B I *L 0.5000 *D NOR2XL
+*I *702:B I *L 0.5000 *D NOR2XL
+*I *709:B I *L 0.5000 *D NOR2XL
+*I *711:B I *L 0.5000 *D NOR2XL
+*I *715:B I *L 0.5000 *D NOR2XL
+*I *747:B I *L 0.5000 *D NOR2XL
+*I *748:B I *L 0.5000 *D NOR2XL
+*I *751:B I *L 0.5000 *D NOR2XL
+*I *753:B I *L 0.5000 *D NOR2XL
+*I *815:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *814:A 0
+2 *671:A 0
+3 *668:B 0
+4 *676:B 0
+5 *691:B 0
+6 *693:B 0
+7 *697:B 0
+8 *700:B 0
+9 *702:B 0
+10 *709:B 0
+11 *711:B 0
+12 *715:B 0
+13 *747:B 0
+14 *748:B 0
+15 *751:B 0
+16 *753:B 0
+*END
+
+*D_NET *160 0.000000
+
+*CONN
+*I *810:A I *L 0.6000 *D INVX1
+*I *682:B I *L 0.5000 *D NOR2XL
+*I *673:A I *L 0.5000 *D NOR2XL
+*I *683:B I *L 0.5000 *D NOR2XL
+*I *686:A I *L 0.5000 *D NOR2XL
+*I *692:B I *L 0.5000 *D NOR2XL
+*I *694:B I *L 0.5000 *D NOR2XL
+*I *700:A I *L 0.5000 *D NOR2XL
+*I *701:B I *L 0.5000 *D NOR2XL
+*I *706:B I *L 0.5000 *D NOR2XL
+*I *707:B I *L 0.5000 *D NOR2XL
+*I *716:B I *L 0.5000 *D NOR2XL
+*I *722:B I *L 0.5000 *D NOR2XL
+*I *742:B I *L 0.5000 *D NOR2XL
+*I *746:B I *L 0.5000 *D NOR2XL
+*I *757:B I *L 0.5000 *D NOR2XL
+*I *811:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *810:A 0
+2 *682:B 0
+3 *673:A 0
+4 *683:B 0
+5 *686:A 0
+6 *692:B 0
+7 *694:B 0
+8 *700:A 0
+9 *701:B 0
+10 *706:B 0
+11 *707:B 0
+12 *716:B 0
+13 *722:B 0
+14 *742:B 0
+15 *746:B 0
+16 *757:B 0
+*END
+
+*D_NET *161 0.000000
+
+*CONN
+*I *808:A I *L 0.6000 *D INVX1
+*I *679:B I *L 0.5000 *D NOR2XL
+*I *669:A I *L 0.5000 *D NOR2XL
+*I *685:A I *L 0.5000 *D NOR2XL
+*I *687:B I *L 0.5000 *D NOR2XL
+*I *690:B I *L 0.5000 *D NOR2XL
+*I *694:A I *L 0.5000 *D NOR2XL
+*I *696:B I *L 0.5000 *D NOR2XL
+*I *702:A I *L 0.5000 *D NOR2XL
+*I *708:B I *L 0.5000 *D NOR2XL
+*I *718:B I *L 0.5000 *D NOR2XL
+*I *719:B I *L 0.5000 *D NOR2XL
+*I *735:B I *L 0.5000 *D NOR2XL
+*I *739:B I *L 0.5000 *D NOR2XL
+*I *743:B I *L 0.5000 *D NOR2XL
+*I *744:B I *L 0.5000 *D NOR2XL
+*I *809:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *808:A 0
+2 *679:B 0
+3 *669:A 0
+4 *685:A 0
+5 *687:B 0
+6 *690:B 0
+7 *694:A 0
+8 *696:B 0
+9 *702:A 0
+10 *708:B 0
+11 *718:B 0
+12 *719:B 0
+13 *735:B 0
+14 *739:B 0
+15 *743:B 0
+16 *744:B 0
+*END
+
+*D_NET *162 0.000000
+
+*CONN
+*I *798:A I *L 0.6000 *D INVX1
+*I *684:A I *L 0.5000 *D NOR2XL
+*I *672:A I *L 0.5000 *D NOR2XL
+*I *688:A I *L 0.5000 *D NOR2XL
+*I *691:A I *L 0.5000 *D NOR2XL
+*I *692:A I *L 0.5000 *D NOR2XL
+*I *696:A I *L 0.5000 *D NOR2XL
+*I *699:A I *L 0.5000 *D NOR2XL
+*I *705:B I *L 0.5000 *D NOR2XL
+*I *712:B I *L 0.5000 *D NOR2XL
+*I *713:B I *L 0.5000 *D NOR2XL
+*I *728:B I *L 0.5000 *D NOR2XL
+*I *749:B I *L 0.5000 *D NOR2XL
+*I *750:B I *L 0.5000 *D NOR2XL
+*I *759:B I *L 0.5000 *D NOR2XL
+*I *799:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *798:A 0
+2 *684:A 0
+3 *672:A 0
+4 *688:A 0
+5 *691:A 0
+6 *692:A 0
+7 *696:A 0
+8 *699:A 0
+9 *705:B 0
+10 *712:B 0
+11 *713:B 0
+12 *728:B 0
+13 *749:B 0
+14 *750:B 0
+15 *759:B 0
+*END
+
+*D_NET *163 0.000000
+
+*CONN
+*I *655:B I *L 1.3000 *D ADDHX1
+*I *786:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *655:B 0
+*END
+
+*D_NET *164 0.000000
+
+*CONN
+*I *650:B I *L 1.3000 *D ADDHX1
+*I *781:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *650:B 0
+*END
+
+*D_NET *165 0.000000
+
+*CONN
+*I *651:B I *L 1.3000 *D ADDHX1
+*I *777:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *651:B 0
+*END
+
+*D_NET *166 0.000000
+
+*CONN
+*I *652:B I *L 1.3000 *D ADDHX1
+*I *776:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *652:B 0
+*END
+
+*D_NET *167 0.000000
+
+*CONN
+*I *653:B I *L 1.3000 *D ADDHX1
+*I *775:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *653:B 0
+*END
+
+*D_NET *168 0.000000
+
+*CONN
+*I *649:B I *L 1.3000 *D ADDHX1
+*I *773:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *649:B 0
+*END
+
+*D_NET *169 0.000000
+
+*CONN
+*I *576:CI I *L 1.7000 *D ADDFX1
+*I *771:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *576:CI 0
+*END
+
+*D_NET *170 0.000000
+
+*CONN
+*I *582:A I *L 2.3000 *D ADDFX1
+*I *770:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *582:A 0
+*END
+
+*D_NET *171 0.000000
+
+*CONN
+*I *591:A I *L 2.3000 *D ADDFX1
+*I *769:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *591:A 0
+*END
+
+*D_NET *172 0.000000
+
+*CONN
+*I *576:A I *L 2.3000 *D ADDFX1
+*I *768:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *576:A 0
+*END
+
+*D_NET *173 0.000000
+
+*CONN
+*I *572:CI I *L 1.7000 *D ADDFX1
+*I *767:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *572:CI 0
+*END
+
+*D_NET *174 0.000000
+
+*CONN
+*I *570:B I *L 2.3000 *D ADDFX1
+*I *766:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *570:B 0
+*END
+
+*D_NET *175 0.000000
+
+*CONN
+*I *579:CI I *L 1.7000 *D ADDFX1
+*I *765:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *579:CI 0
+*END
+
+*D_NET *176 0.000000
+
+*CONN
+*I *543:A I *L 2.3000 *D ADDFX1
+*I *764:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *543:A 0
+*END
+
+*D_NET *177 0.000000
+
+*CONN
+*I *574:B I *L 2.3000 *D ADDFX1
+*I *763:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *574:B 0
+*END
+
+*D_NET *178 0.000000
+
+*CONN
+*I *582:CI I *L 1.7000 *D ADDFX1
+*I *762:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *582:CI 0
+*END
+
+*D_NET *179 0.000000
+
+*CONN
+*I *576:B I *L 2.3000 *D ADDFX1
+*I *761:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *576:B 0
+*END
+
+*D_NET *180 0.000000
+
+*CONN
+*I *572:A I *L 2.3000 *D ADDFX1
+*I *760:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *572:A 0
+*END
+
+*D_NET *181 0.000000
+
+*CONN
+*I *582:B I *L 2.3000 *D ADDFX1
+*I *759:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *582:B 0
+*END
+
+*D_NET *182 0.000000
+
+*CONN
+*I *607:CI I *L 1.7000 *D ADDFX1
+*I *758:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *607:CI 0
+*END
+
+*D_NET *183 0.000000
+
+*CONN
+*I *614:A I *L 2.3000 *D ADDFX1
+*I *757:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *614:A 0
+*END
+
+*D_NET *184 0.000000
+
+*CONN
+*I *586:B I *L 2.3000 *D ADDFX1
+*I *756:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *586:B 0
+*END
+
+*D_NET *185 0.000000
+
+*CONN
+*I *601:A I *L 2.3000 *D ADDFX1
+*I *755:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *601:A 0
+*END
+
+*D_NET *186 0.000000
+
+*CONN
+*I *591:B I *L 2.3000 *D ADDFX1
+*I *754:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *591:B 0
+*END
+
+*D_NET *187 0.000000
+
+*CONN
+*I *636:CI I *L 1.7000 *D ADDFX1
+*I *753:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *636:CI 0
+*END
+
+*D_NET *188 0.000000
+
+*CONN
+*I *606:B I *L 2.3000 *D ADDFX1
+*I *752:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *606:B 0
+*END
+
+*D_NET *189 0.000000
+
+*CONN
+*I *625:A I *L 2.3000 *D ADDFX1
+*I *751:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *625:A 0
+*END
+
+*D_NET *190 0.000000
+
+*CONN
+*I *590:A I *L 2.3000 *D ADDFX1
+*I *750:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *590:A 0
+*END
+
+*D_NET *191 0.000000
+
+*CONN
+*I *601:B I *L 2.3000 *D ADDFX1
+*I *749:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *601:B 0
+*END
+
+*D_NET *192 0.000000
+
+*CONN
+*I *640:A I *L 2.3000 *D ADDFX1
+*I *748:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *640:A 0
+*END
+
+*D_NET *193 0.000000
+
+*CONN
+*I *633:CI I *L 1.7000 *D ADDFX1
+*I *747:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *633:CI 0
+*END
+
+*D_NET *194 0.000000
+
+*CONN
+*I *632:CI I *L 1.7000 *D ADDFX1
+*I *746:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *632:CI 0
+*END
+
+*D_NET *195 0.000000
+
+*CONN
+*I *595:CI I *L 1.7000 *D ADDFX1
+*I *745:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *595:CI 0
+*END
+
+*D_NET *196 0.000000
+
+*CONN
+*I *628:B I *L 2.3000 *D ADDFX1
+*I *744:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *628:B 0
+*END
+
+*D_NET *197 0.000000
+
+*CONN
+*I *601:CI I *L 1.7000 *D ADDFX1
+*I *743:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *601:CI 0
+*END
+
+*D_NET *198 0.000000
+
+*CONN
+*I *607:A I *L 2.3000 *D ADDFX1
+*I *742:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *607:A 0
+*END
+
+*D_NET *199 0.000000
+
+*CONN
+*I *633:A I *L 2.3000 *D ADDFX1
+*I *741:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *633:A 0
+*END
+
+*D_NET *200 0.000000
+
+*CONN
+*I *618:A I *L 2.3000 *D ADDFX1
+*I *740:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *618:A 0
+*END
+
+*D_NET *201 0.000000
+
+*CONN
+*I *623:CI I *L 1.7000 *D ADDFX1
+*I *739:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *623:CI 0
+*END
+
+*D_NET *202 0.000000
+
+*CONN
+*I *614:B I *L 2.3000 *D ADDFX1
+*I *738:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *614:B 0
+*END
+
+*D_NET *203 0.000000
+
+*CONN
+*I *583:A I *L 2.3000 *D ADDFX1
+*I *737:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *583:A 0
+*END
+
+*D_NET *204 0.000000
+
+*CONN
+*I *590:CI I *L 1.7000 *D ADDFX1
+*I *736:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *590:CI 0
+*END
+
+*D_NET *205 0.000000
+
+*CONN
+*I *595:B I *L 2.3000 *D ADDFX1
+*I *735:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *595:B 0
+*END
+
+*D_NET *206 0.000000
+
+*CONN
+*I *613:CI I *L 1.7000 *D ADDFX1
+*I *734:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *613:CI 0
+*END
+
+*D_NET *207 0.000000
+
+*CONN
+*I *600:A I *L 2.3000 *D ADDFX1
+*I *733:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *600:A 0
+*END
+
+*D_NET *208 0.000000
+
+*CONN
+*I *624:CI I *L 1.7000 *D ADDFX1
+*I *732:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *624:CI 0
+*END
+
+*D_NET *209 0.000000
+
+*CONN
+*I *619:A I *L 2.3000 *D ADDFX1
+*I *731:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *619:A 0
+*END
+
+*D_NET *210 0.000000
+
+*CONN
+*I *612:CI I *L 1.7000 *D ADDFX1
+*I *730:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *612:CI 0
+*END
+
+*D_NET *211 0.000000
+
+*CONN
+*I *624:B I *L 2.3000 *D ADDFX1
+*I *729:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *624:B 0
+*END
+
+*D_NET *212 0.000000
+
+*CONN
+*I *579:A I *L 2.3000 *D ADDFX1
+*I *728:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *579:A 0
+*END
+
+*D_NET *213 0.000000
+
+*CONN
+*I *667:A I *L 0.5000 *D NOR2XL
+*I *657:A1 I *L 0.6000 *D AOI21XL
+*I *787:Y O *L 0.0000 *D NAND2XL
+
+*CAP
+1 *667:A 0
+2 *657:A1 0
+*END
+
+*D_NET *214 0.000000
+
+*CONN
+*I *666:B I *L 0.5000 *D NOR2XL
+*I *656:A0 I *L 0.5000 *D AOI21XL
+*I *785:Y O *L 0.0000 *D NAND2XL
+
+*CAP
+1 *666:B 0
+2 *656:A0 0
+*END
+
+*D_NET *215 0.000000
+
+*CONN
+*I *664:A I *L 0.5000 *D NOR2XL
+*I *659:A1 I *L 0.6000 *D AOI21XL
+*I *784:Y O *L 0.0000 *D NAND2XL
+
+*CAP
+1 *664:A 0
+2 *659:A1 0
+*END
+
+*D_NET *216 0.000000
+
+*CONN
+*I *665:A I *L 0.5000 *D NOR2XL
+*I *661:A1 I *L 0.6000 *D AOI21XL
+*I *783:Y O *L 0.0000 *D NAND2XL
+
+*CAP
+1 *665:A 0
+2 *661:A1 0
+*END
+
+*D_NET *217 0.000000
+
+*CONN
+*I *666:A I *L 0.5000 *D NOR2XL
+*I *656:A1 I *L 0.6000 *D AOI21XL
+*I *782:Y O *L 0.0000 *D NAND2XL
+
+*CAP
+1 *666:A 0
+2 *656:A1 0
+*END
+
+*D_NET *218 0.000000
+
+*CONN
+*I *663:B I *L 0.5000 *D NOR2XL
+*I *658:A0 I *L 0.5000 *D AOI21XL
+*I *780:Y O *L 0.0000 *D NAND2XL
+
+*CAP
+1 *663:B 0
+2 *658:A0 0
+*END
+
+*D_NET *219 0.000000
+
+*CONN
+*I *664:B I *L 0.5000 *D NOR2XL
+*I *659:A0 I *L 0.5000 *D AOI21XL
+*I *779:Y O *L 0.0000 *D NAND2XL
+
+*CAP
+1 *664:B 0
+2 *659:A0 0
+*END
+
+*D_NET *220 0.000000
+
+*CONN
+*I *663:A I *L 0.5000 *D NOR2XL
+*I *658:A1 I *L 0.6000 *D AOI21XL
+*I *778:Y O *L 0.0000 *D NAND2XL
+
+*CAP
+1 *663:A 0
+2 *658:A1 0
+*END
+
+*D_NET *221 0.000000
+
+*CONN
+*I *665:B I *L 0.5000 *D NOR2XL
+*I *661:A0 I *L 0.5000 *D AOI21XL
+*I *774:Y O *L 0.0000 *D NAND2XL
+
+*CAP
+1 *665:B 0
+2 *661:A0 0
+*END
+
+*D_NET *222 0.000000
+
+*CONN
+*I *662:A I *L 0.5000 *D NOR2XL
+*I *660:A1 I *L 0.6000 *D AOI21XL
+*I *772:Y O *L 0.0000 *D NAND2XL
+
+*CAP
+1 *662:A 0
+2 *660:A1 0
+*END
+
+*D_NET *223 0.000000
+
+*CONN
+*I *648:A I *L 1.3000 *D ADDHX1
+*I *725:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *648:A 0
+*END
+
+*D_NET *224 0.000000
+
+*CONN
+*I *654:B I *L 1.3000 *D ADDHX1
+*I *724:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *654:B 0
+*END
+
+*D_NET *225 0.000000
+
+*CONN
+*I *596:A I *L 2.3000 *D ADDFX1
+*I *722:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *596:A 0
+*END
+
+*D_NET *226 0.000000
+
+*CONN
+*I *586:A I *L 2.3000 *D ADDFX1
+*I *721:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *586:A 0
+*END
+
+*D_NET *227 0.000000
+
+*CONN
+*I *628:CI I *L 1.7000 *D ADDFX1
+*I *720:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *628:CI 0
+*END
+
+*D_NET *228 0.000000
+
+*CONN
+*I *591:CI I *L 1.7000 *D ADDFX1
+*I *719:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *591:CI 0
+*END
+
+*D_NET *229 0.000000
+
+*CONN
+*I *613:B I *L 2.3000 *D ADDFX1
+*I *718:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *613:B 0
+*END
+
+*D_NET *230 0.000000
+
+*CONN
+*I *618:B I *L 2.3000 *D ADDFX1
+*I *717:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *618:B 0
+*END
+
+*D_NET *231 0.000000
+
+*CONN
+*I *618:CI I *L 1.7000 *D ADDFX1
+*I *716:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *618:CI 0
+*END
+
+*D_NET *232 0.000000
+
+*CONN
+*I *619:CI I *L 1.7000 *D ADDFX1
+*I *715:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *619:CI 0
+*END
+
+*D_NET *233 0.000000
+
+*CONN
+*I *595:A I *L 2.3000 *D ADDFX1
+*I *714:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *595:A 0
+*END
+
+*D_NET *234 0.000000
+
+*CONN
+*I *612:B I *L 2.3000 *D ADDFX1
+*I *713:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *612:B 0
+*END
+
+*D_NET *235 0.000000
+
+*CONN
+*I *586:CI I *L 1.7000 *D ADDFX1
+*I *712:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *586:CI 0
+*END
+
+*D_NET *236 0.000000
+
+*CONN
+*I *608:A I *L 2.3000 *D ADDFX1
+*I *711:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *608:A 0
+*END
+
+*D_NET *237 0.000000
+
+*CONN
+*I *637:A I *L 2.3000 *D ADDFX1
+*I *710:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *637:A 0
+*END
+
+*D_NET *238 0.000000
+
+*CONN
+*I *629:A I *L 2.3000 *D ADDFX1
+*I *709:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *629:A 0
+*END
+
+*D_NET *239 0.000000
+
+*CONN
+*I *619:B I *L 2.3000 *D ADDFX1
+*I *708:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *619:B 0
+*END
+
+*D_NET *240 0.000000
+
+*CONN
+*I *602:A I *L 2.3000 *D ADDFX1
+*I *707:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *602:A 0
+*END
+
+*D_NET *241 0.000000
+
+*CONN
+*I *629:B I *L 2.3000 *D ADDFX1
+*I *706:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *629:B 0
+*END
+
+*D_NET *242 0.000000
+
+*CONN
+*I *606:A I *L 2.3000 *D ADDFX1
+*I *705:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *606:A 0
+*END
+
+*D_NET *243 0.000000
+
+*CONN
+*I *607:B I *L 2.3000 *D ADDFX1
+*I *704:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *607:B 0
+*END
+
+*D_NET *244 0.000000
+
+*CONN
+*I *645:A I *L 2.3000 *D ADDFX1
+*I *703:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *645:A 0
+*END
+
+*D_NET *245 0.000000
+
+*CONN
+*I *647:CI I *L 1.7000 *D ADDFX1
+*I *702:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *647:CI 0
+*END
+
+*D_NET *246 0.000000
+
+*CONN
+*I *642:A I *L 2.3000 *D ADDFX1
+*I *701:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *642:A 0
+*END
+
+*D_NET *247 0.000000
+
+*CONN
+*I *568:A I *L 2.3000 *D ADDFX1
+*I *700:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *568:A 0
+*END
+
+*D_NET *248 0.000000
+
+*CONN
+*I *628:A I *L 2.3000 *D ADDFX1
+*I *699:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *628:A 0
+*END
+
+*D_NET *249 0.000000
+
+*CONN
+*I *583:B I *L 2.3000 *D ADDFX1
+*I *698:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *583:B 0
+*END
+
+*D_NET *250 0.000000
+
+*CONN
+*I *569:B I *L 2.3000 *D ADDFX1
+*I *697:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *569:B 0
+*END
+
+*D_NET *251 0.000000
+
+*CONN
+*I *633:B I *L 2.3000 *D ADDFX1
+*I *696:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *633:B 0
+*END
+
+*D_NET *252 0.000000
+
+*CONN
+*I *632:B I *L 2.3000 *D ADDFX1
+*I *695:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *632:B 0
+*END
+
+*D_NET *253 0.000000
+
+*CONN
+*I *644:B I *L 2.3000 *D ADDFX1
+*I *694:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *644:B 0
+*END
+
+*D_NET *254 0.000000
+
+*CONN
+*I *644:CI I *L 1.7000 *D ADDFX1
+*I *693:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *644:CI 0
+*END
+
+*D_NET *255 0.000000
+
+*CONN
+*I *636:B I *L 2.3000 *D ADDFX1
+*I *692:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *636:B 0
+*END
+
+*D_NET *256 0.000000
+
+*CONN
+*I *642:CI I *L 1.7000 *D ADDFX1
+*I *691:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *642:CI 0
+*END
+
+*D_NET *257 0.000000
+
+*CONN
+*I *639:B I *L 2.3000 *D ADDFX1
+*I *690:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *639:B 0
+*END
+
+*D_NET *258 0.000000
+
+*CONN
+*I *642:B I *L 2.3000 *D ADDFX1
+*I *689:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *642:B 0
+*END
+
+*D_NET *259 0.000000
+
+*CONN
+*I *639:CI I *L 1.7000 *D ADDFX1
+*I *688:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *639:CI 0
+*END
+
+*D_NET *260 0.000000
+
+*CONN
+*I *636:A I *L 2.3000 *D ADDFX1
+*I *687:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *636:A 0
+*END
+
+*D_NET *261 0.000000
+
+*CONN
+*I *647:B I *L 2.3000 *D ADDFX1
+*I *686:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *647:B 0
+*END
+
+*D_NET *262 0.000000
+
+*CONN
+*I *646:A I *L 2.3000 *D ADDFX1
+*I *685:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *646:A 0
+*END
+
+*D_NET *263 0.000000
+
+*CONN
+*I *623:B I *L 2.3000 *D ADDFX1
+*I *684:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *623:B 0
+*END
+
+*D_NET *264 0.000000
+
+*CONN
+*I *640:B I *L 2.3000 *D ADDFX1
+*I *683:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *640:B 0
+*END
+
+*D_NET *265 0.000000
+
+*CONN
+*I *624:A I *L 2.3000 *D ADDFX1
+*I *682:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *624:A 0
+*END
+
+*D_NET *266 0.000000
+
+*CONN
+*I *600:B I *L 2.3000 *D ADDFX1
+*I *681:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *600:B 0
+*END
+
+*D_NET *267 0.000000
+
+*CONN
+*I *571:A I *L 2.3000 *D ADDFX1
+*I *680:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *571:A 0
+*END
+
+*D_NET *268 0.000000
+
+*CONN
+*I *606:CI I *L 1.7000 *D ADDFX1
+*I *679:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *606:CI 0
+*END
+
+*D_NET *269 0.000000
+
+*CONN
+*I *570:A I *L 2.3000 *D ADDFX1
+*I *678:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *570:A 0
+*END
+
+*D_NET *270 0.000000
+
+*CONN
+*I *574:A I *L 2.3000 *D ADDFX1
+*I *677:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *574:A 0
+*END
+
+*D_NET *271 0.000000
+
+*CONN
+*I *613:A I *L 2.3000 *D ADDFX1
+*I *676:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *613:A 0
+*END
+
+*D_NET *272 0.000000
+
+*CONN
+*I *572:B I *L 2.3000 *D ADDFX1
+*I *675:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *572:B 0
+*END
+
+*D_NET *273 0.000000
+
+*CONN
+*I *579:B I *L 2.3000 *D ADDFX1
+*I *674:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *579:B 0
+*END
+
+*D_NET *274 0.000000
+
+*CONN
+*I *590:B I *L 2.3000 *D ADDFX1
+*I *673:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *590:B 0
+*END
+
+*D_NET *275 0.000000
+
+*CONN
+*I *577:A I *L 2.3000 *D ADDFX1
+*I *672:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *577:A 0
+*END
+
+*D_NET *276 0.000000
+
+*CONN
+*I *600:CI I *L 1.7000 *D ADDFX1
+*I *671:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *600:CI 0
+*END
+
+*D_NET *277 0.000000
+
+*CONN
+*I *596:B I *L 2.3000 *D ADDFX1
+*I *670:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *596:B 0
+*END
+
+*D_NET *278 0.000000
+
+*CONN
+*I *587:A I *L 2.3000 *D ADDFX1
+*I *669:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *587:A 0
+*END
+
+*D_NET *279 0.000000
+
+*CONN
+*I *646:B I *L 2.3000 *D ADDFX1
+*I *668:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *646:B 0
+*END
+
+*D_NET *280 0.000000
+
+*CONN
+*I *667:B I *L 0.5000 *D NOR2XL
+*I *657:A0 I *L 0.5000 *D AOI21XL
+*I *727:Y O *L 0.0000 *D NAND2XL
+
+*CAP
+1 *667:B 0
+2 *657:A0 0
+*END
+
+*D_NET *281 0.000000
+
+*CONN
+*I *790:A I *L 0.4000 *D INVXL
+*I *726:Y O *L 0.0000 *D NAND2XL
+
+*CAP
+1 *790:A 0
+*END
+
+*D_NET *282 0.000000
+
+*CONN
+*I *662:B I *L 0.5000 *D NOR2XL
+*I *660:A0 I *L 0.5000 *D AOI21XL
+*I *723:Y O *L 0.0000 *D NAND2XL
+
+*CAP
+1 *662:B 0
+2 *660:A0 0
+*END
+
+*D_NET *283 0.000000
+
+*CONN
+*I *791:B I *L 0.8000 *D NOR2X1
+*I *648:B I *L 1.3000 *D ADDHX1
+*I *790:Y O *L 0.0000 *D INVXL
+
+*CAP
+1 *791:B 0
+2 *648:B 0
+*END
+
+*D_NET *284 0.000000
+
+*CONN
+*I *545:A I *L 2.3000 *D ADDFX1
+*I *657:B0 I *L 0.6000 *D AOI21XL
+*I *667:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *545:A 0
+2 *657:B0 0
+*END
+
+*D_NET *285 0.000000
+
+*CONN
+*I *656:B0 I *L 0.6000 *D AOI21XL
+*I *577:CI I *L 1.7000 *D ADDFX1
+*I *666:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *656:B0 0
+2 *577:CI 0
+*END
+
+*D_NET *286 0.000000
+
+*CONN
+*I *573:B I *L 2.3000 *D ADDFX1
+*I *661:B0 I *L 0.6000 *D AOI21XL
+*I *665:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *573:B 0
+2 *661:B0 0
+*END
+
+*D_NET *287 0.000000
+
+*CONN
+*I *592:A I *L 2.3000 *D ADDFX1
+*I *659:B0 I *L 0.6000 *D AOI21XL
+*I *664:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *592:A 0
+2 *659:B0 0
+*END
+
+*D_NET *288 0.000000
+
+*CONN
+*I *658:B0 I *L 0.6000 *D AOI21XL
+*I *583:CI I *L 1.7000 *D ADDFX1
+*I *663:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *658:B0 0
+2 *583:CI 0
+*END
+
+*D_NET *289 0.000000
+
+*CONN
+*I *660:B0 I *L 0.6000 *D AOI21XL
+*I *602:CI I *L 1.7000 *D ADDFX1
+*I *662:Y O *L 0.0000 *D NOR2XL
+
+*CAP
+1 *660:B0 0
+2 *602:CI 0
+*END
+
+*D_NET *290 0.000000
+
+*CONN
+*I *571:B I *L 2.3000 *D ADDFX1
+*I *661:Y O *L 0.0000 *D AOI21XL
+
+*CAP
+1 *571:B 0
+*END
+
+*D_NET *291 0.000000
+
+*CONN
+*I *596:CI I *L 1.7000 *D ADDFX1
+*I *660:Y O *L 0.0000 *D AOI21XL
+
+*CAP
+1 *596:CI 0
+*END
+
+*D_NET *292 0.000000
+
+*CONN
+*I *587:B I *L 2.3000 *D ADDFX1
+*I *659:Y O *L 0.0000 *D AOI21XL
+
+*CAP
+1 *587:B 0
+*END
+
+*D_NET *293 0.000000
+
+*CONN
+*I *580:A I *L 2.3000 *D ADDFX1
+*I *658:Y O *L 0.0000 *D AOI21XL
+
+*CAP
+1 *580:A 0
+*END
+
+*D_NET *294 0.000000
+
+*CONN
+*I *544:B I *L 2.3000 *D ADDFX1
+*I *657:Y O *L 0.0000 *D AOI21XL
+
+*CAP
+1 *544:B 0
+*END
+
+*D_NET *295 0.000000
+
+*CONN
+*I *575:A I *L 2.3000 *D ADDFX1
+*I *656:Y O *L 0.0000 *D AOI21XL
+
+*CAP
+1 *575:A 0
+*END
+
+*D_NET *296 0.000000
+
+*CONN
+*I *580:B I *L 2.3000 *D ADDFX1
+*I *655:CO O *L 0.0000 *D ADDHX1
+
+*CAP
+1 *580:B 0
+*END
+
+*D_NET *297 0.000000
+
+*CONN
+*I *577:B I *L 2.3000 *D ADDFX1
+*I *655:S O *L 0.0000 *D ADDHX1
+
+*CAP
+1 *577:B 0
+*END
+
+*D_NET *298 0.000000
+
+*CONN
+*I *544:A I *L 2.3000 *D ADDFX1
+*I *654:CO O *L 0.0000 *D ADDHX1
+
+*CAP
+1 *544:A 0
+*END
+
+*D_NET *299 0.000000
+
+*CONN
+*I *543:B I *L 2.3000 *D ADDFX1
+*I *654:S O *L 0.0000 *D ADDHX1
+
+*CAP
+1 *543:B 0
+*END
+
+*D_NET *300 0.000000
+
+*CONN
+*I *608:B I *L 2.3000 *D ADDFX1
+*I *653:CO O *L 0.0000 *D ADDHX1
+
+*CAP
+1 *608:B 0
+*END
+
+*D_NET *301 0.000000
+
+*CONN
+*I *602:B I *L 2.3000 *D ADDFX1
+*I *653:S O *L 0.0000 *D ADDHX1
+
+*CAP
+1 *602:B 0
+*END
+
+*D_NET *302 0.000000
+
+*CONN
+*I *574:CI I *L 1.7000 *D ADDFX1
+*I *652:CO O *L 0.0000 *D ADDHX1
+
+*CAP
+1 *574:CI 0
+*END
+
+*D_NET *303 0.000000
+
+*CONN
+*I *573:A I *L 2.3000 *D ADDFX1
+*I *652:S O *L 0.0000 *D ADDHX1
+
+*CAP
+1 *573:A 0
+*END
+
+*D_NET *304 0.000000
+
+*CONN
+*I *571:CI I *L 1.7000 *D ADDFX1
+*I *651:CO O *L 0.0000 *D ADDHX1
+
+*CAP
+1 *571:CI 0
+*END
+
+*D_NET *305 0.000000
+
+*CONN
+*I *570:CI I *L 1.7000 *D ADDFX1
+*I *651:S O *L 0.0000 *D ADDHX1
+
+*CAP
+1 *570:CI 0
+*END
+
+*D_NET *306 0.000000
+
+*CONN
+*I *587:CI I *L 1.7000 *D ADDFX1
+*I *650:CO O *L 0.0000 *D ADDHX1
+
+*CAP
+1 *587:CI 0
+*END
+
+*D_NET *307 0.000000
+
+*CONN
+*I *584:A I *L 2.3000 *D ADDFX1
+*I *650:S O *L 0.0000 *D ADDHX1
+
+*CAP
+1 *584:A 0
+*END
+
+*D_NET *308 0.000000
+
+*CONN
+*I *597:A I *L 2.3000 *D ADDFX1
+*I *649:CO O *L 0.0000 *D ADDHX1
+
+*CAP
+1 *597:A 0
+*END
+
+*D_NET *309 0.000000
+
+*CONN
+*I *592:B I *L 2.3000 *D ADDFX1
+*I *649:S O *L 0.0000 *D ADDHX1
+
+*CAP
+1 *592:B 0
+*END
+
+*D_NET *310 0.000000
+
+*CONN
+*I *543:CI I *L 1.7000 *D ADDFX1
+*I *648:CO O *L 0.0000 *D ADDHX1
+
+*CAP
+1 *543:CI 0
+*END
+
+*D_NET *311 0.000000
+
+*CONN
+*I *569:CI I *L 1.7000 *D ADDFX1
+*I *568:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *569:CI 0
+*END
+
+*D_NET *312 0.000000
+
+*CONN
+*I *568:CI I *L 1.7000 *D ADDFX1
+*I *567:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *568:CI 0
+*END
+
+*D_NET *313 0.000000
+
+*CONN
+*I *567:CI I *L 1.7000 *D ADDFX1
+*I *566:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *567:CI 0
+*END
+
+*D_NET *314 0.000000
+
+*CONN
+*I *566:CI I *L 1.7000 *D ADDFX1
+*I *565:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *566:CI 0
+*END
+
+*D_NET *315 0.000000
+
+*CONN
+*I *565:CI I *L 1.7000 *D ADDFX1
+*I *564:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *565:CI 0
+*END
+
+*D_NET *316 0.000000
+
+*CONN
+*I *564:CI I *L 1.7000 *D ADDFX1
+*I *563:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *564:CI 0
+*END
+
+*D_NET *317 0.000000
+
+*CONN
+*I *563:CI I *L 1.7000 *D ADDFX1
+*I *562:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *563:CI 0
+*END
+
+*D_NET *318 0.000000
+
+*CONN
+*I *562:CI I *L 1.7000 *D ADDFX1
+*I *561:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *562:CI 0
+*END
+
+*D_NET *319 0.000000
+
+*CONN
+*I *561:CI I *L 1.7000 *D ADDFX1
+*I *560:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *561:CI 0
+*END
+
+*D_NET *320 0.000000
+
+*CONN
+*I *560:CI I *L 1.7000 *D ADDFX1
+*I *559:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *560:CI 0
+*END
+
+*D_NET *321 0.000000
+
+*CONN
+*I *559:CI I *L 1.7000 *D ADDFX1
+*I *558:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *559:CI 0
+*END
+
+*D_NET *322 0.000000
+
+*CONN
+*I *558:CI I *L 1.7000 *D ADDFX1
+*I *557:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *558:CI 0
+*END
+
+*D_NET *323 0.000000
+
+*CONN
+*I *557:CI I *L 1.7000 *D ADDFX1
+*I *556:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *557:CI 0
+*END
+
+*D_NET *324 0.000000
+
+*CONN
+*I *556:CI I *L 1.7000 *D ADDFX1
+*I *555:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *556:CI 0
+*END
+
+*D_NET *325 0.000000
+
+*CONN
+*I *554:CI I *L 1.7000 *D ADDFX1
+*I *553:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *554:CI 0
+*END
+
+*D_NET *326 0.000000
+
+*CONN
+*I *553:CI I *L 1.7000 *D ADDFX1
+*I *552:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *553:CI 0
+*END
+
+*D_NET *327 0.000000
+
+*CONN
+*I *552:CI I *L 1.7000 *D ADDFX1
+*I *551:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *552:CI 0
+*END
+
+*D_NET *328 0.000000
+
+*CONN
+*I *551:CI I *L 1.7000 *D ADDFX1
+*I *550:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *551:CI 0
+*END
+
+*D_NET *329 0.000000
+
+*CONN
+*I *550:CI I *L 1.7000 *D ADDFX1
+*I *549:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *550:CI 0
+*END
+
+*D_NET *330 0.000000
+
+*CONN
+*I *549:CI I *L 1.7000 *D ADDFX1
+*I *548:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *549:CI 0
+*END
+
+*D_NET *331 0.000000
+
+*CONN
+*I *548:CI I *L 1.7000 *D ADDFX1
+*I *547:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *548:CI 0
+*END
+
+*D_NET *332 0.000000
+
+*CONN
+*I *547:CI I *L 1.7000 *D ADDFX1
+*I *546:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *547:CI 0
+*END
+
+*D_NET *333 0.000000
+
+*CONN
+*I *546:CI I *L 1.7000 *D ADDFX1
+*I *545:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *546:CI 0
+*END
+
+*D_NET *334 0.000000
+
+*CONN
+*I *545:CI I *L 1.7000 *D ADDFX1
+*I *544:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *545:CI 0
+*END
+
+*D_NET *335 0.000000
+
+*CONN
+*I *544:CI I *L 1.7000 *D ADDFX1
+*I *543:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *544:CI 0
+*END
+
+*D_NET *336 0.000000
+
+*CONN
+*I *631:B I *L 2.3000 *D ADDFX1
+*I *630:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *631:B 0
+*END
+
+*D_NET *337 0.000000
+
+*CONN
+*I *635:CI I *L 1.7000 *D ADDFX1
+*I *630:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *635:CI 0
+*END
+
+*D_NET *338 0.000000
+
+*CONN
+*I *627:B I *L 2.3000 *D ADDFX1
+*I *626:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *627:B 0
+*END
+
+*D_NET *339 0.000000
+
+*CONN
+*I *631:CI I *L 1.7000 *D ADDFX1
+*I *626:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *631:CI 0
+*END
+
+*D_NET *340 0.000000
+
+*CONN
+*I *622:B I *L 2.3000 *D ADDFX1
+*I *621:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *622:B 0
+*END
+
+*D_NET *341 0.000000
+
+*CONN
+*I *627:CI I *L 1.7000 *D ADDFX1
+*I *621:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *627:CI 0
+*END
+
+*D_NET *342 0.000000
+
+*CONN
+*I *617:B I *L 2.3000 *D ADDFX1
+*I *616:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *617:B 0
+*END
+
+*D_NET *343 0.000000
+
+*CONN
+*I *622:CI I *L 1.7000 *D ADDFX1
+*I *616:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *622:CI 0
+*END
+
+*D_NET *344 0.000000
+
+*CONN
+*I *611:CI I *L 1.7000 *D ADDFX1
+*I *610:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *611:CI 0
+*END
+
+*D_NET *345 0.000000
+
+*CONN
+*I *617:CI I *L 1.7000 *D ADDFX1
+*I *610:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *617:CI 0
+*END
+
+*D_NET *346 0.000000
+
+*CONN
+*I *605:CI I *L 1.7000 *D ADDFX1
+*I *604:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *605:CI 0
+*END
+
+*D_NET *347 0.000000
+
+*CONN
+*I *611:B I *L 2.3000 *D ADDFX1
+*I *604:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *611:B 0
+*END
+
+*D_NET *348 0.000000
+
+*CONN
+*I *599:CI I *L 1.7000 *D ADDFX1
+*I *598:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *599:CI 0
+*END
+
+*D_NET *349 0.000000
+
+*CONN
+*I *641:B I *L 2.3000 *D ADDFX1
+*I *640:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *641:B 0
+*END
+
+*D_NET *350 0.000000
+
+*CONN
+*I *643:CI I *L 1.7000 *D ADDFX1
+*I *640:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *643:CI 0
+*END
+
+*D_NET *351 0.000000
+
+*CONN
+*I *638:B I *L 2.3000 *D ADDFX1
+*I *637:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *638:B 0
+*END
+
+*D_NET *352 0.000000
+
+*CONN
+*I *641:CI I *L 1.7000 *D ADDFX1
+*I *637:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *641:CI 0
+*END
+
+*D_NET *353 0.000000
+
+*CONN
+*I *635:B I *L 2.3000 *D ADDFX1
+*I *634:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *635:B 0
+*END
+
+*D_NET *354 0.000000
+
+*CONN
+*I *638:CI I *L 1.7000 *D ADDFX1
+*I *634:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *638:CI 0
+*END
+
+*D_NET *355 0.000000
+
+*CONN
+*I *631:A I *L 2.3000 *D ADDFX1
+*I *629:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *631:A 0
+*END
+
+*D_NET *356 0.000000
+
+*CONN
+*I *635:A I *L 2.3000 *D ADDFX1
+*I *629:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *635:A 0
+*END
+
+*D_NET *357 0.000000
+
+*CONN
+*I *626:CI I *L 1.7000 *D ADDFX1
+*I *625:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *626:CI 0
+*END
+
+*D_NET *358 0.000000
+
+*CONN
+*I *630:CI I *L 1.7000 *D ADDFX1
+*I *625:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *630:CI 0
+*END
+
+*D_NET *359 0.000000
+
+*CONN
+*I *622:A I *L 2.3000 *D ADDFX1
+*I *620:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *622:A 0
+*END
+
+*D_NET *360 0.000000
+
+*CONN
+*I *627:A I *L 2.3000 *D ADDFX1
+*I *620:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *627:A 0
+*END
+
+*D_NET *361 0.000000
+
+*CONN
+*I *617:A I *L 2.3000 *D ADDFX1
+*I *615:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *617:A 0
+*END
+
+*D_NET *362 0.000000
+
+*CONN
+*I *621:CI I *L 1.7000 *D ADDFX1
+*I *615:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *621:CI 0
+*END
+
+*D_NET *363 0.000000
+
+*CONN
+*I *616:A I *L 2.3000 *D ADDFX1
+*I *614:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *616:A 0
+*END
+
+*D_NET *364 0.000000
+
+*CONN
+*I *621:B I *L 2.3000 *D ADDFX1
+*I *614:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *621:B 0
+*END
+
+*D_NET *365 0.000000
+
+*CONN
+*I *611:A I *L 2.3000 *D ADDFX1
+*I *609:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *611:A 0
+*END
+
+*D_NET *366 0.000000
+
+*CONN
+*I *616:CI I *L 1.7000 *D ADDFX1
+*I *609:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *616:CI 0
+*END
+
+*D_NET *367 0.000000
+
+*CONN
+*I *610:B I *L 2.3000 *D ADDFX1
+*I *608:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *610:B 0
+*END
+
+*D_NET *368 0.000000
+
+*CONN
+*I *616:B I *L 2.3000 *D ADDFX1
+*I *608:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *616:B 0
+*END
+
+*D_NET *369 0.000000
+
+*CONN
+*I *605:A I *L 2.3000 *D ADDFX1
+*I *603:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *605:A 0
+*END
+
+*D_NET *370 0.000000
+
+*CONN
+*I *610:CI I *L 1.7000 *D ADDFX1
+*I *603:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *610:CI 0
+*END
+
+*D_NET *371 0.000000
+
+*CONN
+*I *599:A I *L 2.3000 *D ADDFX1
+*I *597:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *599:A 0
+*END
+
+*D_NET *372 0.000000
+
+*CONN
+*I *604:CI I *L 1.7000 *D ADDFX1
+*I *597:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *604:CI 0
+*END
+
+*D_NET *373 0.000000
+
+*CONN
+*I *594:B I *L 2.3000 *D ADDFX1
+*I *593:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *594:B 0
+*END
+
+*D_NET *374 0.000000
+
+*CONN
+*I *599:B I *L 2.3000 *D ADDFX1
+*I *593:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *599:B 0
+*END
+
+*D_NET *375 0.000000
+
+*CONN
+*I *594:A I *L 2.3000 *D ADDFX1
+*I *592:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *594:A 0
+*END
+
+*D_NET *376 0.000000
+
+*CONN
+*I *598:CI I *L 1.7000 *D ADDFX1
+*I *592:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *598:CI 0
+*END
+
+*D_NET *377 0.000000
+
+*CONN
+*I *589:CI I *L 1.7000 *D ADDFX1
+*I *588:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *589:CI 0
+*END
+
+*D_NET *378 0.000000
+
+*CONN
+*I *594:CI I *L 1.7000 *D ADDFX1
+*I *588:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *594:CI 0
+*END
+
+*D_NET *379 0.000000
+
+*CONN
+*I *585:CI I *L 1.7000 *D ADDFX1
+*I *584:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *585:CI 0
+*END
+
+*D_NET *380 0.000000
+
+*CONN
+*I *589:B I *L 2.3000 *D ADDFX1
+*I *584:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *589:B 0
+*END
+
+*D_NET *381 0.000000
+
+*CONN
+*I *581:CI I *L 1.7000 *D ADDFX1
+*I *580:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *581:CI 0
+*END
+
+*D_NET *382 0.000000
+
+*CONN
+*I *585:B I *L 2.3000 *D ADDFX1
+*I *580:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *585:B 0
+*END
+
+*D_NET *383 0.000000
+
+*CONN
+*I *645:CI I *L 1.7000 *D ADDFX1
+*I *644:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *645:CI 0
+*END
+
+*D_NET *384 0.000000
+
+*CONN
+*I *646:CI I *L 1.7000 *D ADDFX1
+*I *644:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *646:CI 0
+*END
+
+*D_NET *385 0.000000
+
+*CONN
+*I *643:B I *L 2.3000 *D ADDFX1
+*I *642:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *643:B 0
+*END
+
+*D_NET *386 0.000000
+
+*CONN
+*I *645:B I *L 2.3000 *D ADDFX1
+*I *642:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *645:B 0
+*END
+
+*D_NET *387 0.000000
+
+*CONN
+*I *641:A I *L 2.3000 *D ADDFX1
+*I *639:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *641:A 0
+*END
+
+*D_NET *388 0.000000
+
+*CONN
+*I *643:A I *L 2.3000 *D ADDFX1
+*I *639:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *643:A 0
+*END
+
+*D_NET *389 0.000000
+
+*CONN
+*I *638:A I *L 2.3000 *D ADDFX1
+*I *636:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *638:A 0
+*END
+
+*D_NET *390 0.000000
+
+*CONN
+*I *640:CI I *L 1.7000 *D ADDFX1
+*I *636:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *640:CI 0
+*END
+
+*D_NET *391 0.000000
+
+*CONN
+*I *634:CI I *L 1.7000 *D ADDFX1
+*I *633:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *634:CI 0
+*END
+
+*D_NET *392 0.000000
+
+*CONN
+*I *637:CI I *L 1.7000 *D ADDFX1
+*I *633:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *637:CI 0
+*END
+
+*D_NET *393 0.000000
+
+*CONN
+*I *634:B I *L 2.3000 *D ADDFX1
+*I *632:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *634:B 0
+*END
+
+*D_NET *394 0.000000
+
+*CONN
+*I *637:B I *L 2.3000 *D ADDFX1
+*I *632:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *637:B 0
+*END
+
+*D_NET *395 0.000000
+
+*CONN
+*I *630:B I *L 2.3000 *D ADDFX1
+*I *628:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *630:B 0
+*END
+
+*D_NET *396 0.000000
+
+*CONN
+*I *634:A I *L 2.3000 *D ADDFX1
+*I *628:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *634:A 0
+*END
+
+*D_NET *397 0.000000
+
+*CONN
+*I *626:A I *L 2.3000 *D ADDFX1
+*I *624:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *626:A 0
+*END
+
+*D_NET *398 0.000000
+
+*CONN
+*I *629:CI I *L 1.7000 *D ADDFX1
+*I *624:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *629:CI 0
+*END
+
+*D_NET *399 0.000000
+
+*CONN
+*I *626:B I *L 2.3000 *D ADDFX1
+*I *623:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *626:B 0
+*END
+
+*D_NET *400 0.000000
+
+*CONN
+*I *630:A I *L 2.3000 *D ADDFX1
+*I *623:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *630:A 0
+*END
+
+*D_NET *401 0.000000
+
+*CONN
+*I *621:A I *L 2.3000 *D ADDFX1
+*I *619:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *621:A 0
+*END
+
+*D_NET *402 0.000000
+
+*CONN
+*I *625:CI I *L 1.7000 *D ADDFX1
+*I *619:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *625:CI 0
+*END
+
+*D_NET *403 0.000000
+
+*CONN
+*I *620:CI I *L 1.7000 *D ADDFX1
+*I *618:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *620:CI 0
+*END
+
+*D_NET *404 0.000000
+
+*CONN
+*I *625:B I *L 2.3000 *D ADDFX1
+*I *618:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *625:B 0
+*END
+
+*D_NET *405 0.000000
+
+*CONN
+*I *615:CI I *L 1.7000 *D ADDFX1
+*I *613:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *615:CI 0
+*END
+
+*D_NET *406 0.000000
+
+*CONN
+*I *620:A I *L 2.3000 *D ADDFX1
+*I *613:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *620:A 0
+*END
+
+*D_NET *407 0.000000
+
+*CONN
+*I *615:B I *L 2.3000 *D ADDFX1
+*I *612:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *615:B 0
+*END
+
+*D_NET *408 0.000000
+
+*CONN
+*I *620:B I *L 2.3000 *D ADDFX1
+*I *612:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *620:B 0
+*END
+
+*D_NET *409 0.000000
+
+*CONN
+*I *609:B I *L 2.3000 *D ADDFX1
+*I *607:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *609:B 0
+*END
+
+*D_NET *410 0.000000
+
+*CONN
+*I *615:A I *L 2.3000 *D ADDFX1
+*I *607:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *615:A 0
+*END
+
+*D_NET *411 0.000000
+
+*CONN
+*I *609:CI I *L 1.7000 *D ADDFX1
+*I *606:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *609:CI 0
+*END
+
+*D_NET *412 0.000000
+
+*CONN
+*I *614:CI I *L 1.7000 *D ADDFX1
+*I *606:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *614:CI 0
+*END
+
+*D_NET *413 0.000000
+
+*CONN
+*I *604:B I *L 2.3000 *D ADDFX1
+*I *602:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *604:B 0
+*END
+
+*D_NET *414 0.000000
+
+*CONN
+*I *610:A I *L 2.3000 *D ADDFX1
+*I *602:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *610:A 0
+*END
+
+*D_NET *415 0.000000
+
+*CONN
+*I *603:B I *L 2.3000 *D ADDFX1
+*I *601:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *603:B 0
+*END
+
+*D_NET *416 0.000000
+
+*CONN
+*I *609:A I *L 2.3000 *D ADDFX1
+*I *601:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *609:A 0
+*END
+
+*D_NET *417 0.000000
+
+*CONN
+*I *603:CI I *L 1.7000 *D ADDFX1
+*I *600:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *603:CI 0
+*END
+
+*D_NET *418 0.000000
+
+*CONN
+*I *608:CI I *L 1.7000 *D ADDFX1
+*I *600:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *608:CI 0
+*END
+
+*D_NET *419 0.000000
+
+*CONN
+*I *598:B I *L 2.3000 *D ADDFX1
+*I *596:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *598:B 0
+*END
+
+*D_NET *420 0.000000
+
+*CONN
+*I *604:A I *L 2.3000 *D ADDFX1
+*I *596:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *604:A 0
+*END
+
+*D_NET *421 0.000000
+
+*CONN
+*I *598:A I *L 2.3000 *D ADDFX1
+*I *595:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *598:A 0
+*END
+
+*D_NET *422 0.000000
+
+*CONN
+*I *603:A I *L 2.3000 *D ADDFX1
+*I *595:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *603:A 0
+*END
+
+*D_NET *423 0.000000
+
+*CONN
+*I *593:A I *L 2.3000 *D ADDFX1
+*I *591:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *593:A 0
+*END
+
+*D_NET *424 0.000000
+
+*CONN
+*I *597:CI I *L 1.7000 *D ADDFX1
+*I *591:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *597:CI 0
+*END
+
+*D_NET *425 0.000000
+
+*CONN
+*I *593:B I *L 2.3000 *D ADDFX1
+*I *590:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *593:B 0
+*END
+
+*D_NET *426 0.000000
+
+*CONN
+*I *597:B I *L 2.3000 *D ADDFX1
+*I *590:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *597:B 0
+*END
+
+*D_NET *427 0.000000
+
+*CONN
+*I *589:A I *L 2.3000 *D ADDFX1
+*I *587:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *589:A 0
+*END
+
+*D_NET *428 0.000000
+
+*CONN
+*I *593:CI I *L 1.7000 *D ADDFX1
+*I *587:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *593:CI 0
+*END
+
+*D_NET *429 0.000000
+
+*CONN
+*I *588:B I *L 2.3000 *D ADDFX1
+*I *586:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *588:B 0
+*END
+
+*D_NET *430 0.000000
+
+*CONN
+*I *592:CI I *L 1.7000 *D ADDFX1
+*I *586:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *592:CI 0
+*END
+
+*D_NET *431 0.000000
+
+*CONN
+*I *585:A I *L 2.3000 *D ADDFX1
+*I *583:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *585:A 0
+*END
+
+*D_NET *432 0.000000
+
+*CONN
+*I *588:CI I *L 1.7000 *D ADDFX1
+*I *583:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *588:CI 0
+*END
+
+*D_NET *433 0.000000
+
+*CONN
+*I *584:CI I *L 1.7000 *D ADDFX1
+*I *582:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *584:CI 0
+*END
+
+*D_NET *434 0.000000
+
+*CONN
+*I *588:A I *L 2.3000 *D ADDFX1
+*I *582:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *588:A 0
+*END
+
+*D_NET *435 0.000000
+
+*CONN
+*I *581:A I *L 2.3000 *D ADDFX1
+*I *579:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *581:A 0
+*END
+
+*D_NET *436 0.000000
+
+*CONN
+*I *584:B I *L 2.3000 *D ADDFX1
+*I *579:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *584:B 0
+*END
+
+*D_NET *437 0.000000
+
+*CONN
+*I *578:CI I *L 1.7000 *D ADDFX1
+*I *577:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *578:CI 0
+*END
+
+*D_NET *438 0.000000
+
+*CONN
+*I *581:B I *L 2.3000 *D ADDFX1
+*I *577:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *581:B 0
+*END
+
+*D_NET *439 0.000000
+
+*CONN
+*I *578:A I *L 2.3000 *D ADDFX1
+*I *576:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *578:A 0
+*END
+
+*D_NET *440 0.000000
+
+*CONN
+*I *580:CI I *L 1.7000 *D ADDFX1
+*I *576:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *580:CI 0
+*END
+
+*D_NET *441 0.000000
+
+*CONN
+*I *578:B I *L 2.3000 *D ADDFX1
+*I *574:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *578:B 0
+*END
+
+*D_NET *442 0.000000
+
+*CONN
+*I *605:B I *L 2.3000 *D ADDFX1
+*I *598:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *605:B 0
+*END
+
+*D_NET *443 0.000000
+
+*CONN
+*I *546:A I *L 2.3000 *D ADDFX1
+*I *570:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *546:A 0
+*END
+
+*D_NET *444 0.000000
+
+*CONN
+*I *547:A I *L 2.3000 *D ADDFX1
+*I *571:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *547:A 0
+*END
+
+*D_NET *445 0.000000
+
+*CONN
+*I *548:A I *L 2.3000 *D ADDFX1
+*I *573:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *548:A 0
+*END
+
+*D_NET *446 0.000000
+
+*CONN
+*I *549:A I *L 2.3000 *D ADDFX1
+*I *575:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *549:A 0
+*END
+
+*D_NET *447 0.000000
+
+*CONN
+*I *550:A I *L 2.3000 *D ADDFX1
+*I *578:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *550:A 0
+*END
+
+*D_NET *448 0.000000
+
+*CONN
+*I *551:A I *L 2.3000 *D ADDFX1
+*I *581:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *551:A 0
+*END
+
+*D_NET *449 0.000000
+
+*CONN
+*I *552:A I *L 2.3000 *D ADDFX1
+*I *585:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *552:A 0
+*END
+
+*D_NET *450 0.000000
+
+*CONN
+*I *553:A I *L 2.3000 *D ADDFX1
+*I *589:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *553:A 0
+*END
+
+*D_NET *451 0.000000
+
+*CONN
+*I *554:A I *L 2.3000 *D ADDFX1
+*I *594:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *554:A 0
+*END
+
+*D_NET *452 0.000000
+
+*CONN
+*I *555:A I *L 2.3000 *D ADDFX1
+*I *599:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *555:A 0
+*END
+
+*D_NET *453 0.000000
+
+*CONN
+*I *556:A I *L 2.3000 *D ADDFX1
+*I *605:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *556:A 0
+*END
+
+*D_NET *454 0.000000
+
+*CONN
+*I *557:A I *L 2.3000 *D ADDFX1
+*I *611:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *557:A 0
+*END
+
+*D_NET *455 0.000000
+
+*CONN
+*I *558:A I *L 2.3000 *D ADDFX1
+*I *617:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *558:A 0
+*END
+
+*D_NET *456 0.000000
+
+*CONN
+*I *559:A I *L 2.3000 *D ADDFX1
+*I *622:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *559:A 0
+*END
+
+*D_NET *457 0.000000
+
+*CONN
+*I *560:A I *L 2.3000 *D ADDFX1
+*I *627:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *560:A 0
+*END
+
+*D_NET *458 0.000000
+
+*CONN
+*I *561:A I *L 2.3000 *D ADDFX1
+*I *635:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *561:A 0
+*END
+
+*D_NET *459 0.000000
+
+*CONN
+*I *562:A I *L 2.3000 *D ADDFX1
+*I *638:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *562:A 0
+*END
+
+*D_NET *460 0.000000
+
+*CONN
+*I *563:A I *L 2.3000 *D ADDFX1
+*I *638:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *563:A 0
+*END
+
+*D_NET *461 0.000000
+
+*CONN
+*I *564:A I *L 2.3000 *D ADDFX1
+*I *641:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *564:A 0
+*END
+
+*D_NET *462 0.000000
+
+*CONN
+*I *565:A I *L 2.3000 *D ADDFX1
+*I *645:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *565:A 0
+*END
+
+*D_NET *463 0.000000
+
+*CONN
+*I *566:A I *L 2.3000 *D ADDFX1
+*I *646:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *566:A 0
+*END
+
+*D_NET *464 0.000000
+
+*CONN
+*I *567:A I *L 2.3000 *D ADDFX1
+*I *647:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *567:A 0
+*END
+
+*D_NET *465 0.000000
+
+*CONN
+*I *555:CI I *L 1.7000 *D ADDFX1
+*I *554:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *555:CI 0
+*END
+
+*D_NET *466 0.000000
+
+*CONN
+*I *545:B I *L 2.3000 *D ADDFX1
+*I *570:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *545:B 0
+*END
+
+*D_NET *467 0.000000
+
+*CONN
+*I *546:B I *L 2.3000 *D ADDFX1
+*I *571:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *546:B 0
+*END
+
+*D_NET *468 0.000000
+
+*CONN
+*I *547:B I *L 2.3000 *D ADDFX1
+*I *573:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *547:B 0
+*END
+
+*D_NET *469 0.000000
+
+*CONN
+*I *548:B I *L 2.3000 *D ADDFX1
+*I *575:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *548:B 0
+*END
+
+*D_NET *470 0.000000
+
+*CONN
+*I *549:B I *L 2.3000 *D ADDFX1
+*I *578:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *549:B 0
+*END
+
+*D_NET *471 0.000000
+
+*CONN
+*I *550:B I *L 2.3000 *D ADDFX1
+*I *581:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *550:B 0
+*END
+
+*D_NET *472 0.000000
+
+*CONN
+*I *551:B I *L 2.3000 *D ADDFX1
+*I *585:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *551:B 0
+*END
+
+*D_NET *473 0.000000
+
+*CONN
+*I *552:B I *L 2.3000 *D ADDFX1
+*I *589:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *552:B 0
+*END
+
+*D_NET *474 0.000000
+
+*CONN
+*I *553:B I *L 2.3000 *D ADDFX1
+*I *594:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *553:B 0
+*END
+
+*D_NET *475 0.000000
+
+*CONN
+*I *554:B I *L 2.3000 *D ADDFX1
+*I *599:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *554:B 0
+*END
+
+*D_NET *476 0.000000
+
+*CONN
+*I *555:B I *L 2.3000 *D ADDFX1
+*I *605:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *555:B 0
+*END
+
+*D_NET *477 0.000000
+
+*CONN
+*I *556:B I *L 2.3000 *D ADDFX1
+*I *611:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *556:B 0
+*END
+
+*D_NET *478 0.000000
+
+*CONN
+*I *557:B I *L 2.3000 *D ADDFX1
+*I *617:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *557:B 0
+*END
+
+*D_NET *479 0.000000
+
+*CONN
+*I *558:B I *L 2.3000 *D ADDFX1
+*I *622:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *558:B 0
+*END
+
+*D_NET *480 0.000000
+
+*CONN
+*I *559:B I *L 2.3000 *D ADDFX1
+*I *627:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *559:B 0
+*END
+
+*D_NET *481 0.000000
+
+*CONN
+*I *560:B I *L 2.3000 *D ADDFX1
+*I *631:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *560:B 0
+*END
+
+*D_NET *482 0.000000
+
+*CONN
+*I *561:B I *L 2.3000 *D ADDFX1
+*I *631:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *561:B 0
+*END
+
+*D_NET *483 0.000000
+
+*CONN
+*I *562:B I *L 2.3000 *D ADDFX1
+*I *635:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *562:B 0
+*END
+
+*D_NET *484 0.000000
+
+*CONN
+*I *563:B I *L 2.3000 *D ADDFX1
+*I *641:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *563:B 0
+*END
+
+*D_NET *485 0.000000
+
+*CONN
+*I *564:B I *L 2.3000 *D ADDFX1
+*I *643:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *564:B 0
+*END
+
+*D_NET *486 0.000000
+
+*CONN
+*I *565:B I *L 2.3000 *D ADDFX1
+*I *643:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *565:B 0
+*END
+
+*D_NET *487 0.000000
+
+*CONN
+*I *566:B I *L 2.3000 *D ADDFX1
+*I *645:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *566:B 0
+*END
+
+*D_NET *488 0.000000
+
+*CONN
+*I *567:B I *L 2.3000 *D ADDFX1
+*I *646:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *567:B 0
+*END
+
+*D_NET *489 0.000000
+
+*CONN
+*I *568:B I *L 2.3000 *D ADDFX1
+*I *647:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *568:B 0
+*END
+
+*D_NET *490 0.000000
+
+*CONN
+*I *575:CI I *L 1.7000 *D ADDFX1
+*I *574:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *575:CI 0
+*END
+
+*D_NET *491 0.000000
+
+*CONN
+*I *575:B I *L 2.3000 *D ADDFX1
+*I *572:CO O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *575:B 0
+*END
+
+*D_NET *492 0.000000
+
+*CONN
+*I *573:CI I *L 1.7000 *D ADDFX1
+*I *572:S O *L 0.0000 *D ADDFX1
+
+*CAP
+1 *573:CI 0
+*END
+
+*D_NET *493 0.000000
+
+*CONN
+*I *511:D I *L 0.7000 *D EDFFHQX1
+*I *791:Y O *L 0.0000 *D NOR2X1
+
+*CAP
+1 *511:D 0
+*END
+
+*D_NET *494 0.000000
+
+*CONN
+*I *525:E I *L 1.6000 *D EDFFHQX1
+*I *532:E I *L 1.6000 *D EDFFHQX1
+*I *530:E I *L 1.6000 *D EDFFHQX1
+*I *510:E I *L 1.6000 *D EDFFHQX1
+*I *516:E I *L 1.6000 *D EDFFHQX1
+*I *520:E I *L 1.6000 *D EDFFHQX1
+*I *533:E I *L 1.6000 *D EDFFHQX1
+*I *538:E I *L 1.6000 *D EDFFHQX1
+*I *534:E I *L 1.6000 *D EDFFHQX1
+*I *535:E I *L 1.6000 *D EDFFHQX1
+*I *511:E I *L 1.6000 *D EDFFHQX1
+*I *526:E I *L 1.6000 *D EDFFHQX1
+*I *524:E I *L 1.6000 *D EDFFHQX1
+*I *523:E I *L 1.6000 *D EDFFHQX1
+*I *541:S0 I *L 1.2000 *D MX2XL
+*I *542:S0 I *L 1.2000 *D MX2XL
+*I *536:E I *L 1.6000 *D EDFFHQX1
+*I *540:E I *L 1.6000 *D EDFFHQX1
+*I *513:E I *L 1.6000 *D EDFFHQX1
+*I *515:E I *L 1.6000 *D EDFFHQX1
+*I *531:E I *L 1.6000 *D EDFFHQX1
+*I *522:E I *L 1.6000 *D EDFFHQX1
+*I *519:E I *L 1.6000 *D EDFFHQX1
+*I *529:E I *L 1.6000 *D EDFFHQX1
+*I *537:E I *L 1.6000 *D EDFFHQX1
+*I *539:E I *L 1.6000 *D EDFFHQX1
+*I *527:E I *L 1.6000 *D EDFFHQX1
+*I *528:E I *L 1.6000 *D EDFFHQX1
+*I *514:E I *L 1.6000 *D EDFFHQX1
+*I *518:E I *L 1.6000 *D EDFFHQX1
+*I *521:E I *L 1.6000 *D EDFFHQX1
+*I *792:Y O *L 0.0000 *D CLKINVX4
+
+*CAP
+1 *525:E 0
+2 *532:E 0
+3 *530:E 0
+4 *510:E 0
+5 *516:E 0
+6 *520:E 0
+7 *533:E 0
+8 *538:E 0
+9 *534:E 0
+10 *535:E 0
+11 *511:E 0
+12 *526:E 0
+13 *524:E 0
+14 *523:E 0
+15 *541:S0 0
+16 *542:S0 0
+17 *536:E 0
+18 *540:E 0
+19 *513:E 0
+20 *515:E 0
+21 *531:E 0
+22 *522:E 0
+23 *519:E 0
+24 *529:E 0
+25 *537:E 0
+26 *539:E 0
+27 *527:E 0
+28 *528:E 0
+29 *514:E 0
+30 *518:E 0
+31 *521:E 0
+*END
+
+*D_NET *495 0.000000
+
+*CONN
+*I *792:A I *L 2.4000 *D CLKINVX4
+*I *793:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *792:A 0
+*END
+
+*D_NET *496 0.000000
+
+*CONN
+*I *655:A I *L 1.3000 *D ADDHX1
+*I *774:B I *L 0.5000 *D NAND2XL
+*I *784:A I *L 0.4000 *D NAND2XL
+*I *794:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *655:A 0
+2 *774:B 0
+3 *784:A 0
+*END
+
+*D_NET *497 0.000000
+
+*CONN
+*I *652:A I *L 1.3000 *D ADDHX1
+*I *727:B I *L 0.5000 *D NAND2XL
+*I *778:A I *L 0.4000 *D NAND2XL
+*I *796:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *652:A 0
+2 *727:B 0
+3 *778:A 0
+*END
+
+*D_NET *498 0.000000
+
+*CONN
+*I *612:A I *L 2.3000 *D ADDFX1
+*I *798:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *612:A 0
+*END
+
+*D_NET *499 0.000000
+
+*CONN
+*I *650:A I *L 1.3000 *D ADDHX1
+*I *785:B I *L 0.5000 *D NAND2XL
+*I *800:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *650:A 0
+2 *785:B 0
+*END
+
+*D_NET *500 0.000000
+
+*CONN
+*I *651:A I *L 1.3000 *D ADDHX1
+*I *780:A I *L 0.4000 *D NAND2XL
+*I *802:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *651:A 0
+2 *780:A 0
+*END
+
+*D_NET *501 0.000000
+
+*CONN
+*I *632:A I *L 2.3000 *D ADDFX1
+*I *804:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *632:A 0
+*END
+
+*D_NET *502 0.000000
+
+*CONN
+*I *649:A I *L 1.3000 *D ADDHX1
+*I *784:B I *L 0.5000 *D NAND2XL
+*I *806:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *649:A 0
+2 *784:B 0
+*END
+
+*D_NET *503 0.000000
+
+*CONN
+*I *639:A I *L 2.3000 *D ADDFX1
+*I *808:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *639:A 0
+*END
+
+*D_NET *504 0.000000
+
+*CONN
+*I *644:A I *L 2.3000 *D ADDFX1
+*I *810:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *644:A 0
+*END
+
+*D_NET *505 0.000000
+
+*CONN
+*I *623:A I *L 2.3000 *D ADDFX1
+*I *812:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *623:A 0
+*END
+
+*D_NET *506 0.000000
+
+*CONN
+*I *569:A I *L 2.3000 *D ADDFX1
+*I *814:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *569:A 0
+*END
+
+*D_NET *507 0.000000
+
+*CONN
+*I *653:A I *L 1.3000 *D ADDHX1
+*I *779:B I *L 0.5000 *D NAND2XL
+*I *816:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *653:A 0
+2 *779:B 0
+*END
+
+*D_NET *508 0.000000
+
+*CONN
+*I *647:A I *L 2.3000 *D ADDFX1
+*I *818:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *647:A 0
+*END
+
+*D_NET *509 0.000000
+
+*CONN
+*I *654:A I *L 1.3000 *D ADDHX1
+*I *785:A I *L 0.4000 *D NAND2XL
+*I *820:Y O *L 0.0000 *D INVX1
+
+*CAP
+1 *654:A 0
+2 *785:A 0
+*END

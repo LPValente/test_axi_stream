@@ -1,0 +1,14 @@
+Datasource: Generates basic Axi stream  wth values read froma file (y.dat in this case)
+
+Datasink: 	Reads a basic AXI stream, checks against a file (e.g  result_ref.dat) , and 
+			writes the result to a file (e.g result.dat)
+
+
+Testbench: Should contain Datasource, Datasink et DUT. for the moment the tetsbench simply 
+           copies input to output.
+
+
+exercise: 	1. 	write a DUT (Device Under test) which accepets an AXI stream of 32 bits integer, 
+            	calculates the square and outputs in an AXI stream. Synthesize the design. Note 
+				the max freq. achieved.
+		  	2.	Add a register in all combniatoral paths of your block to  increase the max clock freq.
